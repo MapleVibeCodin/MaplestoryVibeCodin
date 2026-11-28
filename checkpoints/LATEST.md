@@ -495,3 +495,10 @@ Runtime dbc31213e61c5aa93cac50df864baf77ddd72197. Read [historical species repla
 ## v2.5 combat evidence and spatial awards
 
 Runtime 34d1c852ce6d917f5ae4fd9baccde092da223532. Read [implementation, actual replay and limitations](../cash-overlay-v1/research/2026-11-29-v25-combat-evidence-hotspots.md). Three scoped local tests passed; exact module and tests verified. Added bounded timestamped combat video and automatic per-species positional award report. Preserve v2.4.1 species accounting. No verified individual monster tracking or meso attribution yet; notification capture and Windows live integration remain pending. Keep raw evidence private, preserve historical files, normal ChatGPT only.
+
+
+## 2026-11-29 — mandatory full repository reading, no skipping
+
+User verbatim: "ready to move to next chat. remember, have it read all of github. no skipping ANYTHING"
+
+Read [full repository resume protocol](2026-11-29-full-repository-resume.md) on every new chat. Enumerate the entire pinned main tree, all accessible history and refs; review every accessible file in full, including old versions and unrelated project records. Use contiguous numbered ranges for oversized files, and record path/blob/range coverage and any blockers. No silent omissions, no summaries substituted for full reading, no unsupported complete-recovery claim. Resume at first unread range if limits intervene. Latest runtime v2.5 34d1c852ce6d917f5ae4fd9baccde092da223532; latest substantive research before this checkpoint is Monkey Forest II at 77d20eaae810ddd4a231e16f85c14e8e36d4473f. Verify live main and read newer changes. This is a documentation-only update, no new regression execution. Preserve all historical content and private evidence. Normal ChatGPT only.
