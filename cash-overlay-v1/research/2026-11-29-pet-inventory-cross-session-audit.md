@@ -1,0 +1,7 @@
+# Pet inventory cross-session audit
+
+User verbatim: find out for all readings
+
+Reviewed pet crops from 20 local Maple Research ZIPs, zero parsed potion counts in frame contexts. Tooltips in Croko establish upper Pumpkin Pie and lower Orange Potion. MeowDB NPC replacement Orange Potion 150 mesos https://meowdb.com/msclassic/npcs/21. Pumpkin Pie acquisition cost not verified. The following crop-to-crop intervals measure net stock depletion, not gross use or cash actually spent.
+
+Hot Sand 1408.02s: pies 1251 to 1185, Orange 379 to 229. Croko I 457.54s: pies 1418 to 1408, Orange 190 to 185. Perilous Descent II 223140 1007.53s: pies 1746 to 1708, Orange 264 to 254. Forgotten Entrance I 230711 646.24s through second crop: pies 1697 to 1672, Orange 243 to 226. Monkey Forest II final 90.85s: pies 1340 to 1336, Orange 161 to 158. Decayed Tunnel II 822.71s: pies 1817 to 1780, Orange early obscured. Precipice of Darkness 628.03s map-tagged endpoints: pies 1768 to 1749, Orange 277 to 266. Exclude earlier untagged endpoint. Another Path starting tooltip and portal exit prevent usable pair. Forgotten Entrance III tooltip across crops; Forgotten Entrance I 000615 starting orange obscured and upper count partly obscured. Primeval Forest I 164423, Perilous Descent II 173622, Forest in 211214, Lingering Regret 213730, unknown 224707 and Forgotten Hollow 022148 have single observation. No pet crops in 170825,182424,191307,004631. Supplemental recovery and lite archives could not be checked after Windows environment disconnected. No private images published.
