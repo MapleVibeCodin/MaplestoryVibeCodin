@@ -21,7 +21,7 @@ import maple_exp as base
 
 base.WINDOW_TITLE = "Maple Cash Overlay"
 base.OLD_TITLES = ()
-base.VERSION = "Cash 2.4.1"
+base.VERSION = "Cash 2.5"
 base.DEFAULTS.update(hud_layout="full", hud_repot=False, hud_scale=0.45,
                      hud_theme="steel", hotkeys_on=False, gap_seconds=120)
 base.LOGGING = True
@@ -81,6 +81,11 @@ class CashApp(OriginalApp):
         base.tk.Checkbutton(root,text='Auto-hide controls when game is foreground',variable=self.auto_hide_var,command=self._change_auto_hide).grid(row=3,column=0,columnspan=2,sticky='w')
         self.screenshot_store = ScreenshotStore(base.DATA_DIR / 'screenshots')
         self.journal = Journal(self.screenshot_store.folder/'evidence_journal.jsonl')
+        self.combat_recorder = None
+        try:
+            from combat_evidence import CombatRecorder
+            self.combat_recorder = CombatRecorder(self.screenshot_store.folder)
+        except Exception as exc: base.log_error('combat video initialization',exc)
         self._journal('launch',time.monotonic(),version=base.VERSION,full_evidence=self.full_evidence)
         self.screenshot_thread = threading.Thread(target=self._screenshot_loop, daemon=True, name='game-screenshots')
         self.screenshot_thread.start()
@@ -240,6 +245,8 @@ class CashApp(OriginalApp):
                                         image_sha256=hashlib.sha256(encoded).hexdigest() if keep else None,image_retained=keep,
                                         sidecar_sha256=hashlib.sha256(path.with_suffix('.json').read_bytes()).hexdigest(),
                                         scope=trusted_scope(ctx,capture_at),capture_sequence=self.screenshot_store.sequence)
+                                    if self.combat_recorder and ctx and ctx.get('tracking_enabled') and age<=3:
+                                        self.combat_recorder.offer(img,capture_at,ctx,rect,self.screenshot_store.sequence)
                                     # Only acknowledge a page with saved lossless panel evidence.
                                     saved={v['kind'] for v in crops}
                                     self.reminders.observe(capture_at,[p for p in pages if 'inventory_'+p in saved],map_name)
@@ -507,6 +514,11 @@ class CashApp(OriginalApp):
             for kind,name in (('notification_source_file','message_evidence/lines.jsonl'),('notification_result_file','notification_events.jsonl')):
                 p=self.screenshot_store.folder/name
                 if p.is_file():self._journal(kind,time.monotonic(),file=name,file_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+        if self.combat_recorder and not self.screenshot_thread.is_alive():
+            try:
+                manifest=self.combat_recorder.close()
+                self._journal('combat_video_manifest',time.monotonic(),file='combat_video/manifest.json',file_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest())
+            except Exception as exc: base.log_error('combat video close',exc)
         self._journal('close',time.monotonic())
         if hasattr(self,'screenshot_store') and (not hasattr(self,'screenshot_thread') or not self.screenshot_thread.is_alive()) and (not hasattr(self,'minimap_thread') or not self.minimap_thread.is_alive()) and (not hasattr(self,'message_thread') or not self.message_thread.is_alive()) and (not hasattr(self,'notification_thread') or not self.notification_thread.is_alive()):
             try:
@@ -523,6 +535,10 @@ class CashApp(OriginalApp):
                 from species_report import report_folder
                 report_folder(self.screenshot_store.folder)
             except Exception as exc: base.log_error("species report",exc)
+            try:
+                from combat_evidence import save_hotspots
+                save_hotspots(self.screenshot_store.folder)
+            except Exception as exc: base.log_error('species hotspot report',exc)
             try:
                 # Actual Windows Downloads known-folder path when redirected; fallback to home.
                 downloads=Path.home()/'Downloads'
