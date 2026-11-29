@@ -1,0 +1,5 @@
+# Remains <Tomb> I repeat at 11:22 Taipei
+
+User attached archive without accompanying text. ZIP CRC passed. Level 46 to 47. Endpoint +29,578 EXP /829.590s =128,353.48/hr, observed-interval 129,786/hr. Wallet +12,056/663.904s =65,373/hr. No confirmed matched NPC loot. Ending crop appears to contain two bone stacks (200+17) and one bandage stack (134) but no matching starting crop establishes gains. Gross excludes potion costs. Prior same map 109,613 EXP/hr and 61,092 wallet/hr.
+
+Fresh same-level positive EXP deltas within 3s contain 122x102,72x117,15x204,10x219,6x234, giving 162 Skeledog and 94 Mummydog equivalents from these five values, 27,522 EXP. Other deltas and rollover excluded from species counts. Conditional equivalents only. 0/659 delivered notifications accepted. Pet crops readable at 43385.205 and 43437.214: 1067 to 1064 Pumpkin Pies, 104 to 102 Orange Potions. Only 52.009s; end tooltip covers counts, full-run potion net unknown. Minimap valid pair exposure 1.30s. Video capped at 1440/3027 retained. No individual mob movement adjudicated. No runtime change, raw media kept private.
