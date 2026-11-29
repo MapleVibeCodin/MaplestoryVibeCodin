@@ -9,7 +9,12 @@ NPC = {"Lupin's Banana":37, "Green Mushroom Cap":14, "Raffle Petal":40,
        "Glowing Mushroom Spore":39, "Golden Stirge Wing":42, "Aqumander Tail":43,
        "Echopus Leg":44, "Duskmander Tail":49, "Rafflesia Petal":47, "Curse Eye Tail":33, "Evil Eye Tail":27,
        "Jr. Boogie Horn":35, "Cursed Doll":40, "Horny Mushroom Cap":22,
-       "Charm of the Undead":24, "Stirge Wing":20, "Wooden Board":23, "Slate":24}
+       "Charm of the Undead":24, "Stirge Wing":20, "Wooden Board":23, "Slate":24,
+       "Tortie Shell":46, "Clang Claw":49, "Skeledog's Bone":44, "Dirty Bandage":47,
+       "Iron Ore":20, "Gold Ore":60, "Emerald Ore":80, "Mithril Ore":40,
+       "Pumpkin Piece":1, "Pie Flour":1, "Milk Jug":1,
+       "Croco Skin":52, "Ligator Skin":31, "Jr. Necki Skin":21, "Squishy Liquid":6,
+       "Cold Eye Tail":41, "Lupin Doll":100}
 
 def rate(value, seconds):
     return round(value * 3600 / seconds) if seconds >= 60 else None

@@ -66,22 +66,31 @@ def source_rows(folder):
     return SourceTail(Path(folder)/"message_evidence"/"lines.jsonl").poll()
 
 def read_image(folder,row):
+    return decode_line(lambda name: (Path(folder)/name).read_bytes(), row)
+
+
+def decode_line(read, row):
     n=row.get("image")
     if not isinstance(n,str) or not re.fullmatch(r"[0-9a-f]{64}\.png",n):return None
     try:
-        raw=(Path(folder)/"message_evidence"/n).read_bytes()
+        raw=read("message_evidence/"+n)
         if hashlib.sha256(raw).hexdigest()!=n[:-4]:return None
         im=cv2.imdecode(np.frombuffer(raw,np.uint8),cv2.IMREAD_COLOR)
         if im is None or not (4<=im.shape[0]<=128 and 16<=im.shape[1]<=2048):return None
         a,b=row.get("span",(0,im.shape[1]))
         if not (0<=a<b<=im.shape[1]):return None
         return im[:,max(0,a-4):min(im.shape[1],b+4)]
-    except (OSError,ValueError,TypeError):return None
+    except (OSError,ValueError,TypeError,KeyError):return None
 
 def prepare(im,colour,variant):
     b,g,r=cv2.split(im)
     # Yellow letters are bright in red/green, not necessarily blue.
     v=np.minimum(g,r) if colour=="yellow" else im.min(2)
+    if variant in (3, 4, 5):
+        # Native receipt glyphs: nearest-neighbor preserves the one-pixel strokes
+        # that the general cubic preparations can blur into the scene.
+        v=cv2.resize(v,None,fx=2,fy=2,interpolation=cv2.INTER_NEAREST)
+        return (v <= (120, 160, 195)[variant-3]).astype(np.uint8)*255
     v=cv2.resize(v,None,fx=4,fy=4,interpolation=cv2.INTER_CUBIC)
     if variant==2:
         _,v=cv2.threshold(v,0,255,cv2.THRESH_BINARY+cv2.THRESH_OTSU)
@@ -109,6 +118,29 @@ def ocr_batch(entries,tess,variant):
             words.setdefault(idx,[]).append((int(q["left"]),q["text"]))
         except (ValueError,KeyError):continue
     return {entries[i][0]:" ".join(t for _,t in sorted(v)) for i,v in words.items()}
+
+
+def receipt_retry(entries, tess, prices):
+    """Two independent preparations must agree on a known ETC name and count."""
+    if not entries or not tess:
+        return {}
+    names = {norm(n): n for n in prices}
+
+    def prefix(value):
+        match = re.fullmatch(r"\W*([\w.'’ -]+?)\s+x\s*([1-9][0-9]{0,3})\b\s+(.+)", value, re.I)
+        if not match:
+            return None, False
+        item = names.get(norm(match[1].replace("’", "'")))
+        return (("item", item, int(match[2]), "etc") if item else None,
+                bool(re.search(r"[\[(]et[ce]\b", match[3], re.I)))
+
+    reads = [ocr_batch(entries, tess, variant) for variant in (3, 4, 5)]
+    recovered = {}
+    for index, _, _ in entries:
+        candidates = [(p, marker) for read in reads for p, marker in [prefix(read.get(index, ""))] if p]
+        if len(candidates) >= 2 and len({p for p, _ in candidates}) == 1 and any(m for _, m in candidates):
+            recovered[index] = candidates[0][0]
+    return recovered
 
 def replay_batch(folder,rows,start,tess,items):
     batch=[(i,rows[i]) for i in range(start,min(len(rows),start+BATCH))]
@@ -159,7 +191,7 @@ def process(folder,tess,items,max_batches=None,filename="notification_events.jso
         done.extend(batch);n+=1
     return len(done),len(rows)
 
-def summarize(folder,filename="notification_events.jsonl",prefix=""):
+def summarize(folder,filename="notification_events.jsonl",prefix="",loot=None):
     from cash_core import NPC
     folder=Path(folder);rows=source_rows(folder);done=results(folder,rows,filename)
     from evidence_journal import read_journal
@@ -228,6 +260,9 @@ def summarize(folder,filename="notification_events.jsonl",prefix=""):
                 "note":"Capture elapsed denominator, inventory-independent, may include travel and missed notifications."}
         report["exp_bar_observed_hr"]=quick.get("exp_observed_hr")
     except (OSError,ValueError,TypeError):pass
+    if loot is not None:
+        report["reconciled_wallet_window"] = loot["windows"][0] if loot["windows"] else None
+        report["loot_reconciliation_status"] = loot["status"]
     (folder/(prefix+"notification_summary.json")).write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
     with (folder/(prefix+"notification_items.csv")).open("w",encoding="utf-8",newline="") as f:
         w=csv.writer(f);w.writerow(["epoch","map","tracking_enabled","item","tab","quantity","known_npc_value"])
@@ -245,6 +280,10 @@ def summarize(folder,filename="notification_events.jsonl",prefix=""):
           "Observed pickups + known NPC/hour (capture elapsed): "+val(report.get("capture_window",{}).get("observed_pickup_plus_known_npc_hr")),
           f"Notifications: {report['accepted_rows']} accepted / {report['raw_rows']} delivered; {report['pending_rows']} pending, {report['unreadable_rows']} unreadable, {report['bad_image_rows']} bad image.",
           "Accepted rows are not verified exact kills or a complete pickup count.",""]
+    if loot is not None:
+        from loot_report import headline_lines
+        text = ([text[0]] + headline_lines(loot, report.get("exp_bar_observed_hr"),
+                                             win.get("wallet_change_hr")) + [""] + text[5:])
     for g in output:
         text.append(f"Map: {g['map'] or 'unknown'} | Epoch {g['epoch']} | Tracking {g['tracking_enabled']}")
         text.append(f"Own EXP lines: {g['own_exp']:,} EXP | Shared EXP: {g['shared_exp']:,} | Party bonus: {g['party_bonus_exp']:,} | Observed pickup mesos: {g['mesos']:,}")

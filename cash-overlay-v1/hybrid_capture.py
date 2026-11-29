@@ -73,19 +73,28 @@ def save_crops(store,frame,regions):
 
 class Reminders:
     intervals={'map':180,'use':600,'etc':600,'pet':1800}
-    delays={'map':20,'use':40,'etc':60,'pet':80}
+    delays={'map':20,'use':40,'etc':5,'pet':80}
     labels={'map':'Show minimap / map title','use':'Open Use tab — show potion stacks',
-            'etc':'Open Etc tab — scroll through all pages','pet':'Open Equipment > Deco — show pet HP/MP pots'}
+            'etc':'Show Etc stacks and wallet for the loot check','pet':'Open Equipment > Deco — show pet HP/MP pots'}
     def __init__(self,now=None):
         self.start=time.monotonic() if now is None else now
         self.seen={}
         self.last_map=None
+        self.first_etc=None
     def observe(self,now,pages,map_name=None):
         if map_name:
+            if self.last_map is not None and map_name != self.last_map:
+                self.first_etc=None
+                self.seen.pop('etc',None)
             self.last_map=map_name
             self.seen['map']=now
         for page in pages:
             if page in ('use','etc','pet'): self.seen[page]=now
+            if page=='etc' and self.first_etc is None:self.first_etc=now
+
+    def etc_endpoints_seen(self,now):
+        last=self.seen.get('etc')
+        return self.first_etc is not None and last is not None and last-self.first_etc>=60 and now-last<=90
     def due(self,now):
         return [k for k in self.intervals if now-self.start>=self.delays[k] and
                 (k not in self.seen or now-self.seen[k]>=self.intervals[k])]

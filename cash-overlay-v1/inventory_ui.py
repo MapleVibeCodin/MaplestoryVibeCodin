@@ -12,6 +12,19 @@ def clip(rect, shape):
     x0,y0=max(0,x),max(0,y); x1,y1=min(W,x+w),min(H,y+h)
     return (x0,y0,x1-x0,y1-y0) if x1>x0 and y1>y0 else None
 
+
+def etc_view_marker(frame, windows):
+    """The scroll thumb distinguishes different views of the same ETC tab."""
+    for window in windows:
+        if window.get("page") != "etc":
+            continue
+        x, y, w, h = window["box"]
+        bar = frame[y+round(h*.22):y+round(h*.81), x+round(w*.93)].astype(np.int16)
+        blue = np.flatnonzero(bar[:, 0] - bar[:, 2] > 35)
+        if len(blue):
+            return int(np.median(blue))
+    return None
+
 class InventoryDetector:
     def __init__(self):
         self.titles=[(kind,cv2.imdecode(np.frombuffer(base64.b64decode(data),np.uint8),0),ox,oy,wh)

@@ -13,7 +13,7 @@ class HybridTests(unittest.TestCase):
         self.assertEqual(context_at({'monotonic':2},3)[1],1)
     def test_reminders(self):
         r=Reminders(0)
-        self.assertEqual(r.due(20),['map'])
+        self.assertEqual(r.due(20),['map','etc'])
         r.observe(80,['etc','pet','use'],'Map')
         self.assertEqual(r.due(80),[])
         self.assertIn('map',r.due(260))

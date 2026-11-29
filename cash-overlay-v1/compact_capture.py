@@ -26,17 +26,19 @@ class EvidencePolicy:
                 result.append((name,box))
         return result
 
-def export_session(folder,destination):
+def export_session(folder,destination,exclude=()):
     """Export only local recorded evidence; retain originals and never overwrite ZIPs."""
     folder=Path(folder); destination=Path(destination);destination.mkdir(parents=True,exist_ok=True)
     stamp=datetime.now().strftime("%Y%m%d_%H%M%S_%f")
     target=destination/("Maple_Research_"+stamp+".zip")
     temp=target.with_suffix(".zip.part")
+    excluded=set(exclude)
     try:
         with zipfile.ZipFile(temp,"x",compression=zipfile.ZIP_DEFLATED,compresslevel=3) as z:
             for f in sorted(folder.rglob("*")):
-                if f.is_file() and not f.is_symlink() and not f.name.endswith(".part"):
-                    z.write(f,f.relative_to(folder))
+                relative=f.relative_to(folder)
+                if f.is_file() and not f.is_symlink() and not f.name.endswith(".part") and relative.as_posix() not in excluded:
+                    z.write(f,relative)
         with zipfile.ZipFile(temp) as z:
             if z.testzip() is not None:raise OSError("ZIP CRC failure")
         os.replace(temp,target)

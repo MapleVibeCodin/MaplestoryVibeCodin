@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from cash_core import CashLedger, NPC, append_snapshot
 from screenshots import ScreenshotStore, INTERVAL_SECONDS, encode_lossless
-from inventory_ui import InventoryDetector
+from inventory_ui import InventoryDetector, etc_view_marker
 from hybrid_capture import Reminders, context_at, evidence_regions, save_crops, png_bytes, jpeg_bytes
 
 os.environ["MAPLE_EXP_DATA"] = str(Path(os.environ["LOCALAPPDATA"]) / "MapleCashOverlayV1")
@@ -21,7 +21,7 @@ import maple_exp as base
 
 base.WINDOW_TITLE = "Maple Cash Overlay"
 base.OLD_TITLES = ()
-base.VERSION = "Cash 2.5"
+base.VERSION = "Cash 2.6"
 base.DEFAULTS.update(hud_layout="full", hud_repot=False, hud_scale=0.45,
                      hud_theme="steel", hotkeys_on=False, gap_seconds=120)
 base.LOGGING = True
@@ -41,6 +41,7 @@ class CashApp(OriginalApp):
         self.reminders = Reminders()
         self.inventory_detector = InventoryDetector()
         self.last_saved_pages = ()
+        self.last_etc_view = None
         self.last_reference = -1e9
         self.last_rich = -1e9
         self.last_capture_time = None
@@ -210,7 +211,9 @@ class CashApp(OriginalApp):
                                 windows = self.cached_inventory_windows if rich else []
                                 pages = tuple(sorted(v['page'] for v in windows if v['page']))
                                 map_name = ctx.get('map') if ctx and not ctx.get('map_uncertain') and age<=3 else None
-                                changed = bool(rich and pages and pages != self.last_saved_pages)
+                                etc_view = etc_view_marker(img,windows) if rich else None
+                                changed = bool(rich and pages and (pages != self.last_saved_pages
+                                               or (etc_view is not None and etc_view != self.last_etc_view)))
                                 marker = (ctx.get('level'),ctx.get('exp')) if ctx and ctx.get('exp_confident') else None
                                 exp_changed = bool(marker and self.last_exp_marker and marker != self.last_exp_marker)
                                 if marker: self.last_exp_marker = marker
@@ -252,6 +255,8 @@ class CashApp(OriginalApp):
                                     self.reminders.observe(capture_at,[p for p in pages if 'inventory_'+p in saved],map_name)
                                     if rich:
                                         self.last_saved_pages=pages
+                                        if 'inventory_etc' in saved or 'etc' not in pages:
+                                            self.last_etc_view=etc_view
                                         self.last_rich=capture_at
                                     self.last_capture_time=capture_at
                                     if map_name: self.last_capture_map=map_name
@@ -493,10 +498,13 @@ class CashApp(OriginalApp):
 
     def close(self):
         if getattr(self,'auto_started',False) and not self.stop_evt.is_set():
-            missing=[k for k in ('etc','use','pet') if time.monotonic()-self.reminders.seen.get(k,-1e9)>90]
+            now=time.monotonic()
+            missing=[k for k in ('use','pet') if now-self.reminders.seen.get(k,-1e9)>90]
+            if not self.reminders.etc_endpoints_seen(now):
+                missing.insert(0,'paired Etc stack views')
             if missing:
                 from tkinter import messagebox
-                if not messagebox.askyesno('Finish recording?', 'Recent inventory evidence missing: '+', '.join(missing)+'. Pickup tracking does not require inventory. Finish anyway?'):
+                if not messagebox.askyesno('Finish recording?', 'Inventory evidence missing: '+', '.join(missing)+'. To improve loot recovery, show the same Etc stacks at the beginning and end of the run. Finish with available evidence?'):
                     return
         self._export(True)
         self.stop_evt.set()
@@ -510,8 +518,17 @@ class CashApp(OriginalApp):
         mini=self.screenshot_store.folder/'minimap_observations.jsonl'
         if hasattr(self,'minimap_thread') and not self.minimap_thread.is_alive() and mini.is_file():
             self._journal('minimap_file',time.monotonic(),file=mini.name,file_sha256=hashlib.sha256(mini.read_bytes()).hexdigest())
-        if (not hasattr(self,'message_thread') or not self.message_thread.is_alive()) and (not hasattr(self,'notification_thread') or not self.notification_thread.is_alive()):
-            for kind,name in (('notification_source_file','message_evidence/lines.jsonl'),('notification_result_file','notification_events.jsonl')):
+        message_complete=not hasattr(self,'message_thread') or not self.message_thread.is_alive()
+        notification_complete=not hasattr(self,'notification_thread') or not self.notification_thread.is_alive()
+        omit=()
+        if message_complete:
+            seals=[('notification_source_file','message_evidence/lines.jsonl')]
+            if notification_complete:
+                seals.append(('notification_result_file','notification_events.jsonl'))
+            else:
+                omit=('notification_events.jsonl',)
+                self._journal('notification_export_deferred',time.monotonic(),file=omit[0])
+            for kind,name in seals:
                 p=self.screenshot_store.folder/name
                 if p.is_file():self._journal(kind,time.monotonic(),file=name,file_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
         if self.combat_recorder and not self.screenshot_thread.is_alive():
@@ -520,7 +537,12 @@ class CashApp(OriginalApp):
                 self._journal('combat_video_manifest',time.monotonic(),file='combat_video/manifest.json',file_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest())
             except Exception as exc: base.log_error('combat video close',exc)
         self._journal('close',time.monotonic())
-        if hasattr(self,'screenshot_store') and (not hasattr(self,'screenshot_thread') or not self.screenshot_thread.is_alive()) and (not hasattr(self,'minimap_thread') or not self.minimap_thread.is_alive()) and (not hasattr(self,'message_thread') or not self.message_thread.is_alive()) and (not hasattr(self,'notification_thread') or not self.notification_thread.is_alive()):
+        if hasattr(self,'screenshot_store') and (not hasattr(self,'screenshot_thread') or not self.screenshot_thread.is_alive()) and (not hasattr(self,'minimap_thread') or not self.minimap_thread.is_alive()) and message_complete:
+            loot = None
+            try:
+                from loot_report import report_folder as report_loot
+                loot=report_loot(self.screenshot_store.folder,base.find_tesseract())
+            except Exception as e: base.log_error('saving ETC loot reconciliation',e)
             try:
                 import json
                 from quick_report import report_folder
@@ -529,7 +551,8 @@ class CashApp(OriginalApp):
                 from minimap_report import report_minimap
                 report_minimap(self.screenshot_store.folder)
                 from notification_report import summarize
-                summarize(self.screenshot_store.folder)
+                if notification_complete:
+                    summarize(self.screenshot_store.folder,loot=loot)
             except Exception as e: base.log_error('saving quick report',e)
             try:
                 from species_report import report_folder
@@ -547,7 +570,7 @@ class CashApp(OriginalApp):
                     with winreg.OpenKey(winreg.HKEY_CURRENT_USER,r'Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders') as key:
                         downloads=Path(os.path.expandvars(winreg.QueryValueEx(key,'{374DE290-123F-4565-9164-39C4925E467B}')[0]))
                 except OSError: pass
-                archive=export_session(self.screenshot_store.folder,downloads)
+                archive=export_session(self.screenshot_store.folder,downloads,exclude=omit)
                 print('Session ZIP:',archive,flush=True)
                 import subprocess
                 subprocess.Popen(['explorer.exe','/select,',str(archive)])
