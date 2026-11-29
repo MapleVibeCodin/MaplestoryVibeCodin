@@ -506,3 +506,7 @@ Read [full repository resume protocol](2026-11-29-full-repository-resume.md) on 
 ## 2026-11-29 — Maple Research Scanner v2.6 ETC loot failsafe
 
 Read [the permanent fix and replay evidence](../cash-overlay-v1/fixes/2026-11-29-v26-etc-loot-failsafe.md) before changing loot recognition. Use the exact commit introducing that file to install v2.6. Do not use secondary OCR file existence or a zero accepted-row count as authority for no loot. Read sealed primary receipts and same-window, compatible ETC inventory changes, and never add overlapping sources. Capture ETC scroll views, report missing evidence explicitly, and keep raw evidence private. Always lead with EXP/hr, wallet mesos/hr and wallet plus known NPC sell-back/hr. Exclude potion costs. 97 offline Windows tests passed and 29 local exports replayed. New in-game capture and full installation remain unverified. Preserve all earlier benchmark and runtime files.
+
+## 2026-11-29 — continuous chat commands
+
+Use the [exact save and resume prompts](2026-11-29-continuous-chat-commands.md). The verified prior transcript checkpoint is `76e7c6dab532ab4e82b9eea547508fa7e75dc5e2`. Verify live main independently before resuming. v2.6 runtime `f15375f27f622946586dd3e8dfbab83da118d614`. This entry documents the handoff workflow. Full historical recovery, local installation, and fresh in-game validation remain incomplete.
