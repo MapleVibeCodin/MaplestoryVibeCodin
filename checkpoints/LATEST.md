@@ -557,3 +557,7 @@ Use the [exact save and resume prompts](2026-11-29-continuous-chat-commands.md).
 
 ## 2026-11-30 — accessible current conversation archive
 - [Maximum recovery and Lorang and Clang verbatim exchange](2026-11-30-maximum-recovery-and-lorang-clang-verbatim-exchange.md), 294 lines, exact remote readback at `27ee8b26e483a0bfd221f7819f274bdcbf25d65c`. Original 20-point instruction, assistant commentary and responses, visible data and comparisons, upload annotation and latest exact user archival request. Rich UI converted to plain Markdown; private raw recording, internal tool operations, unavailable history and not-yet-produced final confirmation excluded explicitly. Concurrent updates preserved. No runtime changes or new tests. Prior coverage ledger remains incomplete.
+
+
+## 2026-11-30 — Primeval Forest III recovery (partial)
+- [Session evidence and selected verbatim exchange](2026-11-30-primeval-forest-iii-partial-verbatim.md), archive commit `ea99625cd60e8c3cf5684e97efae2cfaba5d054e`. Remote file readback obtained. Full transcript and original command blocks remain outstanding; no claim of exhaustive recovery. Reported full session 143,973 EXP/hr, 69,367 wallet mesos/hr, 79,667 including incomplete recognized NPC loot. Preserve original recordings privately. No runtime changes.
