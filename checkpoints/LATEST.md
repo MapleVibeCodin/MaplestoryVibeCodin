@@ -564,3 +564,8 @@ Use the [exact save and resume prompts](2026-11-29-continuous-chat-commands.md).
 
 
 - [User-supplied Primeval III verbatim text](2026-11-30-primeval-iii-user-supplied-verbatim.txt) — exact remote readback passed; original figures preserved without correction. Archive commit `df7298689d954873b7c33e58b72878456f12fd47`.
+
+
+## 2026-11-30 — attack-reset discussion archive (documentation only)
+
+Read [accessible verbatim attack-reset exchange](2026-11-30-attack-reset-verbatim.md), archive commit `f99522eba8ce70f95054ef9a1d9ee6a7f2016c3e`, blob `c0fa16093f71b32a522a996e5eb14e889f73f491`. Exact archive readback passed. Includes visible user and assistant text, timing table, research tables, Reddit quotation, citation markers, and original timeline representation. Screenshot described, not embedded; original search tool outputs/URLs unavailable, historical source claims not independently verified. Current Classic World reset behavior remains unconfirmed. No runtime changes, new game tests, exhaustive repository recovery, or private media upload. Preserve existing history and prior runtime/handoff pointers.
