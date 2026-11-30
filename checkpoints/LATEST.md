@@ -561,3 +561,6 @@ Use the [exact save and resume prompts](2026-11-29-continuous-chat-commands.md).
 
 ## 2026-11-30 — Primeval Forest III recovery (partial)
 - [Session evidence and selected verbatim exchange](2026-11-30-primeval-forest-iii-partial-verbatim.md), archive commit `ea99625cd60e8c3cf5684e97efae2cfaba5d054e`. Remote file readback obtained. Full transcript and original command blocks remain outstanding; no claim of exhaustive recovery. Reported full session 143,973 EXP/hr, 69,367 wallet mesos/hr, 79,667 including incomplete recognized NPC loot. Preserve original recordings privately. No runtime changes.
+
+
+- [User-supplied Primeval III verbatim text](2026-11-30-primeval-iii-user-supplied-verbatim.txt) — exact remote readback passed; original figures preserved without correction. Archive commit `df7298689d954873b7c33e58b72878456f12fd47`.
