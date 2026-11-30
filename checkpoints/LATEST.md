@@ -538,3 +538,8 @@ Use the [exact save and resume prompts](2026-11-29-continuous-chat-commands.md).
 - [Incremental coverage ledger](2026-11-30-maximum-recovery-continuation-155eed4.md): initial main 155eed474b5e5f698f3f189ec2ffac7c6da50e4a verified twice; concurrent Lorang and Clang update preserved; 44 scanner runtime blobs match v2.6 f15375f27f622946586dd3e8dfbab83da118d614. No runtime changes or new tests.
 - [Personal farming register](../cash-overlay-v1/research/personal-farming-session-register.tsv): short Lorang trial and two unqualified historical intervals appended with explicit uncertainty. External video research excluded from personal rankings. Exact readback passed.
 - Resume at Scanner Nov 20/UPDATE_FM_RUSH.ps1 line 1; also complete unfinished required handoff ranges and historical trees. Wallet OCR failure cause remains unresolved. Full account transcript, raw evidence and exhaustive repository recovery remain incomplete.
+
+
+## 2026-11-30 — recovery continuation, concurrent main reconciled
+- [Coverage extension](2026-11-30-maximum-recovery-progress-155eed4.md): first unread baseline path `Scanner Nov 20/browser_extension/background.js`, line 1. Prior reviewed handoff prefixes verified identical; new append ranges reviewed. Full recovery incomplete.
+- [Farming register](../cash-overlay-v1/research/personal-farming-session-register.tsv): 56 indexed records/candidates; concurrent records retained, duplicate Valley reference excluded from independent count. Older Dark Cave and Excavation II NPC-inclusive figures restored from historical ledger, no potion costs. No runtime edits, new tests or raw replay.
