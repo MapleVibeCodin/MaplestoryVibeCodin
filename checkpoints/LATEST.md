@@ -527,3 +527,9 @@ Use the [exact save and resume prompts](2026-11-29-continuous-chat-commands.md).
 
 ## 2026-11-30 — Lorang and Clang recording
 - Cash 2.6, level 48 Assassin; archive CRC passed. EXP 91134/h observed, 73110/h elapsed; manually recovered wallet 36381/h and known NPC-inclusive 51603/h (241.939s wallet). See [benchmark](../cash-overlay-v1/research/2026-11-30-lorang-and-clang-manual-wallet-recovery.md) and [session register](../cash-overlay-v1/research/personal-farming-session-register.tsv). Wallet OCR failure remains unresolved; no runtime edits or new tests. Full historical recovery remains incomplete; prior coverage ledger unchanged. Raw media and account identifiers omitted.
+
+## 2026-11-30 — maximum recovery pass 02 (partial)
+- Starting main `155eed474b5e5f698f3f189ec2ffac7c6da50e4a` independently verified; 546 current blobs enumerated; all 44 scanner runtime blobs match v2.6 release `f15375f27f622946586dd3e8dfbab83da118d614`. No runtime edits or new tests.
+- [Pass 02 coverage and evidence limitations](2026-11-30-maximum-recovery-pass-02.md): five additional baseline files fully reviewed. Next baseline path `Scanner Nov 20/UPDATE_FM_RUSH.ps1` line 1; unread large handoff ranges and historical coverage remain.
+- [Farming register](../cash-overlay-v1/research/personal-farming-session-register.tsv) now has 49 indexed rows, including three newly recovered historical reports (Forest Up North VIII, Valley of Death, East Rocky Mountain VII). Raw recordings not retrieved; no invented missing values or complete account-history claim. Preserve earlier records and all provenance.
+- Concurrent Lorang and Clang update preserved; initial non-fast-forward write rejected; rebuilt on newer main `8c0ce0fdf2324ed9f5df6668164d411bd6f39b24`.
