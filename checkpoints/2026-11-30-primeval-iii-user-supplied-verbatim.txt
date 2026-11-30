@@ -1,0 +1,149 @@
+5 min prim forest 3 top playform. 
+Party of 3, 55 fp, 43 sin, 47 sin (me)
+
+Start
+64.23%
+2053k
+181 blue aquamander tail 
+103 raffle petal
+
+5 min afk top  forest 3
+End
+66.45
+2059k
+215 blue
+114?petal
+Prim Forest 3 — Top platform AFK
+EXP/hour
+26.64%
+Raw mesos/hour
+72,000
+Party: Lv. 55 F/P, Lv. 43 Assassin, Lv. 47 Assassin (you).
+
+Duration: 5 minutes, AFK.
+
+Metric
+
+Start
+
+End
+
+Gain/hr
+
+EXP
+
+64.23%
+
+66.45%
+
+26.64%
+
+Mesos
+
+2,053k
+
+2,059k
+
+72k
+
+Blue Aquamander Tail
+
+181
+
+215
+
+408
+
+Raffle Petal
+
+103
+
+~114
+
+~132
+
+Total mesos including NPC loot
+NPC prices: Aqumander Tail = 43 mesos, Raffle Petal = 40 mesos. 
+
+NiaMeowDB
++1
+
+Income source
+
+Per 5 min
+
+Per hour
+
+Raw mesos
+
+6,000
+
+72,000
+
+Aqumander Tail
+
+1,462
+
+17,544
+
+Raffle Petal
+
+440
+
+5,280
+
+Total
+
+7,902
+
+94,824
+
+Projected AFK returns
+Duration
+
+EXP (Lv. 47 equivalent)
+
+Total mesos
+
+30 min
+
+13.32%
+
+47,412
+
+1 hour
+
+26.64%
+
+94,824
+
+2 hours
+
+53.28%
+
+189,648
+
+4 hours
+
+106.56%
+
+379,296
+
+8 hours
+
+213.12%
+
+758,592
+
+Estimated time to level 48: 1 hour 16 minutes.
+
+This is a promising AFK baseline, generating nearly 95k mesos/hour while gaining substantial EXP.
+
+Potion costs and equipment drops are excluded. Petal count is assumed to be 114. A longer test would establish whether these rates are sustainable.
+
+
+
+
+
+Draggable item chatgpt:conversation:6b0d5ccd-431c-83e9-8fd9-addd134dd306 was dropped over droppable area sidebar-thread-container:chats
+45K
