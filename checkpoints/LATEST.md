@@ -533,3 +533,8 @@ Use the [exact save and resume prompts](2026-11-29-continuous-chat-commands.md).
 - [Pass 02 coverage and evidence limitations](2026-11-30-maximum-recovery-pass-02.md): five additional baseline files fully reviewed. Next baseline path `Scanner Nov 20/UPDATE_FM_RUSH.ps1` line 1; unread large handoff ranges and historical coverage remain.
 - [Farming register](../cash-overlay-v1/research/personal-farming-session-register.tsv) now has 49 indexed rows, including three newly recovered historical reports (Forest Up North VIII, Valley of Death, East Rocky Mountain VII). Raw recordings not retrieved; no invented missing values or complete account-history claim. Preserve earlier records and all provenance.
 - Concurrent Lorang and Clang update preserved; initial non-fast-forward write rejected; rebuilt on newer main `8c0ce0fdf2324ed9f5df6668164d411bd6f39b24`.
+
+## 2026-11-30 — maximum recovery continuation (partial)
+- [Incremental coverage ledger](2026-11-30-maximum-recovery-continuation-155eed4.md): initial main 155eed474b5e5f698f3f189ec2ffac7c6da50e4a verified twice; concurrent Lorang and Clang update preserved; 44 scanner runtime blobs match v2.6 f15375f27f622946586dd3e8dfbab83da118d614. No runtime changes or new tests.
+- [Personal farming register](../cash-overlay-v1/research/personal-farming-session-register.tsv): short Lorang trial and two unqualified historical intervals appended with explicit uncertainty. External video research excluded from personal rankings. Exact readback passed.
+- Resume at Scanner Nov 20/UPDATE_FM_RUSH.ps1 line 1; also complete unfinished required handoff ranges and historical trees. Wallet OCR failure cause remains unresolved. Full account transcript, raw evidence and exhaustive repository recovery remain incomplete.
