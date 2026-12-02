@@ -1,0 +1,732 @@
+
+START GITHUB MEMORY — MAXIMUM RECOVERY, NO SKIPPING
+Repository:
+https://github.com/MapleVibeCodin/MaplestoryVibeCodin
+
+
+Last independently verified remote main:
+966b56c3c95abd9b7353a69574cee533de97b1be
+
+
+Treat this SHA as a historical checkpoint. Always retrieve actual current remote main.
+
+MANDATORY 20-POINT RECOVERY PROTOCOL
+Fetch actual remote main and independently verify its commit SHA through two separate methods.
+Read these four required files completely:
+AGENTS.md
+checkpoints/LATEST.md
+checkpoints/2026-11-29-full-repository-resume.md
+cash-overlay-v1/NEXT_CHAT_HANDOFF.md
+Read the newest supplements and all commits subsequent to the last verified checkpoint. Do not assume LATEST.md includes every newer supplement.
+Recover the entire accessible repository, including all projects, directories, source files, historical versions, branches, commits, backups, transcripts, datasets, implementations, calculations, decisions, failures, fixes and regression tests.
+Search my entire accessible ChatGPT conversation history. Use alternative keywords, dates, project names, historical terminology and related conversations. Do not restrict recovery to recent chats or saved memory summaries.
+Reconcile GitHub, accessible ChatGPT history, uploaded evidence and personal memory. GitHub is the permanent project source of truth, but newer verified evidence supersedes older information.
+Maintain a resumable path/blob/range coverage ledger containing commit SHA, path, blob SHA, reviewed line ranges, total available content, recovery status and precise blockers. Never mark an enumerated file as reviewed unless its contents were actually reviewed.
+Read large files in contiguous ranges without skipping. If tool output is truncated, retrieve smaller ranges. Deduplicate identical blobs only with documented path-to-blob coverage.
+Preserve all historical information. Never delete, overwrite or silently replace existing files. Create append-only dated supplements and new ledgers.
+Recover every accessible farming session, regardless of character level, map, duration, success or failure. Maintain a deduplicated individual session database with evidence provenance.
+For each farming session, recover:
+Date and map
+Level and class
+Training method
+Duration
+EXP gained
+Wallet meso change
+ETC loot and NPC prices
+NPC-inclusive income
+Monster counts
+Potion consumption
+Source evidence
+Confidence and discrepancies
+Always report these metrics first when analyzing farming:
+EXP/hour
+Wallet mesos/hour
+Wallet mesos plus known NPC loot/hour
+Exclude potion costs from these three primary metrics. Track consumable use separately.
+
+Separate directly observed, reconstructed, previously reported, estimated and missing information. Never present assumptions as verified data.
+Recover and perform the ten established continuity checks. Distinguish static review, historical test evidence and newly executed tests.
+Do not repeat completed work. Check historical decisions, implementations, failed approaches and previous calculations before beginning new work.
+Archive every accessible project-related user message and assistant response word for word, including exact commands, results, corrections, calculations and failures. Structured summaries are additional indexes, not replacements for verbatim transcripts.
+For each resolved implementation failure, preserve its symptom, demonstrated root cause, fix, regression fixture and actual test result. Consult existing failure records before modifying related code.
+After substantive exchanges, append new research, dialogue and evidence to GitHub. Commit and verify exact remote content readback. Verify actual remote main again.
+Keep sensitive personal information, credentials, private raw screenshots and restricted data out of public GitHub. Explicitly identify unavailable or redacted portions. Never claim exhaustive recovery or complete archival without evidence.
+Execute rather than explain. Use normal ChatGPT conversation. Do not suggest Work or Codex. For Windows commands, provide one complete copy-paste PowerShell command. Preserve all existing backups. Do not promise background work.
+LATEST NX RESEARCH
+Read:
+
+
+checkpoints/2026-12-02-2302-nx-cozyfm-master-handoff.md
+
+
+checkpoints/2026-12-02-nx-crate-release-catalog.csv
+
+
+checkpoints/2026-12-02-nx-liquidity-rotation-supplement.md
+
+
+checkpoints/2026-12-02-public-nx-daily-sales-extract.csv
+
+
+The verified crate catalog contains 376 unique cosmetic reward names across eight fashion crates.
+
+
+Historical market spreadsheet:
+
+
+Historical dataset contains 7,141 daily sales records covering 267 Cash Shop items. Daily sold medians are not arithmetic means. Seller counts are snapshots, not historical daily inventory.
+
+
+Preserve and continue research on:
+
+Daily sold prices
+Daily sales volume
+Current market supply
+Number of suppliers
+Sales per supplier
+Equipment popularity
+Newly equipped items
+Pull probabilities
+Release dates
+Discontinuation dates
+Supply depletion
+Historical price appreciation
+Short-term liquidity
+Long-term scarcity
+Profitable entry prices
+Do not confuse cumulative or rolling wearers with newly equipped copies.
+
+FASHION ROTATION DATES
+Founder: October 6–October 28, 2026.
+Grand Launch: October 21–November 4.
+Halloween: October 28–November 4.
+Teddy Bear: November 4–November 18.
+Tania: November 18–December 2.
+Black Friday: November 25–December 2.
+Pink Angel: December 2–December 16.
+Aurora Season 1: October 6–January 13, 2027.
+
+
+Crates have seven-day durations. Distinguish the actual sale-end date from the modeled final opening date. Do not assume permanent discontinuation or that items cannot return in future rotations.
+
+COZYFM DISCORD ALERTS — EXACT WORKING SYNTAX
+/alert add item:Cat Soul price:30% min:60000
+
+
+Template:
+
+
+/alert add item:{EXACT ITEM NAME} price:30% min:60000
+
+
+The item name is the variable.
+
+
+Never add "under usual" or "follows the market" to the price parameter. Those words caused the parser to reject commands.
+
+
+Do not convert percentages into fixed prices unless explicitly requested.
+
+
+When I paste a HeneFM market page, extract all exact item names and immediately provide the alert commands in a plain copyable code block.
+
+
+Preserve ordering, spelling, apostrophes, hyphens and parentheses.
+
+
+Identify duplicates across previous batches. Do not claim commands have actually been submitted to Discord.
+
+
+Six historical batches have been archived, containing 144 generated commands and 141 unique item names.
+
+CURRENT TRAINING OBJECTIVE — LEVEL 50 ASSASSIN
+My latest stated level is 50.
+
+
+Recover my latest verified equipment, stats and damage range.
+
+
+Primary objectives:
+
+Maximize pure mesos/hour.
+Maximize EXP/hour.
+Identify the best training maps.
+Find guaranteed one-hit and two-hit monster thresholds.
+Find the cheapest equipment upgrades that unlock new thresholds.
+Optimize accuracy, movement and realistic spawn coverage.
+Calculate damage increase per meso spent.
+Calculate equipment upgrade payback periods.
+Recover equipment screenshots and historical claw sales from:
+
+
+
+
+Use the actual Classic World Lucky Seven damage formula. Cross-check three independent calculators or implementations where possible.
+
+
+Distinguish minimum, maximum, expected, critical and noncritical damage. Calculate actual one-hit and two-hit kill probabilities, not just average damage.
+
+
+Evaluate upgrade budgets of 500k, 1M, 2M, 5M and 10M mesos.
+
+
+Do not assume older equipment is still equipped.
+
+MAP RESEARCH
+Recover all previously researched maps and sessions, including:
+
+
+Monkey Forest II
+Forgotten Entrance I, II and III
+Forgotten Hollow
+Hot Sand
+Remains Tomb I
+Dangerous Croko I
+Prim Forest III
+Faded Canopy
+Cold Eyes
+Stone Golems
+Red Drakes
+Zombie Lupins
+Aquamanders
+Duskmanders
+
+
+Expand beyond these maps.
+
+
+Research monster HP, EXP, defense, accuracy requirements, meso drops, ETC NPC values, spawn interval, realistic spawn count, platform structure and Assassin coverage.
+
+
+Prioritize monsters that can consistently be killed in one or two attacks.
+
+MAPLE RESEARCH SCANNER
+Recover the actual newest scanner source, runtime, installer, historical fixes and installed-state evidence.
+
+
+Previously established v2.7 launch command:
+
+
+Start-Process (Join-Path ([Environment]::GetFolderPath('Desktop')) 'Maple Research Scanner v2.7.lnk')
+
+
+Verify that this is still the latest version before using it.
+
+
+Preserve raw local evidence and backups.
+
+
+Continue improving passive research on movement efficiency, monster positioning, damage taken, kill timing, spawn patterns, neglected platforms, player population, inventory reconciliation and missed EXP opportunities.
+
+FINAL RECOVERY REPORT
+Before claiming recovery is complete, provide:
+
+Actual current remote main SHA.
+Latest verified project versions.
+Files and ranges actually reviewed.
+Recovery coverage and remaining gaps.
+Latest verified research checkpoints.
+Current outstanding tasks.
+Verbatim archive status.
+Exact remote readback verification.
+If exhaustive recovery cannot be completed in one response, preserve the coverage ledger and explicitly identify the first unread ranges. Never silently skip material or claim completion.
+
+
+The latest user request determines which project to work on. Retain every other project separately.
+
+
+START RECOVERY NOW.
+
+…
+GitHub memory recovery — December 2, 2026
+Remote main independently verified
+
+Actual remote main at start of recovery:
+
+966b56c3c95abd9b7353a69574cee533de97b1be
+
+Both GitHub's branch endpoint and Git reference endpoint returned the same SHA. It matches your supplied historical checkpoint.
+
+Repository property
+
+Verified result
+
+Repository access
+
+Read and write
+
+Default branch
+
+main
+
+Visibility
+
+Public
+
+Latest commit time
+
+December 2, 23:03:34 Taiwan time
+
+Latest commit
+
+Append corrected CozyFM alert batches and latest master continuation handoff
+
+Newer commits at initial verification
+
+None
+
+View verified commit
+
+All existing files, historical commits and backups are to remain intact. Recovery is append-only.
+
+1. Recovered project state
+Live farming scanner
+v2.6
+Underlying capture engine
+Research launcher
+v2.7
+Additive compact export
+Fashion crate catalog
+376
+Reward records across 8 crates
+Historical NX dataset
+7,141
+Daily sales records
+Project
+
+Latest recovered version
+
+Maple live scanner
+
+v2.6
+
+Maple Research launcher
+
+v2.7
+
+FM Rush desktop
+
+v24.63.6
+
+FM Rush browser extension
+
+v24.56.1
+
+CozyFM alerts
+
+144 commands, 141 unique names, per archived handoff
+
+Assassin
+
+Level 50
+
+The December 2 training supplement documents actual use of the v2.7 core export. It does not establish that the v2.6 live capture engine was replaced. Stages 3–5 are documented designs, not qualified production implementations.
+
+Scanner launch command:
+
+Start-Process (Join-Path ([Environment]::GetFolderPath('Desktop')) 'Maple Research Scanner v2.7.lnk')
+
+Sources: Scanner handoff · December 2 training supplement
+
+2. NX research recovered
+I also accessed the original NX Market History spreadsheet. Its Daily history tab contains 7,142 grid rows, including the header, consistent with the 7,141 data records in the GitHub CSV. No spreadsheet edits were made.
+
+Fashion crate
+
+Release
+
+Sale end
+
+Rewards
+
+Founder
+
+Oct 6
+
+Oct 28
+
+50
+
+Grand Launch
+
+Oct 21
+
+Nov 4
+
+50
+
+Halloween
+
+Oct 28
+
+Nov 4
+
+50
+
+Teddy Bear
+
+Nov 4
+
+Nov 18
+
+50
+
+Tania
+
+Nov 18
+
+Dec 2
+
+50
+
+Black Friday
+
+Nov 25
+
+Dec 2
+
+50
+
+Pink Angel
+
+Dec 2
+
+Dec 16
+
+50
+
+Aurora Season 1
+
+Oct 6
+
+Jan 13, 2027
+
+26
+
+These are recovered rotation records, not fresh confirmation of live Cash Shop availability or permanent retirement.
+
+CozyFM syntax
+/alert add item:Cat Soul price:30% min:60000
+Retain exact item names, percentage-based pricing and the 60,000 minimum. Do not add extra language to the price parameter.
+
+Sources: Master NX handoff · Crate catalog · Historical sales CSV
+
+3. Level 50 Assassin recovered
+The December 2 training supplement records the following last known gear and stats. This is historical screenshot-derived evidence, not a fresh inspection of your currently equipped items.
+
+Damage range
+392–491
+LUK
+249
+DEX
+40
+Accuracy
+120
+Total modeled WATK
+61
+Critical chance
+12%
+Equipment
+
+Last recorded relevant stats
+
+Steel Avarice +7
+
+36 ATT
+
+Work Gloves +3
+
+6 ATT, 1 crit
+
+Emerald Earrings +4
+
+8 LUK, 2 critical damage
+
+Dark Pilfer +5
+
+4 LUK, 10 ACC
+
+Old Raggedy Cape +5
+
+6 ACC
+
+Black Green-Lined Shoes +5
+
+4 DEX
+
+Brown Moon Pants (F) +7
+
+6 LUK
+
+Brown Moon (F)
+
+5 LUK
+
+Throwing stars
+
+Mokbi, 19 ATT inferred
+
+The previously modeled critical chance has an unresolved 11% versus 12% discrepancy. Mokbi is inferred from prior records and the displayed range rather than a newly verified inventory screenshot.
+
+Historical farming benchmarks
+Map
+
+EXP/hr
+
+Wallet/hr
+
+Including known NPC loot/hr
+
+Monkey Forest II
+
+122,381
+
+92,217
+
+103,943
+
+Hot Sand
+
+131,948
+
+64,605
+
+88,580
+
+Forgotten Entrance II
+
+130,720
+
+77,371
+
+85,786
+
+Lorang Lorang
+
+116,299
+
+65,747
+
+85,210
+
+Forest Up North VIII
+
+88,801
+
+64,357
+
+83,892
+
+Remains Tomb I — solo
+
+128,353
+
+65,373
+
+80,621
+
+Primeval Forest III
+
+143,973
+
+69,367
+
+79,667
+
+Decayed Tunnel II
+
+124,502
+
+62,927
+
+77,070
+
+Remains Tomb I — party
+
+109,613
+
+61,092
+
+75,286
+
+Forgotten Entrance III
+
+112,390
+
+64,988
+
+72,570
+
+Dangerous Croko I
+
+88,889
+
+51,498
+
+70,294
+
+Forgotten Entrance I
+
+119,444
+
+57,727
+
+68,572
+
+Monkey Swamp II
+
+115,651
+
+29,659
+
+49,857*
+
+Golem's Temple I
+
+104,844
+
+45,903
+
+45,990*
+
+Golem's Temple III
+
+99,263
+
+37,669
+
+40,067*
+
+Perilous Descent II
+
+93,162
+
+Unavailable
+
+Unavailable
+
+\* Conditional or incomplete loot accounting. Some other sessions use different EXP and wallet observation windows. These are historical benchmarks, not a controlled current-level comparison or an exhaustive session register.
+
+Potion costs are excluded.
+
+4. Ten continuity checks
+Check
+
+Result
+
+Remote main independently verified
+
+Passed
+
+v2.6 runtime source hashes
+
+44/44 matched
+
+v2.7 release source hashes
+
+4/4 matched
+
+Installer and launch command
+
+Recovered
+
+Journal integrity and recognition history
+
+Partial
+
+Historical regression evidence
+
+Recovered; no new tests
+
+Farming and damage research
+
+Partial
+
+Historical failures and fixes
+
+Partial
+
+Complete conversation history
+
+Partial
+
+GitHub write and exact readback
+
+Passed
+
+5. Repository recovery coverage
+Cumulative coverage, including previously reviewed unchanged blobs
+25 / 660 files
+● Fully reviewed
+25
+
+● Partial or machine-checked
+4
+
+● Unread under this recovery pass
+631
+
+The complete path/blob coverage ledger has been saved, including the precise continuation ranges.
+
+Mandatory file
+
+Remaining review
+
+AGENTS.md
+
+Lines 61–375
+
+checkpoints/LATEST.md
+
+Lines 61–579
+
+Full repository resume
+
+Fully reviewed
+
+NEXT_CHAT_HANDOFF.md
+
+Prior coverage retained; current full retrieval truncated
+
+Historical recovery separately resumes at Scanner Nov 20/UPDATE_FM_RUSH.ps1, line 1, under the historical baseline.
+
+6. GitHub updates completed
+Repository coverage ledger
+
+660 paths, blob hashes, reviewed ranges, remaining ranges and blockers.
+
+Open coverage ledger
+
+Exact remote readback passed
+Recovery report and master request archive
+
+Current master instructions, verification results, project state and recovery limitations.
+
+Open recovery report
+
+Exact remote readback passed
+7. Outstanding work
+NX: Fresh Pink Angel liquidity, profitable entry prices, market floors, sales velocity and supply depletion.
+
+Training: Current damage thresholds, equipment cost efficiency and controlled comparisons of the best farming maps.
+
+Scanner: Passive monster tracking, player localization, damage recognition, kill attribution, inventory reconciliation and spawn coverage.
+
+Recovery: Remaining source files, historical branches, individual session evidence and original conversation transcripts.
+
+Final verified checkpoint
+GitHub successfully updated
+
+Actual remote main after both append-only commits
+f6bc5532d2f844eb5e5094223d87799941222773
+
+Both independent remote endpoints agree. Both new files passed exact readback.
+No historical files were overwritten. No runtime software was modified. Your current master request was archived, subject to Markdown whitespace representation. The assistant report is a structured summary rather than a complete verbatim transcript. Exhaustive repository and account-wide conversation recovery remains incomplete.
+
+Core project continuity is established. Ready for your next MapleStory request.
+
+
+
+
+
+200k
