@@ -1,0 +1,336 @@
+START GITHUB MEMORY — MAXIMUM RECOVERY, NO SKIPPING, REUSE FIRST
+Repository:
+https://github.com/MapleVibeCodin/MaplestoryVibeCodin
+
+
+Latest verified checkpoint:
+98fe98e6d48f054d82459588ab385c86aa5b113a
+
+
+Read the following master transition file IN FULL before answering:
+
+
+https://github.com/MapleVibeCodin/MaplestoryVibeCodin/blob/main/checkpoints/2026-12-03-MASTER-TRANSITION-QUEST-PARTY-AND-NX.md
+
+
+Follow every instruction in that file and all previous master transitions it references.
+
+
+MANDATORY:
+
+Independently verify the actual latest remote main SHA twice.
+Read all required checkpoints, archives and handoff files.
+Recover previous research from GitHub, ChatGPT conversation history and the ChatGPT file Library.
+Retrieve original spreadsheets and relevant rows. Do not redo research we already completed.
+Continue the historical recovery ledger without skipping unread files.
+Perform all ten continuity checks.
+Preserve all previous projects, calculations, decisions and research.
+Never overwrite or delete historical files.
+Save accessible conversation exchanges verbatim, with necessary privacy redactions.
+Verify every new GitHub archive through exact remote readback.
+Never claim complete recovery or verbatim archival unless actually verified.
+Exclude unrelated personal conversations.
+CURRENT PROJECT:
+
+
+I am a level 50 Assassin. My friend is a level 45 Bandit. We want to complete profitable quests together, ONE QUEST AT A TIME.
+
+
+NO CITIZENSHIP QUESTS.
+
+
+Always calculate actual probability-weighted net EV using today's HeneFM trailing 24-hour average SOLD prices. Include material expenses, selling fees, prerequisites, valuable downstream quests, estimated time and shared party kill opportunities.
+
+
+Do not silently substitute outdated prices or listing floors.
+
+
+Our current quest is The Cold Spring, which unlocks A Patient Hunger. Do not assume either of us has completed it.
+
+
+Previously calculated EV:
+
+Approximately 117,616 mesos per person before Cold Eye Tail costs.
+Approximately 116,236 per person using the earlier tail price.
+50 shared Cold Eye kills, subject to verifying party kill credit.
+60 Cold Eye Tails combined.
+Next major shared questlines:
+
+Jane's Alchemist.
+Notice from the Excavation Team.
+Ronnie & the Fairies, if worthwhile.
+We decided NOT to subscribe to mesos.watch Merchant yet. Continue using HeneFM and available authorized free data sources.
+
+
+Preserve all previous NX investment research, equipment analysis, crafting EV, farming sessions, scanner development and other MapleStory projects.
+
+
+Recover everything before proceeding. Report precisely what was recovered, what remains unread, and what could not be verified.
+
+
+Continue exactly where we left off.
+
+…
+GitHub recovery — December 3, 2026
+Remote main independently verified twice
+
+Both the GitHub branch endpoint and Git reference endpoint returned the exact checkpoint you supplied:
+
+98fe98e6d48f054d82459588ab385c86aa5b113a
+
+View verified commit
+
+I retrieved and read your complete Quest Party and NX master transition and the preceding reuse-first master transition.
+
+Your reuse-first policy remains mandatory. Historical research is to be reused, with only missing evidence and dynamic prices requiring fresh research. No existing historical files will be overwritten.
+
+1. Important correction recovered from your previous chat
+Your master transition was slightly behind your actual quest progress. I found your subsequent message:
+
+ok done next (both cold done)
+
+Therefore, The Cold Spring is completed by both characters, based on your newer confirmation. We should not repeat that quest. Completion of A Patient Hunger itself is not separately confirmed.
+
+Your latest working objective was getting your level 45 Bandit friend through Jane and the Mushroom so you can synchronize Jane's Alchemist.
+
+Character
+
+Level
+
+Current progression
+
+Your Assassin
+
+50
+
+Jane's First Challenge — partially completed
+
+Friend's Bandit
+
+45
+
+Jane and the Mushroom prerequisite
+
+Both
+
+—
+
+The Cold Spring completed
+
+2. Original quest spreadsheets recovered
+Original spreadsheet
+
+Recovery status
+
+maplestory_classic_quest_ev_levels_1_to_36.xlsx
+
+260-quest dashboard recovered
+
+Maple_Classic_Level36_Top5_EV_2026-11-15.xlsx
+
+Relevant EV and material price rows recovered
+
+maplestory_classic_quest_ev_levels_36_to_46_mcwo.xlsx
+
+Jane quest and reward probability rows recovered
+
+maplestory_classic_quest_ev_37_to_46_available_only.xlsx
+
+Corrected non-citizenship quest rankings and reward rows recovered
+
+These are the original research spreadsheets, not newly reconstructed versions.
+
+3. Ten continuity checks
+Check
+
+Status
+
+Remote main SHA and ancestry
+
+Verified
+
+Runtime source versions
+
+Historical pins recovered
+
+Installer and launcher
+
+Recovered
+
+Journal integrity fixes
+
+Prior evidence recovered
+
+Recognition and loot accounting
+
+Prior evidence recovered
+
+Regression testing
+
+Prior results only
+
+Farming, equipment, crafting and NX
+
+Partial recovery
+
+Historical failures and fixes
+
+Partial recovery
+
+Conversation history and original spreadsheets
+
+Relevant records recovered
+
+New GitHub archive and exact readback
+
+Verified
+
+Repository coverage
+Tracked files before new archive
+707
+Files added since historical baseline
+47
+Historical files overwritten this turn
+0
+Files deleted this turn
+0
+Full historical recovery is not yet complete. I advanced the existing recovery ledger without resetting it.
+
+File
+
+Next unread range
+
+AGENTS.md
+
+Line 101 onward
+
+checkpoints/LATEST.md
+
+Line 96 onward
+
+UPDATE_FM_RUSH.ps1
+
+Line 51 onward
+
+Quest dialogue archive
+
+Line 26 onward
+
+Mesos.watch transcript
+
+Line 26 onward
+
+Other historical source files, large handoffs, NX supplements and branch histories remain pending. No new runtime tests were performed.
+
+4. Resume questing — Jane and the Mushroom
+메이플랜드 메랜 제인 장공퀘 재료 위치 공략
+Jane and the Mushroom
+
+NPC: Jane, Lith Harbor
+
+Minimum level: 20
+
+Your level 45 friend can complete this independently.
+
+Friend's quest checklist
+
+0/5
+
+Kill 30 Blue Mushrooms
+
+Collect 15 Blue Mushroom Caps
+
+Kill 30 Horny Mushrooms
+
+Collect 15 Horny Mushroom Caps
+
+Return to Jane in Lith Harbor
+MapleStory | Official Website
+Blue Mushroom Forest
+
+16 Blue Mushroom spawns, 342 HP each.
+
+메이플스토리 인벤 : 정보) 뿔버섯 - 메이플스토리 인벤 자유게시판
+Ant Tunnel IV
+
+41 Horny Mushroom spawns, 403 HP each.
+
+Quest requirements and maps reconfirmed. 
+
+MS-Classic
+
+Your Assassin's remaining tasks
+From your most recently recovered Jane's First Challenge progress:
+
+Requirement
+
+Last recorded
+
+Copper Drakes
+
+50/50
+
+Wraiths
+
+50/50
+
+Drake Skulls
+
+55/25
+
+Pure Water
+
+Need 1
+
+Medicine With Weird Vibes
+
+Need 25
+
+You can finish your material delivery while your friend catches up.
+
+Recovered profitability
+Quest
+
+Previous EV estimate
+
+Jane and the Mushroom
+
+302,224
+
+Jane's Alchemist, per person
+
+451,235
+
+Jane's Alchemist, both
+
+902,470
+
+These are previous partial estimates, not newly verified current net EVs. The Mushroom estimate excludes caps and uses mixed-age observations. The Alchemist estimate excludes several unpriced materials and guaranteed potion rewards.
+
+I found recent indexed HeneFM averages for the Gloves Attack Intermediate scroll and Mushmom Spore, but not a complete synchronized price set. I will not present an invented current EV. 
+
+HeneFM
++1
+
+5. GitHub updated successfully
+Append-only recovery supplement saved and verified
+
+New actual remote main:
+
+a4cfe9c4cf516412b2acac3100157254a30001fd
+
+Read the new recovery supplement
+
+Exact remote readback passed. Both independent main SHA checks matched after the write.
+
+The new archive contains your current instructions, recovered quest progress, spreadsheet references, coverage ledger supplement and continuity audit. It is not a complete verbatim archive of all historical conversations or this final assistant response.
+
+All previous research remains preserved. No citizenship quests. No mesos.watch subscription. No duplicate Cold Spring questing.
+
+Our immediate objective is to finish your friend's Jane and the Mushroom prerequisite, then synchronize both characters for Jane's Second Challenge.
+
+
+
+
+
+15K mesos
