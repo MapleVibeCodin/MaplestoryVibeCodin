@@ -1,0 +1,620 @@
+# Dec 3 — quest dialogue, accessible exact user wording and assistant excerpts
+Coverage: visible current-context quest exchanges. Exact quoted wording preserved below; Markdown/rendered UI formatting and tables in longer answers are selectively transcribed, not an exact complete transcript. Four original quest screenshots are not embedded. Earlier conversation outside current context is not recovered here. Structured research supplements retain calculations and sources. No citizenship, no private account identifiers.
+
+USER:
+get rid of any citizenship.
+
+ASSISTANT:
+Removed **all citizenship quests, donations, grade requirements and citizenship-related materials**. Here's the revised plan for your friend's level 45 Bandit.
+
+## Revised quest profitability
+
+| Priority | Quest | Expected proceeds |
+|---:|---|---:|
+| 1 | Notice from the Excavation Team | 452,565 |
+| 2 | Jane's Alchemist | 446,410 |
+| 3 | Jane and the Mushroom | 302,224 |
+| 4 | First Time Together | 124,241 |
+| 5 | An Arcforger in My Own Right! | 102,848 |
+| 6 | The Old Tree | 88,285 |
+| 7 | Ronnie & the Fairies | 83,629 |
+| 8 | A Weaponcrafter in My Own Right! | 40,671 |
+
+Combined expected proceeds
+1,640,873 mesos
+After 3% selling fees and Jane's Alchemist material costs, but before other outstanding expenses.
+
+Some quest-specific materials may require farming rather than purchasing. Stump's Teardrop must also be obtained during the excavation prerequisite chain.
+
+## Recommended completion order
+
+1. Jane and the Mushroom.
+2. Jane's Alchemist.
+3. Winston's Fossil Dig-up through Notice from the Excavation Team.
+4. First Time Together.
+5. Arcforger advancement.
+6. The Old Tree.
+7. Ronnie & the Fairies.
+8. Weaponcrafter advancement.
+
+No citizenship requirements are included. All eight reward chains can be completed by level 45, subject to their ordinary quest and crafting prerequisites.
+
+USER:
+lets just target these today : Notice from the Excavation Team
+
+452,565
+
+2
+
+Jane's Alchemist
+
+446,410
+
+3
+
+Jane and the Mushroom
+
+302,224
+
+ASSISTANT:
+Perfect. We'll focus exclusively on these three questlines today for your friend's level 45 Bandit. No citizenship, crafting advancements or other distractions.
+
+Notice from the Excavation Team 452,565
+Jane's Alchemist 446,410
+Jane and the Mushroom 302,224
+Combined expected proceeds
+1,201,199 mesos
+After selling fees and Jane's Alchemist material costs, but before other outstanding material costs.
+
+Check the current quest stages before purchasing everything. Some excavation materials are quest-specific drops, and Stump's Teardrop must be obtained during the prerequisite chain.
+
+## 4. Recommended order today
+
+| Order | Quest | Reason |
+|---:|---|---|
+| 1 | Jane and the Mushroom | Fastest reward and unlocks Alchemist |
+| 2 | Jane's Alchemist | High EV, but requires approximately 393k upfront if buying all materials |
+| 3 | Excavation Team chain | High EV, lengthy prerequisites |
+
+**Don't buy materials that will naturally drop during mandatory kills unless they're unusually cheap.** The biggest purchase to consider is the Mushmom Spore at our last observed 24-hour average of 357,800 mesos.
+
+The prices above reuse our preceding market research, not a new live refresh.
+
+USER:
+deep dive how long it may take
+
+ASSISTANT:
+# Estimated completion time — level 45 Bandit
+
+For all three quests, I would budget **approximately 3–5 hours of active gameplay**, assuming reasonably good equipment, purchased expensive materials and no major delay finding Stump's Teardrop.
+
+| Questline | Fast | Normal | Slow |
+|---|---:|---:|---:|
+| Jane and the Mushroom | 10 min | 18 min | 25 min |
+| Jane's Alchemist | 50 min | 85 min | 120 min |
+| Notice from the Excavation Team, including prerequisites | 65 min | 110 min | 155 min |
+| **Total** | **2h 5m** | **3h 33m** | **5h** |
+
+The rare Teardrop hunt can extend these estimates considerably. They are modeled playtimes, not recorded completion times for your friend's character.
+
+## 1. Jane and the Mushroom
+
+Normal completion time
+18 minutes
+Expected proceeds after fees 302,224 mesos
+Expected proceeds per hour 1,007,413
+
+| Activity | Best location | Time |
+|---|---|---:|
+| Kill 30 Blue Mushrooms | The Blue Mushroom Forest | 3–5 min |
+| Kill 30 Horny Mushrooms | Ant Tunnel IV | 3–5 min |
+| Collect 15 caps of each | While hunting | Usually included |
+| Travel and return to Jane | Lith Harbor | 4–15 min |
+| **Total** | | **10–25 min** |
+
+A level 45 Bandit should have little difficulty killing these mushrooms. The biggest time cost will be traveling, not combat.
+
+This is comfortably the best quest of the three in terms of expected mesos per minute.
+
+## 2. Jane's Alchemist — detailed time breakdown
+
+Normal completion time
+1 hour 25 minutes
+Expected net profit 446,410 mesos
+Expected profit per hour 315,113
+
+### First Challenge
+
+| Monster | Level | HP | Kills | Estimated time |
+|---|---:|---:|---:|---:|
+| Copper Drake | 45 | 2,379 | 50 | 5–10 min |
+| Wraith | 48 | 2,350 | 50 | 5–10 min |
+| Travel and quest turn-in | | | | 5–10 min |
+| **Total** | | | **100** | **15–30 min** |
+
+**East Rocky Mountain VII**
+22 Copper Drake spawn points. Best available concentration.
+
+**Line 2, Area 3**
+68 Wraith spawn points. Excellent density.
+
+### Second Challenge
+
+| Monster | Level | HP | Kills | Estimated time |
+|---|---:|---:|---:|---:|
+| Wraith | 48 | 2,350 | 50 | 5–10 min |
+| Malady | 55 | 2,998 | 50 | 8–20 min |
+| Travel and quest turn-in | | | | 7–15 min |
+| **Total** | | | **100** | **20–45 min** |
+
+**The Forest of Evil II**
+23 Malady spawn points. Approximately six maps from Ellinia.
+
+Maladies are the biggest combat concern. At level 45, your friend needs approximately **150 accuracy** for a 100% hit rate against them. Their magic attacks can also make melee combat more difficult.
+
+### Final Challenge
+
+| Monster | Level | HP | Kills | Estimated time |
+|---|---:|---:|---:|---:|
+| Dark Axe Stump | 23 | 547 | 100 | 5–10 min |
+| Drake | 50 | 2,950 | 50 | 5–15 min |
+| Travel and quest turn-in | | | | 5–20 min |
+| **Total** | | | **150** | **15–45 min** |
+
+**East Rocky Mountain V**
+25 Dark Axe Stump spawn points. Most should die in one attack.
+
+**The Tunnel That Lost Light I**
+20 Drake spawn points. Avoid Drake's Meal Table because of the level 62 Wild Kargos.
+
+The spawn counts and monster choices are based on Classic World game data.
+
+## 3. Notice from the Excavation Team
+
+Normal completion time, including prerequisites
+1 hour 50 minutes
+Expected after-fee proceeds 452,565 mesos
+Expected proceeds per hour 246,854
+Before outstanding material costs and unusual rare-drop delays.
+
+This quest is deceptive because the final task isn't particularly complicated. Unlocking it is what takes time.
+
+### Complete prerequisite breakdown
+
+| Stage | Estimated time |
+|---|---:|
+| Searching for Fossils | 5–10 min |
+| Delivering a Box of Fossils | 3–5 min |
+| Research on Plant Fossils | 5–10 min |
+| Research on Animal Fossils | 3–5 min |
+| Transporting Drake's Skull | 3–5 min |
+| Progress on Fossil Research | 4–10 min, plus rare drop hunt |
+| Planting Trees | 5–15 min |
+| Shawn's request | 3–10 min |
+| Eliminate Monsters from the Site | 10–20 min |
+| Notice from the Excavation Team | 20–45 min |
+| Additional movement and setup | 4–13 min |
+| **Total** | **65–148 min, plus rare-drop uncertainty** |
+
+The six-stage fossil questline requires traveling between Winston, Betty and Anne, and consuming a pair of Weighted Earrings.
+
+### Biggest bottleneck: Stump's Teardrop
+
+**Stump's Teardrop**
+Rare, untradeable quest drop from Dark Axe Stumps. Actual drop probability is unverified.
+
+This is the one requirement that could seriously delay today's plan. Neither the game-data guide nor the community-tested drop table provides a confirmed drop rate.
+
+At an assumed 600 Dark Axe Stump kills per hour, here's how different hypothetical drop rates affect completion time:
+
+| Assumed drop rate | Average time | Time for 95% chance |
+|---|---:|---:|
+| 2% | 5 min | 15 min |
+| 1% | 10 min | 30 min |
+| 0.5% | 20 min | 60 min |
+| 0.1% | 100 min | 5 hours |
+
+These are sensitivity calculations, not actual verified drop rates.
+
+### Eliminate Monsters from the Site
+
+One correction to the earlier shopping list: **you do not need to purchase 100 Wooden Masks and 100 Rocky Masks.** These are mandatory monster kills, not item turn-ins.
+
+| Map | Wooden Mask spawns | Rocky Mask spawns |
+|---|---:|---:|
+| Excavation Site II | 30 | 12 |
+| Excavation Site III | 8 | 17 |
+
+Start in Site II until reaching 100 Wooden Masks, then switch to Site III to finish the Rocky Mask requirement.
+
+### Final excavation quest
+
+| Map | Skeledog spawns | Mummydog spawns | Skeleton Soldiers |
+|---|---:|---:|---:|
+| Remains Tomb I | 16 | 7 | 0 |
+| Remains Tomb II | 13 | 10 | 2 |
+| Remains Tomb III | 4 | 15 | 2 |
+
+Start in Tomb I because it has no high-level Skeleton Soldiers. Switch to Tomb III once your friend finishes the Skeledog quota if they can safely handle or avoid the Soldiers.
+
+## 5. Optimal strategy for today
+
+There is one important opportunity to combine quest requirements.
+
+**Jane's Final Challenge requires 100 Dark Axe Stump kills, and the fossil research chain requires Stump's Teardrop from the same monster.**
+
+I would therefore use this order:
+
+1. Complete Jane and the Mushroom.
+2. Complete Jane's first two Alchemist challenges.
+3. Accept Jane's Final Challenge.
+4. Progress Winston and Betty's fossil chain until the Teardrop is required.
+5. Hunt Dark Axe Stumps with both quests active.
+6. Finish Jane's Final Challenge.
+7. Complete the remaining excavation quests.
+
+That allows the 100 mandatory Dark Axe Stump kills to double as attempts to obtain the rare quest drop, provided both quests are active.
+
+**Realistic target: around 3.5 hours, with roughly 1.2M mesos in expected proceeds before outstanding costs, plus EXP and incidental loot.**
+
+USER (four screenshots attached):
+This is my own level 50 assassin. find out same thing, no citizen
+
+ASSISTANT:
+# Level 50 Assassin — your personal quest priorities
+
+Your quest log is different from your friend's in one particularly important way: **you already have Planting Trees in progress.**
+
+That means you've advanced much further into the excavation prerequisite chain. You should not need to repeat Winston's lengthy fossil research, assuming the standard prerequisites were completed.
+
+Your most promising remaining quests are:
+
+| Quest | Reward | Initial priority |
+|---|---|---|
+| Planting Trees → Excavation Team | Random 10% glove attack scroll | Very high |
+| Jane the Alchemist | Random glove attack scroll | High |
+| The Alligators at the Swamp | Weapon scroll followed by cape scroll | High |
+| Building a New House For Blackbull | Selectable 10% weapon scroll | Conditional |
+| Manji's Old Gladius | Equipment and unlocks a 60% cape scroll quest | Cost-sensitive |
+| Pia's Present For a Friend | Random 10% cape stat scroll | Cost-sensitive |
+| Icarus and the Flying Medicine | Random Icarus Cape | Medium |
+| Myra's Wish | Topwear HP scroll | Low |
+| The Hearthkeeper | EXP and supplies; later rewards at 53 | Low for immediate profit |
+
+All citizenship quests are excluded. I'm also not counting any reward that requires you to advance beyond level 50.
+
+## 1. Updated profitability ranking
+
+I'm using the latest accessible HeneFM 24-hour sold averages, including the prices we recovered earlier today. Some individual snapshots are older, which I've identified where relevant.
+
+| Questline | Expected proceeds* | Estimated time | Mesos/hr** |
+|---|---:|---:|---:|
+| **The Alligators at the Swamp** | **603,151** | 30–50 min | 904,727 |
+| **Notice from the Excavation Team** | **452,565** | 40–75 min | 472,242 |
+| **Jane's Alchemist** | **446,410** | 45–85 min | 412,071 |
+| Building a New House For Blackbull | 88,471 | 5–15 min | 530,826 |
+| Ronnie & the Fairies | 83,629 | 35–60 min | 105,637 |
+| Icarus and the Flying Medicine | Not fully priced | 10–20 min | Unknown |
+| Manji's Old Gladius + follow-up | Approx. −193k | 25–50 min | Negative |
+| Pia's Present For a Friend | Likely negative | 10–20 min | Negative |
+
+*After 3% selling fees, and known material costs for Jane and Blackbull. Other outstanding costs remain undeducted.
+
+**Using midpoint completion times, not measured gameplay.
+
+**I'd do Blackbull first, Alligators second, Excavation third, and Jane last.** This prioritizes predictable income before committing approximately 393k to Jane's randomized reward.
+
+USER:
+update specifically with todays 24 hr avg. also use ev
+
+ASSISTANT:
+## December 3 — refreshed EV calculations
+
+I'm excluding all citizenship quests and using only HeneFM observations indexed today for the updated price model. Older prices will not be silently substituted.
+
+The distinction is important: **EV means the probability-weighted value of all possible rewards, minus selling fees and remaining material costs.** For selectable rewards, we choose the most valuable eligible option instead of averaging them.
+
+### Today's verified scroll prices
+
+| Scroll | Today's 24h sold average |
+|---|---:|
+| Gloves ATT 60% | 2,110,000 |
+| Gloves ATT 10% | 783,800 |
+| Gloves M.ATT 60% | 404,800 |
+| Gloves M.ATT 10% | 144,600 |
+| Cape DEX 60% | 507,200 |
+| Claw ATT 10% | 111,500 |
+
+These are December 3 indexed snapshots of trailing sold averages. HeneFM has multiple intraday snapshots with slightly different prices, and I cannot establish their exact chronological order. They are not guaranteed real-time quotes.
+
+## 1. Revised quest EV ranking
+
+| Quest | Reward EV after fees and quest cash | Verified material cost | Remaining EV before unpriced costs |
+|---|---:|---:|---:|
+| Alligators, both stages | 603,151 | 580 | **602,571** |
+| Jane's Alchemist | 839,143 | 387,908 | **451,235** |
+| Excavation Team | 451,692 | 1,240 | **450,452** |
+| Blackbull's New House | 109,661 | 23,110 | **86,551** |
+
+Only Blackbull has a fully priced material list in this refresh. The other three figures are upper bounds on net EV until the outstanding material costs are deducted.
+
+## 2. Jane's Alchemist — actual probability-weighted EV
+
+| Reward | Chance | 24h average | EV contribution |
+|---|---:|---:|---:|
+| GFA 60% | 25% | 2,110,000 | 527,500 |
+| GFA 10% | 25% | 783,800 | 195,950 |
+| GFMA 60% | 25% | 404,800 | 101,200 |
+| GFMA 10% | 25% | 144,600 | 36,150 |
+| **Total reward EV** | **100%** | | **860,800** |
+
+The Mushmom Spore alone accounts for more than 92% of the verified material investment. This is your largest financial risk among the four quests.
+
+**My priority remains Alligators → Blackbull → Excavation → Jane.** The first two have selectable rewards, while Excavation requires considerably less upfront investment than Jane.
+
+No older averages were substituted into these updated EV calculations. Exact live December 3 prices remain unverified where HeneFM only exposed cached observations.
+
+USER:
+sickkk thank you. now double check to see if you missed anything. most importantly if these quests are a pre-req for something that is valuable
+
+ASSISTANT:
+# Second audit — important quests we undervalued
+
+I found several important connections that change the previous recommendations. In particular, **The Hearthkeeper and Sabitrama's Forest of Patience should not simply be dismissed as low-value quests.**
+
+They unlock additional rewards or reduce the cost of other profitable questlines.
+
+## 1. The Hearthkeeper — important preparation for level 55
+
+This is the biggest long-term prerequisite I undervalued.
+
+Level 50 — The Hearthkeeper
+Three quests involving Duskmanders, a journal and Myewoods. You can start these now.
+
+Level 53 — The Lantern Rite
+Three additional quests ending with Hearthkeeper's Lantern furniture.
+
+Level 55 — Light Fingers
+Unlocks a random Greater Shoe Jump or Shoe Speed scroll.
+
+Level 55 — A Thief's Choice
+Unlocks a random Chaos attack scroll for one-handed swords, axes, blunt weapons or daggers.
+
+The final two chains explicitly depend on completing The Lantern Rite.
+
+Since you're already level 50 and regularly train in Forgotten Hollow, I would accept The Hearthkeeper now and complete its requirements alongside your normal training rather than make a separate trip later.
+
+## 2. Excavation Team — I missed an intermediate scroll reward
+
+The original EV calculation only included the final glove scroll. You actually receive additional rewards along the way.
+
+| Quest | Additional reward |
+|---|---|
+| Planting Trees | 614 mesos + 20 Blue Potions |
+| Shawn's Request | 775 mesos + 20 Blue Potions |
+| Eliminate Monsters from the Site | 775 mesos + random Shoe Evasion scroll |
+| Notice from the Excavation Team | Random GFA or GFMA 10% |
+
+The Shoe Evasion reward has three equally weighted possibilities: Intermediate, Greater and Chaos.
+
+I could not verify today's 24-hour average for all three Shoe Evasion scrolls, so their EV remains unpriced.
+
+## 3. Blackbull — another scroll quest you may have missed
+
+**The Settlers' Road — level 38**
+
+Requires completion of Fixing Blackbull's House, which you've presumably already completed because you have Building a New House active.
+
+- Kill 40 Cold Eyes.
+- Receive 1,199 mesos.
+- Receive a random Intermediate, Greater or Chaos Shield Accuracy scroll.
+
+The Greater scroll has a 24-hour sold average of 4,000 mesos in today's indexed data. The other two remain unverified today.
+
+### Important efficiency opportunity
+
+You also have **The Cold Spring** active.
+
+| Quest | Required monster |
+|---|---:|
+| The Settlers' Road | 40 Cold Eyes |
+| The Cold Spring | 50 Cold Eyes |
+
+Accept both quests before hunting. Provided both counters are active, killing 50 Cold Eyes can satisfy both requirements.
+
+The Cold Spring subsequently unlocks **A Patient Hunger**, a conversation quest awarding a random 100% cape stat scroll.
+
+That's potentially three quest rewards from one hunting trip.
+
+# Final revised priorities
+
+| Priority | Quest | Partial net EV |
+|---:|---|---:|
+| 1 | Alligators | 602,571 |
+| 2 | Excavation Team | 452,616 + intermediate scroll |
+| 3 | Jane's Alchemist | 451,235 |
+| 4 | Maya's Collections | 97,305 |
+| 5 | Blackbull | 86,551 |
+| 6 | Settlers' Road + Cold Spring | Unpriced |
+| 7 | The Hearthkeeper | Future unlock |
+
+Combined partial EV of the top five
+1,690,278 mesos
+Before remaining unpriced costs and additional unpriced rewards. Not guaranteed profit.
+
+**My biggest recommendation from this second audit is to accept The Hearthkeeper now.** Complete it alongside your regular Forgotten Hollow training so that when you reach levels 53–55, you're not forced to backtrack through its prerequisites.
+
+The remaining limitation is that I haven't seen your Completed tab, and several rewards lack verified same-day HeneFM prices. I've kept those separate rather than inventing complete EVs.
+
+USER:
+i just thought of something, i can party with my friend and get both done at same time. what should we do
+
+ASSISTANT:
+Absolutely. Assuming you're partying with your **level 45 Bandit friend**, you have two major overlapping questlines that are worth completing together.
+
+I also found Classic World player reports confirming that party members can receive shared quest kill credit. However, the exact eligibility conditions aren't fully documented, so test a few kills before committing to the full hunt.
+
+## 1. Best quests to complete together
+
+| Questline | You — Lv. 50 | Friend — Lv. 45 | Joint priority |
+|---|---|---|---|
+| Jane's Alchemist | In progress | Prerequisite in progress | Very high |
+| Notice from the Excavation Team | Planting Trees | Fossil research | Very high |
+| Ronnie & the Fairies | In progress | In progress | Medium |
+| The Cold Spring | In progress | In progress | Medium |
+| Alligators at the Swamp | Eligible | Requires Lv. 48 | Later |
+| Icarus Cape | Eligible | Requires Lv. 46 | Later |
+
+The key is to **synchronize your quest stages before hunting**. Kills completed before accepting the relevant stage should not be assumed to count retroactively.
+
+# 3. Optimal quest route for both of you
+
+### Phase 1 — synchronize prerequisites
+
+| You | Your friend |
+|---|---|
+| Check which Jane challenge you're on | Finish Jane and the Mushroom |
+| Progress Planting Trees | Finish Winston's Fossil Dig-up |
+| Prepare materials | Unlock Planting Trees |
+
+Don't finish the expensive shared hunting stages until your friend catches up.
+
+### Phase 2 — complete Jane together
+
+Copper Drake ×50 — East Rocky Mountain VII
+Wraith ×50 — Line 2, Area 3
+Return to Jane — Both accept Second Challenge
+Wraith ×50 — Line 2, Area 3
+Malady ×50 — Forest of Evil II
+Return to Jane — Both accept Final Challenge
+Dark Axe Stump ×100 — East Rocky Mountain V
+Drake ×50 — Tunnel That Lost Light I
+Claim both scrolls — Lith Harbor
+
+You should handle the tougher monsters, especially Maladies, while your friend actively contributes wherever possible.
+
+### Phase 3 — excavation together
+
+| Stage | Shared requirement | Combined material turn-in |
+|---|---|---|
+| Planting Trees | Farm Ghost Stumps | 100 Seedlings |
+| Shawn's Request | None | 40 Wooden Boards, 40 Slates |
+| Eliminate Monsters | 100 Wooden Masks, 100 Rocky Masks | None |
+| Notice from Excavation Team | 100 Skeledogs, 100 Mummydogs | 120 Bones, 120 Dirty Bandages |
+
+Start at Excavation Site II, then Site III as needed. Finish at Remains Tomb I and switch maps when one monster quota is completed.
+
+# 4. Additional quest overlaps
+
+This is where we can save even more time by combining different questlines.
+
+| Monster | Overlapping quests |
+|---|---|
+| Horny Mushroom | Friend's Jane prerequisite + Ronnie stage 1 |
+| Copper Drake | Jane First Challenge + Ronnie stage 3 |
+| Dark Axe Stump | Jane Final Challenge + friend's fossil quest drop |
+| Drake | Jane Final Challenge + Ronnie stage 4 |
+| Cold Eye | The Cold Spring + Ronnie stage 4 + Settlers' Road |
+
+**Cold Eyes are particularly efficient:** with the appropriate quests active, one 50-kill session could advance three questlines per eligible character.
+
+Do not force these overlaps if synchronizing Ronnie requires significantly more work than the extra reward is worth.
+
+# 5. Combined shopping list for Jane
+
+Both characters need their own materials. Partying reduces kill requirements, not item turn-ins.
+
+Pure Water ×2
+Drake Skull ×50
+Medicine With Weird Vibes ×100
+Drake's Blood ×6
+Mushmom Spore ×2
+Malady's Experimental Frog ×50
+Moon Rock ×2
+Dragon Skin ×40
+Sap of Ancient Tree ×20
+
+The two Mushmom Spores alone cost **715,600 mesos** using our last indexed 24-hour average. Check your remaining Jane stages before purchasing both.
+
+# 6. Combined expected value
+
+Using our previously calculated EVs:
+
+| Quest | Your EV | Friend's EV |
+|---|---:|---:|
+| Jane and the Mushroom | Already completed | 302,224 |
+| Jane's Alchemist | 451,235 | 451,235 |
+| Excavation Team | 452,616 | 452,616 |
+| **Total** | **903,851** | **1,206,075** |
+
+Combined partial net EV
+2,109,926 mesos
+Before remaining unpriced materials and your friend's fossil prerequisites. Additional Shoe Evasion scroll rewards not included.
+Estimated joint time
+2.5–4 hours
+Combined EV/hour
+527k–844k
+
+These are modeled estimates using our preceding price research, not newly refreshed quotes. Rare quest drops could extend the completion time.
+
+**I'd prioritize Jane and Excavation together today.** Then, when your friend reaches level 48, synchronize the Alligator questline for another approximately 1.2M combined expected proceeds before outstanding costs.
+
+USER:
+ok. lets do one at a time. whats something we can both do right now
+
+ASSISTANT:
+**The Cold Spring.** Both of you already have it in progress, so neither needs to catch up on prerequisites.
+
+### Requirements per person
+- Kill 50 Cold Eyes.
+- Collect 30 Cold Eye Tails.
+
+### Combined requirements
+- 50 Cold Eye kills, assuming shared party credit.
+- 60 Cold Eye Tails.
+
+### Where to go
+**Sleepywood → Cold Eye hunting maps in the Ant Tunnel.**
+
+### Why this quest?
+It unlocks **A Patient Hunger**, which rewards a random 100% cape stat scroll.
+
+**Estimated time together: 10–20 minutes**, depending on travel and kill speed.
+
+Before leaving, both open The Cold Spring quest details to check your remaining kills. Kill one Cold Eye together and verify that both quest counters increase.
+
+Let's finish this one first.
+
+USER:
+whats ev per person
+
+ASSISTANT:
+## The Cold Spring — EV per person
+
+Using today's indexed HeneFM 24-hour sold averages:
+
+| Possible reward | Chance | Price |
+|---|---:|---:|
+| Cape LUK 100% | 25% | 166,500 |
+| Cape DEX 100% | 25% | 127,200 |
+| Cape INT 100% | 25% | 108,200 |
+| Cape STR 100% | 25% | 74,200 |
+
+Expected scroll value 119,025
+Guaranteed quest mesos +2,162
+3% selling fee −3,571
+EV per person 117,616
+Combined EV 235,233
+
+Each person also receives 14,076 EXP, 15 White Potions and 15 Blue Potions.
+
+The EV excludes the 30 Cold Eye Tails per person, whose latest verified average was 46 mesos yesterday, not today. Deducting that reference cost gives approximately **116,236 mesos per person**.
+
+**Definitely worth doing together**, especially if you finish within 10–20 minutes.
+
+[Market subscription exchange follows in the separately archived 791-line user-pasted transcript, including the final return to questing. Source citations and interactive controls not duplicated here; original conversation remains the source for exact rendering.]
+
+USER:
+lets move on to another chat. is everything saved here verbatum? Copy pasted>
+If not do it
+
