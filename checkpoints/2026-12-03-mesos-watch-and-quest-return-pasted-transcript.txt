@@ -1,0 +1,791 @@
+
+find out if this is worth it or useful compared to my henefm subscription. Updated 1m ago · 10,953 stores
+mesos.watch
+
+Go Merchant
+$18.99
+
+
+20
+
+
+Search or ask the market
+
+Plans
+Account
+
+Profile
+
+
+Plan & credits
+
+My stores
+
+Alerts
+
+Gift codes
+
+Refer a friend
+
+Notifications
+
+Credit history
+
+API tokens
+
+Sign-in & security
+[REDACTED account handle]
+
+Free
+Adventurer since Dec 2, 2026
+
+
+20
+Credits
+
+0/1
+Alert slots
+
+0
+Watchlist
+1
+Days with us
+Picture
+Your Discord picture
+Watchlist
+0 items, saved to your account
+Open
+Class
+Warrior
+Magician
+Bowman
+Thief
+Not sure
+Language
+English
+한국어
+日本語
+简体中文
+Tiếng Việt
+Your class’s stats come first when you set an alert. Alert messages are written in the site’s language.
+
+
+Plan & credits
+
+Your plan
+Free
+Your plan
+Get 20 free credits
+Once per account: link Discord and join our Discord server.
+✓
+Link your Discord account
+2
+Join the mesos.watch Discord server
+Join
+I’ve joined
+0
+Credits
+From credit packs, gifts and refunds. Spent first; they never run out at the month’s end.
+
+Monthly credits
+20 / 20
+A new month of credits on Jan 1, 2027. What is left of this month does not carry over.
+Alert slots
+0 / 1
+0 of 1 running
+
+Next plan
+Merchant
+$18.99
+/ month
+Free → Merchant
+Alert slots
+1
+→
+20
+Alert messages a month
+20
+→
+1,000
+Watchlist slots
+3
+→
+Unlimited
+API requests a day
+Not included
+→
+1,000
+Webhook alerts
+Not included
+→
+Included
+Store slots
+0
+→
+2
+Priority scan wait
+None
+→
+8 h
+Filter alerts by item stats
+Not included
+→
+Included
+Deals widget on the Dashboard
+Not included
+→
+Included
+Tools access
+Not included
+→
+Included
+See plans
+My stores
+IGN
+Not set
+Set
+Your character shows as your picture. It can change once every 24 hours.
+
+Alerts
+No alerts yet. Set one on any item to hear the second a listing hits your price.
+
+Open Alerts
+Gift codes
+No gift codes yet. Buy one on Plans: Gift a friend.
+
+Redeem a code
+MW-XXXX-XXXX-XXXX-XXXX-XXXX
+Redeem
+A code gives one month of its plan to whoever redeems it. Nothing renews.
+
+Refer a friend
+Your link
+[REDACTED personal referral URL]
+Copy
+When someone joins with your link and buys any plan or pack, you both get 100 credits and +1 alert slot.
+
+Your link works for 30 days after they open it. The alert slots stay yours.
+
+0
+Joined
+0
+Paid
+0
+Credits earned
+0
+Alert slots earned
+Notifications
+Where your alerts go
+Choose where your alerts reach you. You can use more than one: each alert still costs 1 credit.
+
+Discord DM
+Send test
+
+Our bot sends each alert to you as a private message on Discord.
+
+Webhook
+Merchant+
+See plans
+Posts each alert into a channel of your own Discord server. Comes with the Merchant and Tycoon plans.
+
+This browser
+Off
+Turn on
+Turn on to get alerts as notifications on this device, even when mesos.watch is closed. Your browser asks you to allow it first.
+
+Announcements
+Announcements by DM
+
+News about mesos.watch on Discord. Not your alerts.
+
+Announcements in this browser
+Browser notifications when the scanners are back and when there’s big news. Not your alerts.
+
+Turn on notifications
+Your browser asks first. Turn them off any time on the Alerts page.
+
+Credit history
+Loading…
+
+API tokens
+API
+Merchant
+See plans
+Manage alerts and read market prices from your own scripts and bots with the mesos.watch API. It comes with the Merchant and Tycoon plans.
+
+Sign-in & security
+Discord
+[REDACTED Discord name]
+Change
+Email
+Not set
+Add
+Change links another Discord account in its place. A linked Discord stays linked: it can be changed, not removed.
+
+This account
+Sign out
+Signed in as [REDACTED account handle] in this browser
+Sign out
+Cookies
+What this site may store in your browser
+Cookie settings
+Delete account
+For good, with everything in it
+Delete
+Dashboard
+Market
+Watchlist
+Alerts
+
+Plans
+More
+…
+mesos.watch Merchant vs. HeneFM Premium
+For your particular research workflow, mesos.watch's $18.99 Merchant subscription could be genuinely useful — primarily because of its API, not its alerts.
+
+I found a major distinction: HeneFM gives your personal API key access to current price summaries, while mesos.watch advertises access to individual historical sales and detailed listings without requiring a separate developer application.
+
+That could address several limitations we've encountered while researching NX appreciation, scroll crafting EV and equipment pricing.
+
+1. Subscription comparison
+Feature
+
+HeneFM Premium
+
+mesos.watch Merchant
+
+Monthly cost
+
+Your $40 contribution
+
+$18.99
+
+Active price alerts
+
+300
+
+20
+
+Monthly alert messages
+
+No quota identified
+
+1,000
+
+Live market access
+
+Yes
+
+Yes
+
+Equipment stat filters
+
+Yes
+
+Yes
+
+Built-in deal finder
+
+Yes
+
+Yes
+
+Webhook alerts
+
+Not confirmed
+
+Yes
+
+Personal pricing API
+
+Yes
+
+Yes
+
+Bulk item price API
+
+Requires app approval
+
+60 items per call
+
+Historical sales API
+
+Requires app approval for history
+
+Up to 90 days
+
+Individual listings API
+
+Requires app approval
+
+Included
+
+Alert management API
+
+Not documented
+
+Included
+
+On-demand shop scanning
+
+Channel scan
+
+8-hour priority scan wait listed
+
+Sources: your account page, HeneFM developer documentation and mesos.watch API documentation. 
+
+HeneFM
++1
+
+HeneFM is clearly stronger for running numerous native alerts. But mesos.watch has a substantially more flexible documented personal API.
+
+2. The API is the biggest selling point
+API capability
+
+HeneFM personal
+
+mesos.watch Merchant
+
+Requests per minute
+
+30
+
+60
+
+Requests per day
+
+2,400
+
+1,000*
+
+Items per price request
+
+1
+
+60
+
+Historical sales
+
+Not included
+
+Up to 90 days
+
+Sales per historical request
+
+Not included
+
+Up to 5,000
+
+Detailed listing quantities
+
+Limited
+
+Included
+
+Equipment statistics
+
+Included
+
+Included
+
+Programmatic alert management
+
+Not documented
+
+Included
+
+
+HeneFM
++1
+Important discrepancy: mesos.watch's November 9 API documentation says 5,000 daily market requests, but your current account page advertises 1,000. I would assume the lower limit until the developer confirms otherwise.
+
+Efficiency for our research
+API calls required for current price summaries
+50 Black Friday rewards
+
+HeneFM
+50 calls
+
+mesos.watch
+1 call
+100 scrolls and materials
+
+HeneFM
+100 calls
+
+mesos.watch
+2 calls
+388 Cash Shop items
+
+HeneFM
+388 calls
+
+mesos.watch
+7 calls
+Comparison of documented personal price-summary endpoints, not equivalent historical datasets.
+However, mesos.watch's summary price uses a 30-day median, not the 24-hour average we established as our mandatory valuation benchmark.
+
+We would need to calculate a separate 24-hour average from its historical sales records.
+
+3. What this unlocks for our existing projects
+Our project
+
+Additional usefulness
+
+Rating
+
+Historical NX appreciation
+
+Recover historical transactions and daily prices
+
+Very high
+
+NX exchange-rate normalization
+
+Historical 5-slot coupon sales
+
+Very high
+
+Equipment scrolling EV
+
+Compare exact stat rolls and remaining slots
+
+Very high
+
+Scroll crafting EV
+
+Refresh numerous ingredients efficiently
+
+High
+
+Market liquidity analysis
+
+Historical transactions and listing quantities
+
+High
+
+Quest reward EV
+
+Price multiple rewards and materials together
+
+High
+
+NX supply analysis
+
+Independent listing and stock observations
+
+High
+
+Price alerts
+
+Only 20 slots
+
+Low
+
+EXP and farming scanner
+
+Little additional functionality
+
+Low
+
+Historical NX research alone could justify trying it
+Remember how difficult it was to recover complete historical prices for all 26 Aurora rewards?
+
+The documented historical sales API could help us calculate:
+
+Daily average and median sale prices.
+
+24-hour, 7-day, 14-day and 30-day returns.
+
+Historical sales volume.
+
+Same-day coupon-adjusted NX appreciation.
+
+Price distributions and unusually expensive or cheap transactions.
+
+It could also help us evaluate all 50 Black Friday rewards against previous discontinued rotations.
+
+Actual coverage would still depend on when mesos.watch started collecting each item's data, its scanner coverage, and the historical record limit. A 90-day endpoint does not guarantee 90 days of observations.
+
+4. Which source has more accurate prices?
+There is an important methodological difference.
+
+Method
+
+HeneFM
+
+mesos.watch
+
+Main displayed sale price
+
+Trimmed sold average
+
+Recent sold median
+
+Default historical reference
+
+24h sold average
+
+30-day median
+
+Outlier handling
+
+Removes highest and lowest 10%
+
+Median
+
+Sales detection
+
+Observed sold-out listings
+
+Includes inferred sales when stores close
+
+
+HeneFM
++1
+I would retain HeneFM as our primary pricing benchmark.
+
+mesos.watch's approach may introduce additional uncertainty when an item disappears as a shop closes. An item being removed does not always mean somebody purchased it.
+
+Having two independent scanner datasets would nevertheless help us identify unreliable price observations.
+
+5. Is mesos.watch faster for finding deals?
+This is where I would be cautious.
+
+Your page says it scanned 10,953 stores and was updated one minute ago. That is encouraging, but it doesn't prove that it discovers individual listings faster than HeneFM.
+
+HeneFM Premium removes its intentional 60-second display delay. Actual scan latency still depends on when the relevant room was checked. 
+
+HeneFM
+
+I would test the following before paying specifically for deal alerts:
+
+Metric
+
+What to measure
+
+Discovery speed
+
+Which website sees the same listing first
+
+Unique listings
+
+Listings found by only one provider
+
+Stale listing rate
+
+How often items are gone upon arrival
+
+Scan frequency
+
+Time between checks of the same room
+
+Alert latency
+
+Time from listing detection to notification
+
+Coverage
+
+Number of distinct shops actually observed
+
+There is no verified head-to-head evidence yet that mesos.watch is faster.
+
+6. The alert subscription is relatively weak
+Merchant provides 1,000 alert notifications monthly.
+
+That works out to approximately:
+
+Per day
+33
+Active alerts
+20
+HeneFM slots
+300
+Considering how many alerts you already use for claws, stars, scrolls, crafting ingredients and NX items, HeneFM is substantially better for broad alert coverage.
+
+I wouldn't buy Merchant just for notifications.
+
+7. Subscription value
+HeneFM Premium — your existing contribution
+$40.00
+
+mesos.watch Merchant
+$18.99
+
+Combined monthly cost
+$58.99
+
+Additional annual cost
+$227.88
+
+8. My recommendation
+Use case
+
+Preferred service
+
+Primary price checking
+
+HeneFM
+
+Native alerts
+
+HeneFM
+
+Historical quantitative research
+
+mesos.watch
+
+Bulk price queries
+
+mesos.watch
+
+Independent price verification
+
+Both
+
+Manual deal hunting
+
+Test both
+
+I would try mesos.watch Merchant for one month. Keep HeneFM, but evaluate Merchant specifically for its historical data and API functionality.
+
+Before subscribing, confirm with the developer that the 90-day sales endpoint is still included and that our intended personal historical EV analysis is permitted. Both services restrict bulk copying and redistribution of market data, even with API access. 
+
+HeneFM
++1
+
+I haven't tested an authenticated Merchant API token, so its real historical coverage and reliability remain unverified.
+
+For an ordinary MapleStory player, I'd probably say the second subscription is unnecessary. For the amount of quantitative market research we're doing, the $18.99 historical API access is the most compelling feature I've seen.
+
+i mean isnt this free online? just more of a hassle?
+Yes, essentially. Most of the information is already available for free through HeneFM, Cozy, mesos.watch and MetaCW.
+
+You're primarily paying for easier programmatic access, not exclusive market information.
+
+Information
+
+Available free online?
+
+Benefit of paid API
+
+Current item prices
+
+Yes
+
+Minimal
+
+24-hour sold averages
+
+Yes
+
+Faster retrieval
+
+Historical price charts
+
+Yes
+
+Easier extraction
+
+Individual historical sales
+
+Partially
+
+More structured records
+
+Sales volume
+
+Yes
+
+Faster calculations
+
+Equipment stats
+
+Yes
+
+Bulk filtering
+
+NX-adjusted historical returns
+
+Can calculate ourselves
+
+Less manual work
+
+Historical bulk data
+
+Partially
+
+Significant time savings
+
+Market alerts
+
+Already covered by HeneFM
+
+Minimal
+
+Considering what we already have
+You've already paid for HeneFM Premium, which gives us:
+
+2,400 API requests per day.
+
+1,000 distinct item queries per day.
+
+Extensive price alerts.
+
+Current market data.
+
+Public historical price charts.
+
+That covers most of our quest EV, scroll crafting, equipment and NX research.
+
+The only compelling reason to subscribe to mesos.watch would be if its historical API provides more complete historical records than we can retrieve through the free website, rather than merely making the same records easier to access.
+
+My revised recommendation
+Don't subscribe yet.
+
+Let's exhaust the free historical data first. If we find that specific data is inaccessible without Merchant, then we can evaluate whether that missing information is worth $18.99.
+
+Paying another $227.88 annually just to reduce the hassle of retrieving information we can already access doesn't seem necessary for your current workflow.
+
+great lets go back to the questing.
+Back to questing. We're focusing on your level 50 Assassin and level 45 Bandit friend, completing one shared quest at a time, with no citizenship quests.
+
+Quest together
+
+Combined estimated EV
+
+Priority
+
+The Cold Spring → A Patient Hunger
+
+232k
+
+Start here
+
+Jane's Alchemist
+
+902k
+
+High
+
+Excavation Team chain
+
+905k+
+
+High
+
+Ronnie & the Fairies
+
+167k
+
+Optional
+
+These are previous EV estimates, before any remaining unpriced expenses.
+
+Did you both finish The Cold Spring yet, or are we starting that now?
+
+
+
+lets move on to another chat. is everything saved here verbatum? Copy pasted>
+
+20K
