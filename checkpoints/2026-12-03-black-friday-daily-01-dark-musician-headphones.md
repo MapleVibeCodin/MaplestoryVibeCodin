@@ -1,0 +1,11 @@
+# Black Friday daily recovery 01 — Dark Musician Headphones (1007157)
+Dec3 2026. First previously missing item in catalog order; one item per pass. Prior all50 audit: 2% pull, 3241 rolling30d wear observations, 738 reported sales Nov25-Dec1, 225 sellers snapshot (different provider). Reuse existing research. New same-source MetaCW daily sold medians (UTC), item https://metacw.com/price-check/1007157 and coupon https://metacw.com/price-check/5680001, 5000 NX coupon. Dec2 may be incomplete. Daily rows date, item median, coupon median, reported trades, NX equivalent rounded, daily NX growth%, release-relative NX growth%:
+Nov 25,148888,125000,111,5956,,0.00
+Nov 26,115999,125000,233,4640,-22.09,-22.09
+Nov 27,99999,134998,148,3704,-20.18,-37.81
+Nov 28,90000,130000,177,3462,-6.54,-41.88
+Nov 29,88999,130000,152,3423,-1.11,-42.52
+Nov 30,90000,130000,184,3462,1.12,-41.88
+Dec 1,98938,137777,162,3591,3.73,-39.71
+Dec 2,99999,150000,109,3333,-7.16,-44.03
+Release to Dec2 nominal -32.84%, NX adjusted -44.03%, net after 3% -45.71%. Nov28 to Dec2 -3.70%. Nov29 local trough NX 3423.04, Dec1 bounce 4.89%, Dec2 -2.62%. 1276 reported trades in matched days. Today's indexed HeneFM 24h sold averages 98.5–100.6k, listings 135–200, listing growth +9.9 to +45.8% across separate snapshots (not synchronized), 316 spotted sales/day one snapshot. https://henefm.com/items/1007157?back=%2Fshops%2FPari and https://henefm.com/items/1007157?back=%2F%3Fsort%3Dlistings%26page%3D1 . Coupon today indexed 145.3k https://henefm.com/items/5680001?back=%2Fshops%2FVesperNox&range=7d ; indicative acquisition NX 3389.5–3461.8 not synchronized. No verified live API. Original maplestory-classic.com direct page inaccessible; w4st3d stale Nov27, MetaCW provides complete alternate historical panel. Do not mix historical provider baselines in cross-item ranks without labeling; full daily histories now 9/50 including prior 8 (earlier coverage count provisional). Not a true gainer so far; no purchase; wait for evidence of real recovery after residual crates expire. Next missing Dark Musician Coat. No full repository recovery or independent dual SHA verification this turn.
