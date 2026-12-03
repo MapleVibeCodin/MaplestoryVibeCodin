@@ -1,0 +1,632 @@
+{
+  "tests": [
+    {
+      "label": "Day 6 falling volume",
+      "folds": [
+        {
+          "box": "Founder",
+          "available": 50,
+          "known": 50,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "White Ribboned Sailor Dress",
+              -30.16
+            ],
+            [
+              "Orange Baseball Jacket",
+              -23.85
+            ],
+            [
+              "Lined Hip-Hop Pants",
+              -16.4
+            ],
+            [
+              "White Jeans",
+              -38.37
+            ],
+            [
+              "Red Sailor Skirt",
+              -21.37
+            ]
+          ],
+          "median": -23.85
+        },
+        {
+          "box": "Grand Launch",
+          "available": 48,
+          "known": 47,
+          "hits": 3,
+          "unknown": 0,
+          "picks": [
+            [
+              "Race Ace Cap",
+              40.56
+            ],
+            [
+              "Black Suit Pants",
+              40.62
+            ],
+            [
+              "Torn-up Jeans",
+              68.74
+            ],
+            [
+              "Michael Wings",
+              98.88
+            ],
+            [
+              "Frameless Glasses",
+              78.67
+            ]
+          ],
+          "median": 68.74
+        },
+        {
+          "box": "Halloween",
+          "available": 40,
+          "known": 40,
+          "hits": 3,
+          "unknown": 0,
+          "picks": [
+            [
+              "Black Leather Boots",
+              187.11
+            ],
+            [
+              "Black Bandage",
+              240
+            ],
+            [
+              "Skull T-Shirt",
+              104.01
+            ],
+            [
+              "Dark Suit",
+              267.5
+            ],
+            [
+              "Scream Mask",
+              93.19
+            ]
+          ],
+          "median": 187.11
+        },
+        {
+          "box": "Teddy Bear",
+          "available": 50,
+          "known": 50,
+          "hits": 0,
+          "unknown": 0,
+          "picks": [
+            [
+              "Starry Sky Blue Beanie",
+              -3.03
+            ],
+            [
+              "Teddy Bear Shoes",
+              -2.62
+            ],
+            [
+              "Pink Knitted Gumball",
+              -2.96
+            ],
+            [
+              "Grey Visor Beanie",
+              -6.91
+            ],
+            [
+              "Amorian Pink Skirt",
+              -2.35
+            ]
+          ],
+          "median": -2.96
+        }
+      ],
+      "target": [
+        "Dark Musician Scarf",
+        "Pink Pop Suit",
+        "Cat Lolita Gloves",
+        "Red Ribbon Shoes",
+        "Slime Hair Pin"
+      ]
+    },
+    {
+      "label": "Retirement absolute volume",
+      "folds": [
+        {
+          "box": "Founder",
+          "available": 50,
+          "known": 50,
+          "hits": 2,
+          "unknown": 0,
+          "picks": [
+            [
+              "Blue Watch",
+              114.8788201528061
+            ],
+            [
+              "Gold Kitty Slippers",
+              93.90311478893487
+            ],
+            [
+              "Kitty Chat Ring",
+              40.62609386719336
+            ],
+            [
+              "Ripped Jeans",
+              40.619062562500005
+            ],
+            [
+              "Dollish Pink",
+              87.4981770605466
+            ]
+          ],
+          "median": 87.4981770605466
+        },
+        {
+          "box": "Grand Launch",
+          "available": 48,
+          "known": 43,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "White Beanie",
+              125.35215820595482
+            ],
+            [
+              "Kitty Camping Hat",
+              148.1977333333333
+            ],
+            [
+              "White Casual Suit",
+              118.83786977945054
+            ],
+            [
+              "Black Cardigan Set",
+              84.61568052093911
+            ],
+            [
+              "Plastic Slingshot",
+              262.6789071562863
+            ]
+          ],
+          "median": 125.35215820595482
+        },
+        {
+          "box": "Halloween",
+          "available": 40,
+          "known": 40,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "Dark Suit",
+              267.4975499754998
+            ],
+            [
+              "Scream Mask",
+              93.18575409683052
+            ],
+            [
+              "Devil Horns",
+              182.07595458043798
+            ],
+            [
+              "Dark Devil Hat",
+              186.32001424501422
+            ],
+            [
+              "Skull Beanie",
+              88.36769768279078
+            ]
+          ],
+          "median": 182.07595458043798
+        },
+        {
+          "box": "Teddy Bear",
+          "available": 50,
+          "known": 49,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "My Buddy Rex",
+              -40.20956134566259
+            ],
+            [
+              "Ice Cold Red",
+              -49.80761442268749
+            ],
+            [
+              "Starry Sky Blue Beanie",
+              -12.924077753496011
+            ],
+            [
+              "Teddy Bear Headgear",
+              -10.557307692307683
+            ],
+            [
+              "Blue Polka-Dot Pajama Top",
+              -15.502483771877273
+            ]
+          ],
+          "median": -15.502483771877273
+        }
+      ],
+      "target": [
+        "Cat Lolita Cape",
+        "Fluffy Cat Hood",
+        "Dark Musician Headphones",
+        "Love Gloves",
+        "Chained Princess Face Accessory"
+      ]
+    },
+    {
+      "label": "Retirement price",
+      "folds": [
+        {
+          "box": "Founder",
+          "available": 50,
+          "known": 50,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "White Label Ring",
+              68.74669999179997
+            ],
+            [
+              "Angel Halo",
+              26.560262773921693
+            ],
+            [
+              "Dollish Pink",
+              87.4981770605466
+            ],
+            [
+              "Black Sunglasses",
+              72.19005102040816
+            ],
+            [
+              "Angel Wand",
+              153.1219062190622
+            ]
+          ],
+          "median": 72.19005102040816
+        },
+        {
+          "box": "Grand Launch",
+          "available": 48,
+          "known": 43,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "Michael Wings",
+              190.13333333333335
+            ],
+            [
+              "Frameless Glasses",
+              250.57730933333335
+            ],
+            [
+              "Black Blazer",
+              261.77435555555553
+            ],
+            [
+              "Black Suit Pants",
+              169.42250579738953
+            ],
+            [
+              "Heart Balloon",
+              354.0356006577402
+            ]
+          ],
+          "median": 250.57730933333335
+        },
+        {
+          "box": "Halloween",
+          "available": 40,
+          "known": 40,
+          "hits": 0,
+          "unknown": 0,
+          "picks": [
+            [
+              "Cat Soul",
+              130.7877688888889
+            ],
+            [
+              "Evil Skull",
+              99.09948405265962
+            ],
+            [
+              "Devil Horns",
+              182.07595458043798
+            ],
+            [
+              "Battle Scar",
+              50.572203065134104
+            ],
+            [
+              "Devil Wings",
+              117.22127777777777
+            ]
+          ],
+          "median": 117.22127777777777
+        },
+        {
+          "box": "Teddy Bear",
+          "available": 50,
+          "known": 49,
+          "hits": 0,
+          "unknown": 0,
+          "picks": [
+            [
+              "Pink Rabbit Puppet",
+              -47.280487901529554
+            ],
+            [
+              "Medical Eye Patch",
+              -36.74812158237083
+            ],
+            [
+              "Ice Cold Red",
+              -49.80761442268749
+            ],
+            [
+              "Bunny Slippers",
+              -30.582283174466095
+            ],
+            [
+              "Superstar Headphones",
+              -47.590103226477666
+            ]
+          ],
+          "median": -47.280487901529554
+        }
+      ],
+      "target": [
+        "Dark Musician Scarf",
+        "Chained Princess Chain",
+        "Frog Label Ring",
+        "Elizabeth Fan",
+        "Love Gloves"
+      ]
+    },
+    {
+      "label": "Retirement price and absolute volume",
+      "folds": [
+        {
+          "box": "Founder",
+          "available": 50,
+          "known": 50,
+          "hits": 2,
+          "unknown": 0,
+          "picks": [
+            [
+              "Dollish Pink",
+              87.4981770605466
+            ],
+            [
+              "Black Sunglasses",
+              72.19005102040816
+            ],
+            [
+              "Blue Watch",
+              114.8788201528061
+            ],
+            [
+              "Angel Wand",
+              153.1219062190622
+            ],
+            [
+              "Baby Angel Wings",
+              68.74625
+            ]
+          ],
+          "median": 87.4981770605466
+        },
+        {
+          "box": "Grand Launch",
+          "available": 48,
+          "known": 43,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "White Beanie",
+              125.35215820595482
+            ],
+            [
+              "Gentleman's Mustache",
+              133.33411112666695
+            ],
+            [
+              "Kitty Camping Hat",
+              148.1977333333333
+            ],
+            [
+              "Black Cardigan Set",
+              84.61568052093911
+            ],
+            [
+              "Plastic Slingshot",
+              262.6789071562863
+            ]
+          ],
+          "median": 133.33411112666695
+        },
+        {
+          "box": "Halloween",
+          "available": 40,
+          "known": 40,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "Devil Horns",
+              182.07595458043798
+            ],
+            [
+              "Dark Suit",
+              267.4975499754998
+            ],
+            [
+              "Dark Devil Hat",
+              186.32001424501422
+            ],
+            [
+              "Scream Mask",
+              93.18575409683052
+            ],
+            [
+              "Iljimae Mask",
+              126.66450793650795
+            ]
+          ],
+          "median": 182.07595458043798
+        },
+        {
+          "box": "Teddy Bear",
+          "available": 50,
+          "known": 49,
+          "hits": 1,
+          "unknown": 0,
+          "picks": [
+            [
+              "Ice Cold Red",
+              -49.80761442268749
+            ],
+            [
+              "My Buddy Rex",
+              -40.20956134566259
+            ],
+            [
+              "Teddy Bear",
+              -46.44674014150013
+            ],
+            [
+              "Teddy Bear Headgear",
+              -10.557307692307683
+            ],
+            [
+              "Blue Pajama Hat",
+              -22.587967582922087
+            ]
+          ],
+          "median": -40.20956134566259
+        }
+      ],
+      "target": [
+        "Love Gloves",
+        "Cat Lolita Cape",
+        "Elizabeth Fan",
+        "Fluffy Cat Hood",
+        "Blush"
+      ]
+    }
+  ],
+  "tania": {
+    "n": 41,
+    "actual": [
+      {
+        "name": "Tania Cloak",
+        "y": 1071.28,
+        "vol": -17.03,
+        "p": 2312.75
+      },
+      {
+        "name": "Beaded Cross Earrings",
+        "y": 20.13,
+        "vol": 7.2,
+        "p": 2279.98
+      },
+      {
+        "name": "Booster Shoes",
+        "y": 15.81,
+        "vol": -13.78,
+        "p": 1859.85
+      },
+      {
+        "name": "Winged Cap",
+        "y": 12.6,
+        "vol": -24.94,
+        "p": 1920.48
+      },
+      {
+        "name": "Tania Tartan Skirt",
+        "y": 12.12,
+        "vol": -27.78,
+        "p": 1800.01
+      }
+    ],
+    "pricePicks": [
+      {
+        "name": "Dragonfly Wings",
+        "y": -41.5,
+        "vol": 19.76,
+        "p": 15779.21
+      },
+      {
+        "name": "Yo Yo",
+        "y": -37.3,
+        "vol": 4.96,
+        "p": 13342.39
+      },
+      {
+        "name": "Man's Shirts",
+        "y": 7.69,
+        "vol": 0.5,
+        "p": 10062.91
+      },
+      {
+        "name": "Tania Gloves",
+        "y": -21.42,
+        "vol": -4.66,
+        "p": 9200.07
+      },
+      {
+        "name": "Penguin Slippers",
+        "y": -14.57,
+        "vol": 0.67,
+        "p": 4043.13
+      }
+    ],
+    "fallingVolumePicks": [
+      {
+        "name": "Moon Bunny Paws",
+        "y": 9.18,
+        "vol": -36.03,
+        "p": 1778.94
+      },
+      {
+        "name": "Prep School Uniform",
+        "y": 9.27,
+        "vol": -35.13,
+        "p": 1759.97
+      },
+      {
+        "name": "Rising Star Baggy Digs",
+        "y": 11.84,
+        "vol": -33,
+        "p": 1738.55
+      },
+      {
+        "name": "Strawberry Shoes",
+        "y": 9.81,
+        "vol": -30.57,
+        "p": 1760.01
+      },
+      {
+        "name": "Strawberry Milk Frill Bonnet",
+        "y": 9.18,
+        "vol": -30.11,
+        "p": 1778.94
+      }
+    ]
+  },
+  "note": "Ranks use all early eligible rows, not only future-observed rows. Missing future outcomes are unknown, not confirmed failures. Tania 7-day outcome shorter, excludes from 14-day comparisons; patch catalyst included."
+}
