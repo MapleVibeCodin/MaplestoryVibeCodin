@@ -9,3 +9,10 @@ The full rules are in `AGENTS.md`; they still apply. To save usage, read only wh
 - **Reusable scripts:**
   - `tools/crate_ev.py`: crate EV; refuses to report a full EV unless coverage is 100%.
   - `tools/grade_frozen_forecasts.py`: grades the frozen Black Friday lists.
+
+## Usage efficiency (user instruction, 2026-12-05; $0 extra spending)
+- Start from `checkpoints/2026-12-05-claude-cloud-recovery-inventory-main.tsv`; never repeat the full recovery or re-verify unchanged data.
+- Find with `git grep -n`, then read only the matching line ranges.
+- Compute with Python scripts instead of reasoning in chat; reuse `tools/`.
+- No subagents unless the user asks. Keep replies short.
+- Windows work runs on the user's laptop via Remote Control; the iPhone is the control interface.
