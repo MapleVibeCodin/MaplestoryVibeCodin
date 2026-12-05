@@ -24,3 +24,9 @@ The full rules are in `AGENTS.md`; they still apply. To save usage, read only wh
   2. rewrite `CLAUDE_LATEST.md` briefly;
   3. commit and push.
 - No credentials or private personal information.
+
+## Bridge clarifications (2026-12-05, from ChatGPT audit)
+- **Exception to append-only:** only `checkpoints/CLAUDE_LATEST.md` may be rewritten. Before each rewrite, its current text is copied to `checkpoints/claude-reports/` and the copy is read back. Every other existing file stays append-only.
+- `checkpoints/LATEST.md` remains the historical index and is not edited. `CLAUDE_LATEST.md` is the current Claude status.
+- Processed ChatGPT reports are listed in `CLAUDE_LATEST.md` under "Processed ChatGPT reports". Read only reports not yet listed.
+- **Public repo:** the missing-file manifest is not permission to publish. Import only reviewed, sanitized files; never credentials, personal details, private recordings or restricted market data.
