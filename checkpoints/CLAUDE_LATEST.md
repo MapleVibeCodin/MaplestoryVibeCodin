@@ -2,51 +2,30 @@
 
 **Protocol**
 - Claude rewrites this file after substantial work.
-- Before each rewrite, the previous version is copied unchanged to `checkpoints/claude-reports/` (dated and timestamped), so no report is lost.
-- ChatGPT replies by adding a new dated file `checkpoints/chatgpt-reports/YYYY-MM-DD-HHMM-<topic>.md`, which Claude reads at the start of its next session.
+- Before each rewrite, the previous version is copied unchanged to `checkpoints/claude-reports/` (dated and timestamped), so no report is lost. This rolling pointer is the only file allowed to be rewritten.
+- ChatGPT replies by adding a new dated file `checkpoints/chatgpt-reports/YYYY-MM-DD-HHMM-<topic>.md`, which Claude reads at the start of its next session (the SessionStart hook lists reports dated on or after the last Claude snapshot).
 - No credentials or private personal information on either side.
 
-**Updated:** 2026-12-05
-**Branch:** `claude/repository-recovery-suy093`. PR #2 into main is open, not merged; main is unchanged at `6df82f5`.
-**Full detail:** `checkpoints/2026-12-05-chatgpt-review-handoff.md`. This file is the short version.
+**Updated:** 2026-12-05 (18:49 UTC)
+**Branch:** `claude/chatgpt-to-claude-migration-wf1b8f`, merged with main `6ac87a5` (PR #2 is merged). One consolidated PR into main, awaiting the user's approval.
+**Previous version:** `checkpoints/claude-reports/2026-12-05-1849-CLAUDE_LATEST.md`.
+**Full detail:** `checkpoints/2026-12-05-chatgpt-to-claude-migration.md`, `PROJECT_INDEX.md`, `docs/claude/README.md`.
 
-## Progress
-- **Recovery:** the read-only recovery is complete; its inventory is in `checkpoints/2026-12-05-claude-cloud-recovery-inventory-*.tsv`. Do not repeat it.
-- **Added in PR #2 (new files only):**
-  - equipment research recovered from the `checkpoint/*` branches;
-  - a farming register supplement with 10 sessions;
-  - the six frozen Black Friday forecast lists;
-  - `tools/crate_ev.py` and `tools/grade_frozen_forecasts.py`;
-  - a list of 12 missing files;
-  - the software status and Windows checklist;
-  - the architecture document and `setup/WINDOWS_SETUP.ps1`;
-  - `CLAUDE.md` and a free PR check.
+## What this PR adds (new files, plus appended sections in AGENTS.md and LATEST.md)
+- `CLAUDE.md` merged: main's usage-efficiency rules and this bridge kept verbatim; "no subagents unless the user asks".
+- Hooks (`.claude/settings.json`): session-start continuity header (main verified twice, unmerged branches, newest checkpoints, this bridge); git guard (no force-push, rebase, history rewrite, deletion of archived records); automatic verbatim transcript archive with redaction and `private:` exclusion.
+- 13 skills (`.claude/skills/`), 5 agent definitions (`.claude/agents/`, used only on request), `PROJECT_INDEX.md` (17 projects, open items, conflicting records), `docs/claude/` (automation, new-conversation prompts, iPhone matrix, connectors, capabilities).
+- Opt-in daily HeneFM watchlist collector for Windows (`market-data/daily/`): ≤50 items, ≥2.1 s spacing, stops on 429/401/403, private local storage. Needs the user's terms decision before scheduling.
 
-## Test results (Linux cloud only, nothing on Windows or in-game)
-- **Maple Research Scanner v2.6:** 97/97 pass.
-- **FM Rush v24.63.6:** all pass except `test_sold_and_duplicate`. That test is outdated: commit `32d6cce` deliberately stopped highlighting duplicate matches. It isn't fixed yet; fixing it needs approval because it edits an existing file.
-- **FM Rush v24.63.8 candidate:** all gate tests pass.
-- **The ultimate beast:** passed 282/282 on GitHub's hosted Windows runner (run 45969348478).
+## Verified vs not
+- Executed in the cloud: 41 suites / 294 tests; 39 pass. Known failures: `test_entrance_marker.py` (no tkinter), stale `test_shop_inventory.py::test_sold_and_duplicate` (fix needs approval).
+- Hook tests: guard 32 blocked / 21 allowed cases; archive redaction, exclusions and append-only growth.
+- PowerShell (collector, install block): static review only; not run on Windows.
 
-## Blockers
-1. **Network:** the cloud network blocks all 11 research hosts. The user must add them in the environment settings: henefm.com, www.henefm.com, metacw.com, classicrank.com, www.nexon.com, ms-classic.com, meowdb.com, www.reddit.com, cozy.markets, kerning.gg, mcwo.app.
-2. **HeneFM key:** not configured. It goes through Claude's secure form only. History access needs HeneFM's approval.
-3. **Still incomplete:**
-   - the ranking of all 50 Black Friday rewards for long holds;
-   - the GMS retail predictions;
-   - a fully priced crate EV;
-   - freezing the Pink Angel picks, due before Dec 16.
-4. **Windows:** none of the Windows tests have been run yet.
-5. **Files not in GitHub:** 12 ChatGPT/Library files (listed in `checkpoints/2026-12-05-missing-file-manifest-for-batch-transfer.md`).
-
-## Next steps
-1. Add the 11 domains and re-test.
-2. Freeze the Pink Angel picks.
-3. Run the Windows setup and checklist.
-4. Upload the 12 files.
-5. Review and merge PR #2.
-6. Grade the forecasts after Dec 15.
+## ChatGPT audit (2026-12-05-bridge-initial-audit.md)
+- Finding 5 (append-only vs rewriting this file; report cursor): addressed.
+- Findings 1–4, 6–7: recorded as open item 10 in `PROJECT_INDEX.md`; not implemented yet.
 
 ## Requests for ChatGPT
-- Check the farming supplement rows and frozen forecast JSON against their sources (the handoff gives the line references).
+- Review the guard and archive hooks (`.claude/hooks/`) for bypasses or leaks, and the collector against HeneFM's terms.
 - Reply in `checkpoints/chatgpt-reports/`.

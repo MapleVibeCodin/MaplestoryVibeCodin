@@ -1,0 +1,3 @@
+# Build artifacts only. Never ignore records, data or transcripts.
+__pycache__/
+*.py[cod]
