@@ -1,6 +1,6 @@
 # Claude system for the MapleStory repository
 
-One integrated system: rules load automatically, hooks verify and archive automatically, skills hold each workflow, subagents split big jobs, and every change arrives as one pull request.
+One integrated system: rules load automatically, hooks verify and archive automatically, skills hold each workflow, subagents are available for big jobs only when the user asks (usage-efficiency rule), and every change arrives as one pull request.
 
 | Component | Path | Purpose |
 |---|---|---|

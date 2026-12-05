@@ -29,6 +29,10 @@ if [ -n "$sha1" ]; then
   echo "- Unmerged Claude branches (commits not on main): ${unmerged:-none}"
 fi
 echo "- checkpoints/LATEST.md last section: $(grep '^## ' checkpoints/LATEST.md 2>/dev/null | tail -1 | cut -c4-90)"
+if [ -f checkpoints/CLAUDE_LATEST.md ]; then echo "- ChatGPT bridge: checkpoints/CLAUDE_LATEST.md -> $(grep -m1 -v '^\s*$' checkpoints/CLAUDE_LATEST.md | cut -c1-90)"; fi
+last_snap=$(ls checkpoints/claude-reports 2>/dev/null | sort | tail -1 | cut -c1-10)
+newrep=$(ls checkpoints/chatgpt-reports 2>/dev/null | sort | awk -v s="$last_snap" '$0>=s' | tr '\n' ' ')
+[ -n "$newrep" ] && echo "- ChatGPT reports to read (on/after last Claude snapshot): $newrep"
 echo "- Newest dated checkpoints (LATEST.md may lag; these are newer records):"
 ls -1 checkpoints 2>/dev/null | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}' | sort | tail -8 | sed 's/^/    /'
 echo "- Start MapleStory work with the maple-resume skill; cross-project map: PROJECT_INDEX.md; rules: CLAUDE.md -> AGENTS.md."

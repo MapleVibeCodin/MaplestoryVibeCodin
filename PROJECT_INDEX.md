@@ -39,6 +39,7 @@ Rules: [CLAUDE.md](CLAUDE.md) → [AGENTS.md](AGENTS.md). Resume: skill `maple-r
 7. **HeneFM positioning**: needs new prospective exports to test frozen models.
 8. **Quests/Echopus**: live 15+ min Echopus tests; friend's current level/stages.
 9. **Line-by-line recovery ledger**: continue from the newest coverage TSV if the user requests exhaustive reading.
+10. **ChatGPT bridge audit findings** (`checkpoints/chatgpt-reports/2026-12-05-bridge-initial-audit.md`, proposed, not implemented): harden `tools/crate_ev.py` input validation (explicit units, finite non-negative values, unique IDs, separate unpriced vs missing mass); `tools/grade_frozen_forecasts.py` must require the full expected universe before ranking; `setup/WINDOWS_SETUP.ps1` should check native exit codes, PATH refresh and the intended ref; the PR workflow warns but does not enforce append-only; farming supplement could gain the omitted recoverable fields via an additive correction supplement. Finding 5 (rolling-pointer exception, report cursor) is addressed in this PR's CLAUDE.md, `maple-checkpoint` and SessionStart hook. Two `tools/__pycache__/*.pyc` stay tracked (removal needs approval); `.gitignore` prevents new ones.
 
 ## Outdated / conflicting records (use the newer value)
 | Topic | Older | Newer / authoritative |
@@ -56,7 +57,7 @@ Rules: [CLAUDE.md](CLAUDE.md) → [AGENTS.md](AGENTS.md). Resume: skill `maple-r
 | Market-data audit counts | 15 models/26 results | 32 models/73 results |
 
 ## Branches with work not on main (preserved; do not delete)
-`performance-lab/step-2…11` (FM Rush perf lab; step-11 = latest, 50 ms target, Step 13 shadow benchmark handoff), `fm-sprint/hybrid` (282-test Windows historical regression), `fm-sprint/dual-engine`, `qa/beast-exact-full-regression-20261127` (190 pinned checks), `backup/beast-*` (4), `MetaScanner` (RuneScape colour-vision sources), `checkpoint/*` (9 equipment optimization snapshots, Nov 25–26), `release/v24.63.2-fixed-geometry`, `fm-rush-v24.54.1`, `fm-rush-clean`, `pre-optimized`, `improve-name-locator` (open PR #1), `archive/historical-screenshots`.
+`performance-lab/step-2…11` (FM Rush perf lab; step-11 = latest, 50 ms target, Step 13 shadow benchmark handoff), `fm-sprint/hybrid` (282-test Windows historical regression), `fm-sprint/dual-engine`, `qa/beast-exact-full-regression-20261127` (190 pinned checks), `backup/beast-*` (4), `MetaScanner` (RuneScape colour-vision sources), `checkpoint/*` (9 equipment optimization snapshots, Nov 25–26), `release/v24.63.2-fixed-geometry`, `fm-rush-v24.54.1`, `fm-rush-clean`, `pre-optimized`, `improve-name-locator` (open PR #1), `claude/repository-recovery-suy093` (PR #2 merged 2026-12-05 as `6ac87a5`; one later commit not on main), `archive/historical-screenshots`.
 341 historical paths (FM Rush v24.7 tree, Nov 14–17 screenshots/videos) were removed from main earlier but remain in git history.
 
 ## Privacy review flags (public repository — for the user's decision; nothing deleted)
