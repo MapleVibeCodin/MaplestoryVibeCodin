@@ -16,3 +16,11 @@ The full rules are in `AGENTS.md`; they still apply. To save usage, read only wh
 - Compute with Python scripts instead of reasoning in chat; reuse `tools/`.
 - No subagents unless the user asks. Keep replies short.
 - Windows work runs on the user's laptop via Remote Control; the iPhone is the control interface.
+
+## ChatGPT bridge
+- At start, read `checkpoints/CLAUDE_LATEST.md` and any new files in `checkpoints/chatgpt-reports/`.
+- After substantial work:
+  1. copy the current `CLAUDE_LATEST.md` to `checkpoints/claude-reports/<date>-<HHMM>-CLAUDE_LATEST.md`;
+  2. rewrite `CLAUDE_LATEST.md` briefly;
+  3. commit and push.
+- No credentials or private personal information.
