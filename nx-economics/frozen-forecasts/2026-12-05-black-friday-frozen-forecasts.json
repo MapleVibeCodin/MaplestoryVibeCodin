@@ -1,0 +1,81 @@
+{
+ "frozen_at_source": "2026-12-03; copied 2026-12-05 without change",
+ "note": "Hypotheses, not purchase instructions or probabilities. Do not edit. Grade with tools/grade_frozen_forecasts.py.",
+ "evaluation": {
+  "retirement": "2026-12-02",
+  "entry_window": "2026-11-29..2026-12-01 median",
+  "outcome_window": "2026-12-13..2026-12-15 median",
+  "normalization": "NX_equiv = mesos*5000/coupon_price_mesos",
+  "fee": 0.03,
+  "metrics": [
+   "top5 hits",
+   "missing outcomes",
+   "mean and median equal-capital return vs crate"
+  ]
+ },
+ "lists": {
+  "primary_volume_baseline": {
+   "items": [
+    "Cat Lolita Cape",
+    "Fluffy Cat Hood",
+    "Dark Musician Headphones",
+    "Love Gloves",
+    "Chained Princess Face Accessory"
+   ],
+   "source": "checkpoints/2026-12-03-nx-top-five-regime-and-rank-regression-validation.md line 30"
+  },
+  "regime_price_volume_challenger": {
+   "items": [
+    "Love Gloves",
+    "Cat Lolita Cape",
+    "Elizabeth Fan",
+    "Fluffy Cat Hood",
+    "Blush"
+   ],
+   "source": "same file line 31"
+  },
+  "ten_seed_comparator": {
+   "items": [
+    "Yellow Shades",
+    "Dark Musician Scarf",
+    "Chained Princess Face Accessory",
+    "Blush",
+    "Love Gloves"
+   ],
+   "source": "same file line 32"
+  },
+  "divergence_picks": {
+   "items": [
+    "Dark Musician Scarf",
+    "Red Ribbon Shoes",
+    "Cat Lolita Gloves",
+    "Rabbit Top",
+    "Pink Pop Suit"
+   ],
+   "source": "checkpoints/2026-12-03-nx-cross-game-economics-and-divergence-test.md line 23"
+  },
+  "drawdown_volume_challenger": {
+   "items": [
+    "Cat Lolita Cape",
+    "Dark Musician Headphones",
+    "Chained Princess Face Accessory",
+    "Dark Musician Coat",
+    "Blush"
+   ],
+   "source": "checkpoints/2026-12-03-nx-cross-game-economics-and-divergence-test.md line 23"
+  },
+  "low_unit_impact_volume_challenger": {
+   "items": [
+    "Lucia Shoes",
+    "Cat Lolita Shoes",
+    "Lucia Hat",
+    "Yellow Shades",
+    "80's Knit Pullover"
+   ],
+   "source": "checkpoints/2026-12-03-nx-cross-game-economics-and-divergence-test.md line 23"
+  }
+ },
+ "pink_angel": {
+  "status": "NOT FROZEN in GitHub as of 2026-12-05; must be frozen before 2026-12-16 per prior plan"
+ }
+}
