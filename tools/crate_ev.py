@@ -17,7 +17,15 @@ def num(text, what):
         raise ValueError(f"{what} must be finite and non-negative: {text!r}")
     return v
 
+MAX_TOLERANCE = 1e-3  # rounding allowance for published pull rates
+
 def evaluate(rows, units, tolerance=1e-4):
+    if units not in ("percent", "fraction"):
+        raise ValueError(f"units must be percent or fraction, not {units!r}")
+    if not (isinstance(tolerance, (int, float)) and math.isfinite(tolerance) and 0 <= tolerance <= MAX_TOLERANCE):
+        raise ValueError(f"tolerance must be between 0 and {MAX_TOLERANCE}")
+    if not rows:
+        raise ValueError("no reward rows")
     scale = 100.0 if units == "percent" else 1.0
     seen, priced, unpriced = set(), [], []
     for r in rows:
@@ -28,6 +36,8 @@ def evaluate(rows, units, tolerance=1e-4):
             raise ValueError(f"duplicate reward_id {rid}")
         seen.add(rid)
         rate = num(r["pull_rate"], f"pull_rate of {rid}") / scale
+        if rate > 1:
+            raise ValueError(f"pull_rate of {rid} exceeds 100%")
         price = (r.get("price_nx") or "").strip()
         if price:
             priced.append((rate, num(price, f"price_nx of {rid}")))
@@ -36,8 +46,11 @@ def evaluate(rows, units, tolerance=1e-4):
     total = sum(p for p, _ in priced) + sum(p for _, p in unpriced)
     if total > 1 + tolerance:
         raise ValueError(f"pull rates sum to {total:.6f} > 1")
+    ev = sum(p * v for p, v in priced)
+    if not math.isfinite(ev):
+        raise ValueError("EV is not finite")
     return {
-        "ev_priced": sum(p * v for p, v in priced),
+        "ev_priced": ev,
         "priced_mass": sum(p for p, _ in priced),
         "unpriced_mass": sum(p for _, p in unpriced),
         "unaccounted_mass": max(0.0, 1 - total),

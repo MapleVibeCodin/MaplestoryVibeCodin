@@ -30,3 +30,9 @@ The full rules are in `AGENTS.md`; they still apply. To save usage, read only wh
 - `checkpoints/LATEST.md` remains the historical index and is not edited. `CLAUDE_LATEST.md` is the current Claude status.
 - Processed ChatGPT reports are listed in `CLAUDE_LATEST.md` under "Processed ChatGPT reports". Read only reports not yet listed.
 - **Public repo:** the missing-file manifest is not permission to publish. Import only reviewed, sanitized files; never credentials, personal details, private recordings or restricted market data.
+
+## Skills and routing (2026-12-05)
+- **Skills in `.claude/skills/`:** `/recover` (cheap resume, default), `/recover-full` (only on explicit request), `/nx`, `/market`, `/ev`, `/training`, `/research`, `/verify`, `/archive`, `/optimize`.
+- **Agent:** `lookup` uses a cheaper model for broad read-only searches. No other subagents unless the user asks.
+- **Compact index:** `checkpoints/INDEX.md`, regenerated with `python tools/make_index.py`.
+- **Edits to code and tools** go through PR review. Historical archives, transcripts and frozen forecasts are never edited.
