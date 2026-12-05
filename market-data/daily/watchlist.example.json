@@ -1,0 +1,10 @@
+{
+  "note": "Personal watchlist for the daily snapshot. Only item IDs already verified in repository records are listed. Add IDs you have verified (HeneFM item page URL /items/<id>). Keep <= 50 items. Copy to %LOCALAPPDATA%\\MapleResearch\\daily\\watchlist.json.",
+  "items": [
+    { "id": 4130003, "label": "Scroll Crafting Catalyst", "source": "market-data/README.md (verified lookup 2026-11-25)" },
+    { "id": 2040705, "label": "Shoes Speed EV input (2026-11-27 four-item refresh)", "source": "market-data/README.md 'Verified targeted four-item refresh'" },
+    { "id": 2040706, "label": "Shoes Speed EV input (2026-11-27 four-item refresh)", "source": "market-data/README.md 'Verified targeted four-item refresh'" },
+    { "id": 2040707, "label": "Shoes Speed EV input (2026-11-27 four-item refresh)", "source": "market-data/README.md 'Verified targeted four-item refresh'" },
+    { "id": 1702130, "label": "Slime Stick (NX report standard item)", "source": "checkpoints/2026-12-03-MASTER-TRANSITION.md section 6" }
+  ]
+}
