@@ -1,0 +1,30 @@
+name: Validate additions
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Compile Python and parse JSON in changed files
+        run: |
+          base=$(git merge-base origin/${{ github.base_ref }} HEAD)
+          git diff --name-only --diff-filter=AM "$base" HEAD > changed.txt
+          status=0
+          while IFS= read -r f; do
+            case "$f" in
+              *.py) python3 -m py_compile "$f" || status=1 ;;
+              *.json) python3 -m json.tool "$f" > /dev/null || status=1 ;;
+            esac
+          done < changed.txt
+          exit $status
+      - name: List changes to existing files (append-only rule)
+        run: |
+          base=$(git merge-base origin/${{ github.base_ref }} HEAD)
+          git diff --name-status --diff-filter=MDR "$base" HEAD | tee existing.txt
+          if [ -s existing.txt ]; then echo "::warning::This PR changes existing files; confirm the user approved it."; fi

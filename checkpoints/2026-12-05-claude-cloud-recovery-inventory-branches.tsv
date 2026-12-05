@@ -1,0 +1,36 @@
+branch	tip	tip_date	commits_not_in_main	base_on_main	unique_paths_never_on_main	last_subject
+MetaScanner	3e7e0c7	2026-11-26	15	45e68ce 2026-11-26	45	Archive five licensed RuneScape color vision source selections and methodology a
+archive/historical-screenshots	abac54c	2026-11-24	0	abac54c 2026-11-24	0	Add files via upload
+backup/beast-centered-20261127-95f282d	8ce9483	2026-11-27	217	45e68ce 2026-11-26	86	Checkpoint centered popup release and pre-test recovery
+backup/beast-centered-before-directional-20261127	e59239f	2026-11-27	228	45e68ce 2026-11-26	86	Checkpoint requested directional miss corrective iteration
+backup/beast-smooth-shortcuts-20261127-68ec003	0a59364	2026-11-27	208	45e68ce 2026-11-26	84	Checkpoint Smooth Shortcuts pre-test recovery and next-chat handoff
+backup/beast-spatial-before-stable-20261127	ec55043	2026-11-27	247	45e68ce 2026-11-26	88	Record execute-on-diagnosis and concise delivery preference
+checkpoint/armor-catalyst-odds-2026-11-25	e60e57f	2026-11-26	6	840b666 2026-11-25	5	Record empirical armor catalyst rates and revised boot economics
+checkpoint/boots-5m-2026-11-25	40b841a	2026-11-26	5	840b666 2026-11-25	5	Checkpoint 5m boots mobility and crafting catalyst optimization
+checkpoint/claw-5m-2026-11-25	43d0cc1	2026-11-25	2	840b666 2026-11-25	2	Checkpoint 5m claw scrolling and crafting optimization
+checkpoint/claw-70k-2026-11-25	acbb32e	2026-11-25	3	840b666 2026-11-25	3	Fix claw Lesser at 70k and rerun five million budget
+checkpoint/claw-catalyst-2026-11-25	f5b0fd6	2026-11-25	4	840b666 2026-11-25	4	Checkpoint claw catalyst odds sensitivity and clean variant prices
+checkpoint/gloves-5m-2026-11-25	bc3080b	2026-11-25	1	840b666 2026-11-25	1	Checkpoint 5m dedicated glove attack and crit optimization
+checkpoint/hat-accuracy-baseline-2026-11-26	5a8e31f	2026-11-26	8	840b666 2026-11-25	6	Checkpoint hat optimization with guaranteed accuracy baseline
+checkpoint/shared-5m-range-2026-11-26	d3747bd	2026-11-26	9	840b666 2026-11-25	7	Optimize shared five million budget for maximum range
+checkpoint/weapon-catalyst-odds-2026-11-25	80fe6b8	2026-11-26	7	840b666 2026-11-25	5	Record user empirical weapon catalyst probabilities
+claude/repository-recovery-suy093	6df82f5	2026-12-05	0	6df82f5 2026-12-05	0	Append strict 100 percent daily crate coverage audit and correction
+fm-rush-clean	735635e	2026-11-19	9	6df82f5 2026-12-05	16	v24.26: show newest deal FM map immediately and hard-lock CHASE until UNLOCK
+fm-rush-v24.54.1	846c15e	2026-11-26	0	846c15e 2026-11-26	0	FM Rush v24.54.1: hide HWND chooser, restore immediate pre-camera shop box
+fm-sprint/dual-engine	de9c508	2026-11-27	105	45e68ce 2026-11-26	38	Finalize verified hybrid handoff and verbatim transcript scope
+fm-sprint/hybrid	f702c45	2026-11-27	286	45e68ce 2026-11-26	93	Record verified 282-test Windows historical regression: NEXT-CHAT.md
+improve-name-locator	1335048	2026-11-18	24	fd6322e 2026-11-17	71	Fit the chase controls under the game and open inventory directly
+performance-lab/step-10-item-first	c2791e6	2026-11-26	43	45e68ce 2026-11-26	21	Document item-first launch and live qualification boundary
+performance-lab/step-11-50ms-target	a80a9ff	2026-11-27	77	45e68ce 2026-11-26	26	Advance handoff to Step 13 shadow benchmark without changing runtime
+performance-lab/step-2-unlocked	576de0c	2026-11-26	3	45e68ce 2026-11-26	0	Lab step 2: stage passive recorder regression coverage
+performance-lab/step-3-purchase-observation	d895c94	2026-11-26	5	45e68ce 2026-11-26	0	Lab step 3: stage eleven purchase evidence regression cases
+performance-lab/step-4-transition-observation	a9dc7a4	2026-11-26	10	45e68ce 2026-11-26	2	Document Step 4 scope, test results and remaining qualification
+performance-lab/step-5-data-integrity	ea3fc68	2026-11-26	15	45e68ce 2026-11-26	3	Document integrity policy, verified tests and outstanding qualification
+performance-lab/step-6-overhead	4f449ca	2026-11-26	21	45e68ce 2026-11-26	6	Document executed microbenchmarks, Windows measurement protocol and limits
+performance-lab/step-7-historical-regression	0e21415	2026-11-26	24	45e68ce 2026-11-26	9	Document fresh media, log and calibration replays and outstanding coverage
+performance-lab/step-8-cleanup	763578e	2026-11-26	36	45e68ce 2026-11-26	17	Checkpoint performance lab for next chat: Windows regression verified, live qual
+performance-lab/step-8-qualification	5a88484	2026-11-26	31	45e68ce 2026-11-26	14	Record successful Windows historical archive and Git image replay
+performance-lab/step-9-speed	eb5c417	2026-11-26	39	45e68ce 2026-11-26	19	Document speed candidate benchmark and qualification limits
+pre-optimized	c4f58d3	2026-11-26	0	c4f58d3 2026-11-26	0	FM Rush v24.55.3: PNG OCR decode and FM18 sign calibration
+qa/beast-exact-full-regression-20261127	0e93a88	2026-11-27	281	45e68ce 2026-11-26	90	Run all 190 pinned historical checks against requalified fixture contracts
+release/v24.63.2-fixed-geometry	7d454f6	2026-11-26	0	7d454f6 2026-11-26	0	Advance persistent checkpoint to v24.63.2 desktop release
