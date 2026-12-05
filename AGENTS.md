@@ -372,3 +372,16 @@ Read [full repository resume protocol](checkpoints/2026-11-29-full-repository-re
 User verbatim: "ok now make sure all of this is recorded to github verbatum. copy paste everything including ur commends, my comments,, and data. word for word. tell me whre it is."
 
 User rejected repeated existing alert ideas: "nah, and those are already ideas i have, you're just repeating htme. what else" and "no more useful". Prioritize genuinely new mechanics with substantial practical time or meso savings; do not recycle existing alert suggestions as discoveries. Pre-scrolled/finished equipment alerts were assistant proposals only; no permanent change to self-scroll constraint without explicit acceptance. See [functional alert exchange](level-50-equipment-upgrades/transcripts/2026-11-30-functional-alerts-exchange.md), [scrolling memory test](scrolling-ev/transcripts/2026-11-30-scrolling-options-memory-test.md), and farming dialogue parts 01–03 indexed in checkpoints/LATEST.md. Preserve original wording and data in chronological append-only archives; clearly label privacy omissions, transcription and unavailable UI/attachments. No background synchronization promise, no claim of complete native chat export. No alert creation or fresh authenticated prices in this exchange.
+
+## 2026-12-05 — Claude migration (user-requested)
+
+User verbatim: "Complete my migration from ChatGPT to Claude using our existing GitHub repository as the permanent source of truth." (full instruction in [checkpoints/2026-12-05-chatgpt-to-claude-migration.md](checkpoints/2026-12-05-chatgpt-to-claude-migration.md)).
+
+Claude is now the primary assistant. Every rule in this file still applies. "Normal ChatGPT only" now means: keep working in the normal Claude chat or Claude Code sessions, execute rather than explain, and still never suggest Work or Codex. Claude reads [CLAUDE.md](CLAUDE.md), a compact layer that defers to this file. It also reads [PROJECT_INDEX.md](PROJECT_INDEX.md), the cross-project map. `checkpoints/LATEST.md` has no entries from Dec 1 to Dec 5, so always list `checkpoints/` by date.
+
+Repository hooks in `.claude/` do the following:
+- Verify main twice at the start of each session.
+- Block force-push, history rewriting, deletion of archived records, and direct pushes to main.
+- Archive the visible dialogue word for word, with redactions, after each reply.
+
+Workflows are defined as skills in `.claude/skills/`. The daily HeneFM watchlist collector (`market-data/daily/`) is opt-in. It is capped at 50 items and 2.1 s spacing, and its data is stored privately.

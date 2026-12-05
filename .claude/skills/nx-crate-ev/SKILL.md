@@ -16,6 +16,7 @@ Defining records (read before computing): `checkpoints/2026-12-05-november-crate
 
 ## Procedure
 1. Reuse-first: load prior CSV/JSON results; only fill gaps listed as missing in the newest audit (e.g. Grand Launch 7 items, Halloween Cat Soul & Ragged Gomushin, Black Friday Frog rings Nov 25–28, Orange Hooded Zip-Up Dec 1, Tania <100% on all dates).
-2. Compute with a script (Python/Node) saved under `checkpoints/` or `market-data/models/` with inputs pinned; print coverage before EV.
+2. Coverage gate first: `python3 tools/crate_ev.py REWARDS.csv [cost_nx]` (columns reward,pull_rate,price_nx; exits 2 and prints only a priced-only partial EV unless coverage is 100%). Then compute the bundle/daily series with a script (Python/Node) saved under `checkpoints/` or `market-data/models/` with inputs pinned; print coverage before EV.
 3. Use the `maple-researcher` agent for missing pull rates/prices (cited), `maple-verifier` to recompute from inputs.
-4. Save with `maple-checkpoint` (CSV + method note). Exact HeneFM history backtests remain blocked until an approved `hfm_app_` history key exists — say so rather than approximating.
+4. Frozen forecasts: grade, never edit, `nx-economics/frozen-forecasts/*.json` with `tools/grade_frozen_forecasts.py`.
+5. Save with `maple-checkpoint` (CSV + method note). Exact HeneFM history backtests remain blocked until an approved `hfm_app_` history key exists — say so rather than approximating.
