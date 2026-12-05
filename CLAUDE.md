@@ -40,8 +40,8 @@ Run the `maple-resume` skill. Minimum: verify remote main SHA twice; read AGENTS
 
 ## Saving usage (merged from the parallel 2026-12-05 recovery session)
 - Read only what a task needs: `git grep -n "<words>"`, then read the matching line ranges, not whole folders.
-- Do not repeat the full structural recovery: inventories are in `checkpoints/2026-12-05-claude-cloud-recovery-inventory-main.tsv` (all main files) and `…-inventory-branches.tsv`; narrative in `checkpoints/2026-12-05-claude-cloud-master-recovery-6df82f5.md`; research recovered from `checkpoint/*` branches in `level-50-equipment-upgrades/recovered-checkpoint-branches/`.
-- Reusable scripts: `tools/crate_ev.py` (refuses a full EV unless coverage is 100%), `tools/grade_frozen_forecasts.py` (grades `checkpoints/2026-12-05-black-friday-frozen-forecasts.json`; never edits it).
+- Do not repeat the full structural recovery: inventories are in `checkpoints/2026-12-05-claude-cloud-recovery-inventory-main.tsv` (all main files) and `…-inventory-branches.tsv`; narrative in `checkpoints/2026-12-05-claude-cloud-master-recovery-6df82f5.md`; research recovered from `checkpoint/*` branches in `scrolling-ev/recovered-checkpoint-branches/`.
+- Reusable scripts: `tools/crate_ev.py` (refuses a full EV unless coverage is 100%), `tools/grade_frozen_forecasts.py` (grades `nx-economics/frozen-forecasts/2026-12-05-black-friday-frozen-forecasts.json`; never edits it).
 - Phone + cloud + Windows architecture and one-time PC setup (Claude Code Remote Control): `checkpoints/2026-12-05-claude-hybrid-architecture.md`, `setup/WINDOWS_SETUP.ps1`. PR checks: `.github/workflows/validate-additions.yml`.
 
 ## Tests runnable in the cloud

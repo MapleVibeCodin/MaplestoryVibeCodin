@@ -32,8 +32,10 @@ REDACTIONS = [
     (re.compile(r"(?i)([A-Z]:\\Users\\)[^\\\s\"']+"), r"\1[USER]"),
     (re.compile(r"(/Users/|/home/)(?!user/)[^/\s\"']+"), r"\1[USER]"),
 ]
-STRIP_BLOCKS = re.compile(r"<(system-reminder|local-command-stdout|local-command-stderr|command-message|command-args)[^>]*>.*?</\1[^>]*>", re.S)
-NON_HUMAN_PREFIXES = ("<task-notification", "[SYSTEM NOTIFICATION", "<system-reminder", "Caveat:", "<local-command")
+STRIP_BLOCKS = re.compile(r"<(system-reminder|local-command-stdout|local-command-stderr|command-message|bash-stdout|bash-stderr)[^>]*>.*?</\1[^>]*>", re.S)
+COMMAND_NAME = re.compile(r"<command-name>(.*?)</command-name>", re.S)
+COMMAND_ARGS = re.compile(r"<command-args>(.*?)</command-args>", re.S)
+NON_HUMAN_PREFIXES = ("<task-notification", "[SYSTEM NOTIFICATION", "<system-reminder", "Caveat:", "<local-command", "<bash-")
 
 
 def redact(text: str) -> str:
@@ -43,6 +45,10 @@ def redact(text: str) -> str:
 
 
 def clean_user(text: str) -> str:
+    name = COMMAND_NAME.search(text)
+    if name:  # slash command: keep what the user typed, verbatim, as "/name args"
+        args = COMMAND_ARGS.search(text)
+        return ("/" + name.group(1).strip().lstrip("/") + (" " + args.group(1).strip() if args and args.group(1).strip() else "")).strip()
     return STRIP_BLOCKS.sub("", text).strip()
 
 
@@ -63,7 +69,7 @@ def load_turns(path: str):
                 d = json.loads(line)
             except ValueError:
                 continue
-            if d.get("isSidechain") or d.get("isMeta") or d.get("type") not in ("user", "assistant"):
+            if d.get("isSidechain") or d.get("isMeta") or d.get("isCompactSummary") or d.get("type") not in ("user", "assistant"):
                 continue
             msg = d.get("message") or {}
             content = msg.get("content")
@@ -89,7 +95,7 @@ def render(session_id: str, turns, first_ts: str) -> str:
         "- Started (UTC): %s" % (first_ts or "unknown"),
         "- Generator: `.claude/hooks/archive_transcript.py` (Stop hook). Content grows append-only during the session.",
         "- Included verbatim: every user message and every assistant text reply, in order.",
-        "- Omitted by design: tool calls and tool outputs, hidden reasoning, system/harness reminders and notifications, subagent-internal transcripts, attachments/images (not available as text).",
+        "- Omitted by design: tool calls and tool outputs, hidden reasoning, system/harness reminders and notifications, context-compaction summaries, `!` shell-mode commands and their output, subagent-internal transcripts, attachments/images (not available as text).",
         "- Redacted: emails, API keys/tokens, Windows/macOS profile names (marked `[REDACTED-*]` / `[USER]`). Turns starting with `private:` and their replies are excluded entirely.",
         "",
     ]

@@ -35,23 +35,31 @@ $todo = @($items | Where-Object { -not $done.ContainsKey([string]$_.id) })
 if ($todo.Count -eq 0) { Log "Already complete for $day ($($items.Count) items)"; exit 0 }
 Log "Collecting $($todo.Count) of $($items.Count) watchlist items for $day"
 
-$ok = 0; $failed = 0
+$ok = 0; $failed = 0; $consecutive = 0; $stop = $false
 foreach ($it in $todo) {
     $sw = [Diagnostics.Stopwatch]::StartNew()
     try {
-        $raw = (& $client -ItemId ([int]$it.id) -Json 6>$null | Out-String)
+        # The client reports failures with Write-Host (stream 6) + exit 1, so capture stream 6 and check the exit code.
+        $global:LASTEXITCODE = 0
+        $raw = (& $client -ItemId ([int]$it.id) -Json 6>&1 | Out-String)
+        $code = $LASTEXITCODE
+        $http = [regex]::Match($raw, 'HeneFM HTTP error: (\d+)')
+        if ($http.Success) { throw ('HTTP ' + $http.Groups[1].Value) }
+        if ($code -ne 0) { throw "client exit code $code" }
         $m = [regex]::Match($raw, '(?s)\{.*\}')
         if (-not $m.Success) { throw 'no JSON in client output' }
         $price = $m.Value | ConvertFrom-Json -ErrorAction Stop
         $rec = [ordered]@{ itemId = [int]$it.id; label = $it.label; collectedUtc = (Get-Date).ToUniversalTime().ToString('o'); source = 'henefm.com personal API /items/{id}/price'; response = $price }
         Add-Content -LiteralPath $out -Value ($rec | ConvertTo-Json -Depth 10 -Compress) -Encoding UTF8
-        $ok++
+        $ok++; $consecutive = 0
     } catch {
-        $failed++
+        $failed++; $consecutive++
         $msg = $_.Exception.Message -replace 'hfm_[A-Za-z0-9_-]+', '[REDACTED]'
         Log "Item $($it.id) failed: $msg"
-        if ($msg -match '429|rate|limit|quota') { Log 'Stopping: rate limit reached (no retries by design)'; break }
+        if ($msg -match 'HTTP (429|401|403)') { Log 'Stopping: rate limit or authorization error (no retries by design)'; $stop = $true }
+        elseif ($consecutive -ge 2) { Log 'Stopping: two consecutive failures'; $stop = $true }
     }
+    if ($stop) { break }
     if ($it -ne $todo[-1]) { Start-Sleep -Milliseconds ([Math]::Max(0, $SpacingMs - $sw.ElapsedMilliseconds)) }
 }
 Log "Done $day ok=$ok failed=$failed file=$out"

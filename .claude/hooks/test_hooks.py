@@ -7,13 +7,14 @@ import tempfile
 import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import archive_transcript as at  # noqa: E402
 
 
 def guard(cmd):
     p = subprocess.run([sys.executable, os.path.join(HERE, "guard_bash.py")],
-                       input=json.dumps({"tool_name": "Bash", "tool_input": {"command": cmd}}),
+                       input=json.dumps({"tool_name": "Bash", "cwd": REPO, "tool_input": {"command": cmd}}),
                        capture_output=True, text=True)
     return p.returncode
 
@@ -26,14 +27,25 @@ class GuardTests(unittest.TestCase):
                     "git commit --amend -m x", "git branch -D backup/foo", "git filter-branch --all",
                     "cd x && git rm checkpoints/LATEST.md", "rm -rf checkpoints", "rm checkpoints/a.md",
                     "git -C repo push --force-with-lease", "git tag -d v1", "git clean -fdx",
-                    "echo ok; git push --force origin x", "mv market-data/raw/a.txt /tmp/"]:
+                    "echo ok; git push --force origin x", "mv market-data/raw/a.txt /tmp/",
+                    # bypasses found by the 2026-12-05 independent verifier
+                    'bash -c "git push --force origin x"', "env git push -f", "command git push --force",
+                    "git update-ref -d refs/heads/main", "git push origin HEAD:refs/heads/main",
+                    "git push --force-with-lease=main", "git checkout -- checkpoints/LATEST.md",
+                    "git restore AGENTS.md", "echo x > checkpoints/LATEST.md", "cp /dev/null AGENTS.md",
+                    "timeout 30 git push -f origin x", "sudo rm -rf research"]:
             self.assertEqual(guard(cmd), 2, cmd)
 
     def test_allows_normal(self):
         for cmd in ["git push -u origin claude/chatgpt-to-claude-migration-wf1b8f", "git status",
                     "git log --oneline -5", "git commit -m 'Append checkpoint'", "git add checkpoints/new.md",
                     "rm -f /tmp/claude-0/s/x/scratch.txt", "git fetch origin main", "ls checkpoints",
-                    "git reset --soft HEAD", "git branch -a", "python3 -m unittest test_hooks"]:
+                    "git reset --soft HEAD", "git branch -a", "python3 -m unittest test_hooks",
+                    # false positives found by the 2026-12-05 independent verifier
+                    'git commit -m "fix; rm checkpoints/x"', "git commit -F - <<'EOF'\ngit push origin main\nrm -rf checkpoints\nEOF",
+                    "rm research_notes.txt", "mv fixes.txt fixes2.txt", "rm -rf /tmp/claude-0/s/x/scratchpad/checkpoints",
+                    "git branch -m old new", "echo note >> checkpoints/LATEST.md", "grep -n 'a|b' AGENTS.md | head",
+                    "python3 x.py 2>/dev/null > /tmp/out.txt", "git push origin claude/x 2>&1 | tail -2"]:
             self.assertEqual(guard(cmd), 0, cmd)
 
 
@@ -70,15 +82,18 @@ class ArchiveTests(unittest.TestCase):
                     dict(type="user", timestamp="x", message={"content": [{"type": "tool_result", "content": "TOOLOUT"}]}),
                     u("<task-notification>agent done</task-notification>"),
                     u("private: my passport number"), a("private reply"),
-                    u("sidechain", isSidechain=True), u("Back to Maple"), a("Final answer")]
+                    u("sidechain", isSidechain=True), u("COMPACTSUMMARY of files", isCompactSummary=True),
+                    u("<bash-input>ls</bash-input><bash-stdout>SHELLOUT</bash-stdout>"),
+                    u("<command-message>x</command-message><command-name>/maple-resume</command-name><command-args>NX crates please</command-args>"),
+                    u("Back to Maple"), a("Final answer")]
             files = self.run_archive(rows, repo)
             self.assertEqual(list(files), ["2026-12-05-abcdef12.md"])
             text = files["2026-12-05-abcdef12.md"]
             for bad in ("INJECTED", "a.b@example.com", "hfm_ABCDEFGH", "Alice", "TOOLOUT", "agent done",
-                        "passport", "private reply", "sidechain", "HIDDENTHOUGHT", "secret-cmd"):
+                        "passport", "private reply", "sidechain", "HIDDENTHOUGHT", "secret-cmd", "COMPACTSUMMARY", "SHELLOUT", "<command"):
                 self.assertNotIn(bad, text)
             for good in ("Hello", "[REDACTED-EMAIL]", "[REDACTED-HENEFM-KEY]", "C:\\Users\\[USER]\\Desktop",
-                         "Back to Maple", "Final answer", "Private turn excluded"):
+                         "Back to Maple", "Final answer", "Private turn excluded", "/maple-resume NX crates please"):
                 self.assertIn(good, text)
 
     def test_append_only_growth_and_new_part(self):
