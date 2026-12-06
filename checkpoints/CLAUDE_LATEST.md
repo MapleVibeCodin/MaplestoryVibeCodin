@@ -25,13 +25,20 @@
 - `2026-12-05-w02-synthetic-observation-reference-evidence.md`
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
 
+## W01 — Pink Angel evidence (2026-12-06), started, blocked on item IDs
+- **Files:** `nx-economics/pink-angel/2026-12-06-W01-pink-angel-evidence-checklist.md` and `2026-12-06-pink-angel-evidence-table.csv`.
+- **Universe:** 50 rewards, rates sum to 100%.
+- **Priced:** 27 items, 49.5% of pull probability (24 from Dec 3 indexed pages, 3 live on Dec 6). **Unpriced:** 23 items, 50.5%.
+- **No freeze.** Blocker: HeneFM IDs are missing for 47 of the 50 items.
+- **Next:** allow meowdb.com, or have the user supply the IDs; then take one synchronized snapshot of about 51 requests and freeze before Dec 16.
+
 ## Reconciliation (2026-12-06)
 - **Primary session:** this cloud session ("Repository recovery") is the active development session on the branch.
   - A second cloud session ("ChatGPT to Claude migration", PR #3) is idle.
   - A local laptop session ("Maple Research Local") was started on 2026-12-06 and has no recorded work.
 - **Bridge:** working by files. Claude reads `chatgpt-reports/` and ChatGPT reads this file. GitHub issues do **not** wake Claude: no issue trigger is configured, so issue #7 (W01) was never received until the user asked for it in this session. The 12 reports above are now processed.
 - **Assignments:**
-  - **W01 — Pink Angel and NX decision-time evidence** (issue #7; deadline Dec 16): outstanding, **next eligible**. Not started.
+  - **W01** (issue #7; deadline Dec 16): **in progress**. See the section above.
   - **W04-FM-LAB** (synthetic FM market database): queued after W01.
   - **W02 input QA:** covered in part by `tools/movement_lab_v3/` (15/15 tests); a review of lab v2 remains.
   - **Issue #7 follow-up** (research on agent bridges): queued after W01.
