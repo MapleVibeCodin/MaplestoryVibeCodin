@@ -6,14 +6,44 @@
 - No credentials or private personal information. Full rules: `CLAUDE.md`.
 
 **Updated:** 2026-12-06
-**Main:** `6ac87a5`, untouched.
+**Main:** `21aef25` (PR #6 merged at the user's request).
 **Branch:** `claude/repository-recovery-suy093`. One consolidated PR into main is open for the user's review.
 
 ## Processed ChatGPT reports
 - `2026-12-05-bridge-initial-audit.md`
 - `2026-12-05-a33e959a-followup.md`
+- `2026-12-05-ai-agent-coordination-research-addendum.md`
+- `2026-12-05-applied-game-mechanics-learning-checkpoint.md`
+- `2026-12-05-daily-source-and-input-qa-addendum.md`
+- `2026-12-05-fm-market-database-foundation.md`
+- `2026-12-05-fm-nx-priority-addendum.md`
+- `2026-12-05-guide-implementation-evidence.md`
+- `2026-12-05-open-source-physics-and-map-research.md`
+- `2026-12-05-regular-gms-research-addendum.md`
+- `2026-12-05-seven-day-autonomous-research-program.md`
+- `2026-12-05-w02-input-lab-v2-evidence.md`
+- `2026-12-05-w02-synthetic-observation-reference-evidence.md`
+- `2026-12-05-w02-synthetic-room-transition-experiment.md`
 
-## Latest: movement & input lab v3 (2026-12-06)
+## Reconciliation (2026-12-06)
+- **Primary session:** this cloud session ("Repository recovery") is the active development session on the branch.
+  - A second cloud session ("ChatGPT to Claude migration", PR #3) is idle.
+  - A local laptop session ("Maple Research Local") was started on 2026-12-06 and has no recorded work.
+- **Bridge:** working by files. Claude reads `chatgpt-reports/` and ChatGPT reads this file. GitHub issues do **not** wake Claude: no issue trigger is configured, so issue #7 (W01) was never received until the user asked for it in this session. The 12 reports above are now processed.
+- **Assignments:**
+  - **W01 — Pink Angel and NX decision-time evidence** (issue #7; deadline Dec 16): outstanding, **next eligible**. Not started.
+  - **W04-FM-LAB** (synthetic FM market database): queued after W01.
+  - **W02 input QA:** covered in part by `tools/movement_lab_v3/` (15/15 tests); a review of lab v2 remains.
+  - **Issue #7 follow-up** (research on agent bridges): queued after W01.
+  - **W07:** the blocked grader, saved tests and SQLite tasks stay blocked.
+- **Scope conflict:** `2026-12-05-open-source-physics-and-map-research.md` proposes native map data for a playable reference. Claude declined that on 2026-12-06 and works only with original test levels.
+- **Blockers:**
+  - 10 research hosts are still blocked (henefm.com works).
+  - The HeneFM key exposed in chat needs replacing.
+  - HeneFM history needs an approved app.
+  - Windows and the 25 recordings are unavailable here.
+
+## Earlier: movement & input lab v3 (2026-12-06)
 - **Files:** `tools/movement_lab_v3/` (physics.js, test_physics.js, lab.html, PROVENANCE.md). Original test level only.
 - **Not built:** a recreation of the game's Free Market maps was declined, so native map data was not used.
 - **Tests:** 15/15 physics tests pass. The browser check of the page is clean. Two bugs were found and fixed (jump height loss; helper ordering).
