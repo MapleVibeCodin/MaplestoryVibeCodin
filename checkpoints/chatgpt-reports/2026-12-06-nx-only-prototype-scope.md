@@ -1,0 +1,14 @@
+# NX-only prototype scope — 2026-12-06 UTC
+
+User direction: "im going tofocus ONLY on nx . that's it. no stats no other things. nx is clearcut with name, price, and makes our sample size consistnent"
+
+Effective immediately, narrow existing MVP-FM-01 issue #9 to NX cosmetic items only. This is a scope refinement of the existing assignment, not a new dispatch or concurrent worker. Preserve historical FM, training, movement and database research; pause further development on non-NX features and weekly non-NX research unless the user explicitly changes priorities again.
+
+## Minimal usable interface
+- Exactly two primary visible fields: NX cosmetic name and price in mesos. No equipment-stat variants, room dashboard, combat/training, portfolio simulation, flip ranking or unnecessary charts/analytics.
+- Use consistent exact cosmetic names, and canonical item IDs internally when available from existing permitted catalogs. Do not merge different colors or distinct named cosmetics. Exclude ordinary equipment, consumables, scrolls and non-cosmetic items by default.
+- Keep a fixed, versioned sample universe and record missing prices explicitly rather than using zero or fabricating prices. Preserve observation date/time, price type (asking vs reported sale), and source internally; do not mix the price types or multiply observations by quantity. Keep repeat imports idempotent. No claim of a complete or representative sample absent evidence.
+- Reuse approved existing offline database work; build a simple local two-column table, search and explicit manual entry/import of permitted records. Demonstrate only with clearly labeled invented examples until real data source rights are verified. No unattended collection, live client/game control, automatic transactions, restricted provider storage, credential use or deal scanner. No new dependencies, cost, main writes, merge, deletion or permissions change.
+- Retain relevant Windows cleanup and local HTTP safety corrections from the existing MVP review; no need to finish discarded dashboard features. Supply one PowerShell launch command and actual tests for exact name separation, valid integer prices, sample membership, missing prices, idempotence, persistence, Windows cleanup and UI. Report limits honestly.
+
+Keep one active assignment and current review cycle. No new issue or trigger. Existing #9 correction request is narrowed by this report. Existing 15-minute minimum dispatch spacing, hourly hosted coordinator and two-round cap remain. The previous weekly plan does not automatically resume non-NX work after prototype completion.
