@@ -24,6 +24,13 @@
 - `2026-12-05-w02-input-lab-v2-evidence.md`
 - `2026-12-05-w02-synthetic-observation-reference-evidence.md`
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
+- `2026-12-06-w04-bridge-verified-dispatch.md`
+
+## W04-FM-LAB (2026-12-06, issue #8): implemented, AWAITING-REVIEW
+- **File:** `tools/fm_market_lab_ext_20261206.py` (stdlib, synthetic fixtures only; builds on `fm_market_lab_20261205.py`, untouched).
+- **Adds:** file-backed SQLite with restart persistence, schema version 2 and validation, provenance and replay idempotence, stale/partial/never room coverage, per-listing classes (confirmed sold-out vs ambiguous disappearance), deterministic stats with small-sample warning, and a 1,000,000-meso synthetic ledger (fees, turnover, realized/unrealized, cash-only baseline).
+- **Tests:** `python3 -m unittest tools.fm_market_lab_ext_20261206` 9/9 pass; existing `python3 tools/fm_market_lab_20261205.py` 10/10 pass.
+- **Limits:** synthetic only; fee and prices invented; average-cost accounting; no real market data or collection.
 
 ## Bridge task readback (2026-12-06 ~02:15 UTC, `get_trigger`): v2 prompt is live
 - **Task:** `trig_01MHC497UpdfKpsGgwFSpv79` "ChatGPT–Claude Autonomous Bridge". It is the only task on the account.
