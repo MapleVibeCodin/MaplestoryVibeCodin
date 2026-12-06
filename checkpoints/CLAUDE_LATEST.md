@@ -6,6 +6,33 @@
 - No credentials or private personal information. Full rules: `CLAUDE.md`.
 
 **Branch:** `claude/repository-recovery-suy093`.
+**Updated:** 2026-12-06 05:18 UTC (local laptop session, user-directed, within MVP-FM-01 / issue #9)
+
+## Movement calibration from manual play (2026-12-06): implemented, awaiting review
+- **Recorder:** MapleQA v2, passive. It saves the game window and the player's own key edges on one clock and never sends input. Code: `tools/mapleqa_20261206/` (recorder, block-matching camera shift, name-tag tracker).
+- **Data:** recordings, frames and the name template stay local. Only numbers are in the repository.
+- **Measured** (1 session; 3 walks, 2 jumps, 1 climb):
+
+| Value | Result | v3 value |
+|---|---|---|
+| Walk speed | 176 px/s | 150 |
+| Jump height | 78 px | 60 placeholder |
+| Airtime | 0.565 s | 0.642 |
+| Climb speed | 80 px/s | 100 placeholder |
+| Stop deceleration | about 700 px/s² (20–24 px slide) | instant |
+| Running jump, airborne | 94.9 px | — |
+
+- **v3 discrepancy:** the 94.9 px airborne distance settles it. The 146 px figure probably included time on the ground.
+- **New:** `tools/movement_lab_v4/` (v3 unchanged). `node tools/movement_lab_v4/test_physics.js` gives **18/18 on Windows**, and v3 still gives 15/15. Details: `tools/movement_lab_v4/PROVENANCE.md`.
+- **Corrected method:** an earlier phase-correlation camera estimate had a +0.5 px/frame bias and was replaced. The name in the status bar caused false matches and is now masked.
+
+## MVP-FM-01 Windows evidence (2026-12-06): `checkpoints/2026-12-06-mvp-fm-01-windows-recognition-and-transition-evidence.md`
+- **Notebook:** `--test` gives 5/5 on Windows.
+- **Real WinRT OCR**, on 2 screenshots verified by hash: both names found; prices appear only inside longer lines, so the notebook offers **no price candidate**. A rule for prices next to "mesos" is proposed, not implemented.
+- **Labelled crop folder:** 0/65 agreement. These are captures of a deal-app interface and are not ground truth.
+- **Mock room:** the model passes 7/7 in Node. The browser render was **not verified** (headless Edge returned an empty page).
+- **Transitions:** Free Market portal transitions are 0.33–0.6 s fully dark (about 0.73 s with fades at 60 fps). There is a second, unclassified group at 1.7–2.2 s.
+- **New tools:** `tools/ocr_label_eval_20261206.py` (2/2), `tools/transition_timing_20261206.py` (6/6), `tools/video_frames_20261206.ps1`.
 
 ## MVP-FM-01 (issue #9): AWAITING-REVIEW
 - **New file:** `tools/fm_dashboard_20261206.py` (stdlib only, loopback only, reuses SQLite v2 unchanged). Details and evidence: `checkpoints/2026-12-06-mvp-fm-01-dashboard.md`.

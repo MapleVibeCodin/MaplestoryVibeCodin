@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movement & input lab v4 (offline, calibrated)</title>
+<style>
+body{font:15px system-ui,sans-serif;background:#111923;color:#eef4f8;max-width:1000px;margin:24px auto;padding:0 16px}
+.panel{border:1px solid #3b5065;border-radius:12px;padding:14px;margin:12px 0;background:#1b2735}
+canvas{width:100%;background:#132130;border:1px solid #3b5065;border-radius:8px}
+.m{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.m div{border:1px solid #3b5065;border-radius:8px;padding:8px}
+.m b{display:block;font-size:20px;color:#8cc9ef}small,p{color:#b8c9d8}button{font:inherit;color:#eef4f8;background:#293e52;border:1px solid #61768b;border-radius:8px;padding:8px 12px;margin:3px}
+#pad{height:120px;border:1px dashed #8baac0;border-radius:8px;display:grid;place-content:center;text-align:center;user-select:none}
+pre{max-height:200px;overflow:auto;font-size:12px}.warn{color:#f0c674}
+</style><body>
+<h1>Movement & input lab v4</h1>
+<p>Original test level and offline physics. Nothing is sent to any game, application or network.</p>
+<section class="panel"><h2>Movement</h2>
+<p>Click the stage. A/D or ←/→ move, W/↑ and S/↓ climb the rope, Space or Alt jumps.</p>
+<canvas id="c" width="960" height="260" tabindex="0"></canvas>
+<div class="m" id="mv"></div>
+<p><small>Walk 150 px/s at Speed 100 (published formula). Jump airtime 0.642 s (one recording, not validated). Jump height is <span class="warn">unmeasured</span>; it uses a 60 px placeholder.</small></p></section>
+<section class="panel"><h2>Logitech input reliability</h2>
+<p>Press keys or mouse buttons (including the side buttons) on the pad. Repeated "down" events within 40 ms of a release are counted as <b>chatter</b> (possible double-click or switch bounce). Pointer drift while held shows physical displacement from pressing thumb buttons.</p>
+<div id="pad" tabindex="0">Input pad<br><small>keys and mouse buttons</small></div>
+<div class="m" id="st"></div>
+<button id="exp">Export JSON</button><button id="clr">Clear</button>
+<pre id="log"></pre></section>
+<script src="physics.js"></script>
+<script>
+const L=MovementLab,$=i=>document.getElementById(i);let m=L.create();
+const KEYS={KeyA:'left',ArrowLeft:'left',KeyD:'right',ArrowRight:'right',KeyW:'up',ArrowUp:'up',KeyS:'down',ArrowDown:'down',Space:'jump',AltLeft:'jump'};
+const c=$('c'),g=c.getContext('2d');
+c.addEventListener('keydown',e=>{if(KEYS[e.code]){e.preventDefault();if(!e.repeat)m.input('k:'+e.code,KEYS[e.code],true)}});
+c.addEventListener('keyup',e=>{if(KEYS[e.code]){e.preventDefault();m.input('k:'+e.code,KEYS[e.code],false)}});
+const lose=()=>{m.releaseAll();stats.focus++};c.addEventListener('blur',lose);window.addEventListener('blur',lose);
+const Y=y=>230-y;
+function draw(){const s=m.state,l=m.lvl;g.clearRect(0,0,960,260);g.fillStyle='#365748';g.fillRect(0,Y(0),960,30);
+ g.fillStyle='#6f8fa8';for(const p of l.platforms)g.fillRect(p.x1,Y(p.y),p.x2-p.x1,6);
+ g.strokeStyle='#c9a96e';g.lineWidth=3;for(const r of l.ropes){g.beginPath();g.moveTo(r.x,Y(r.y1));g.lineTo(r.x,Y(r.y2));g.stroke()}
+ g.fillStyle='#8cc9ef';g.fillRect(s.x-10,Y(s.y)-28,20,28);
+ $('mv').innerHTML=[['x',s.x.toFixed(1)],['y',s.y.toFixed(1)],['State',s.rope?'Rope':s.ground?'Ground':'Air'],['Jumps',s.jumps],['Landings',s.landings],['Rejected',m.log.duplicate+m.log.unmatched]].map(([k,v])=>`<div><small>${k}</small><b>${v}</b></div>`).join('')}
+let last=performance.now(),acc=0;(function f(t){acc+=Math.min(100,t-last);last=t;while(acc>=1000/60){m.step();acc-=1000/60}draw();requestAnimationFrame(f)})(last);
+// input reliability
+let stats,log,down,lastUp,holds,drifts;function reset(){stats={events:0,chatter:0,unmatched:0,focus:0,perInput:{}};log=[];down=new Map();lastUp=new Map();holds=[];drifts=[];show()}reset();
+function rec(e){log.push(e);if(log.length>5000)log.shift()}
+function press(id,t,pos){stats.events++;stats.perInput[id]=(stats.perInput[id]||0)+1;const u=lastUp.get(id);const chat=u!==undefined&&t-u<40;if(chat)stats.chatter++;down.set(id,{t,pos,max:0});rec({t:+t.toFixed(1),id,ev:'down',chatter:chat})}
+function lift(id,t,pos){const d=down.get(id);if(!d){stats.unmatched++;rec({t:+t.toFixed(1),id,ev:'up-unmatched'});return}down.delete(id);lastUp.set(id,t);const hold=t-d.t;holds.push(hold);let drift=d.max;if(pos&&d.pos)drift=Math.max(drift,Math.hypot(pos.x-d.pos.x,pos.y-d.pos.y));if(d.pos)drifts.push(drift);rec({t:+t.toFixed(1),id,ev:'up',holdMs:+hold.toFixed(1),driftPx:d.pos?+drift.toFixed(1):null})}
+const pad=$('pad'),BTN=['left','middle','right','back(side)','forward(side)'];
+pad.addEventListener('contextmenu',e=>e.preventDefault());
+pad.addEventListener('mousedown',e=>{e.preventDefault();press('mouse:'+(BTN[e.button]||e.button),e.timeStamp,{x:e.clientX,y:e.clientY});show()});
+pad.addEventListener('mouseup',e=>{e.preventDefault();lift('mouse:'+(BTN[e.button]||e.button),e.timeStamp,{x:e.clientX,y:e.clientY});show()});
+pad.addEventListener('mousemove',e=>{for(const d of down.values())if(d.pos)d.max=Math.max(d.max,Math.hypot(e.clientX-d.pos.x,e.clientY-d.pos.y))});
+pad.addEventListener('keydown',e=>{e.preventDefault();if(!e.repeat)press('key:'+e.code,e.timeStamp,null);show()});
+pad.addEventListener('keyup',e=>{e.preventDefault();lift('key:'+e.code,e.timeStamp,null);show()});
+pad.addEventListener('blur',()=>{down.clear();stats.focus++;show()});
+function med(a){if(!a.length)return"—";const s=[...a].sort((x,y)=>x-y),n=s.length;return((s[(n-1)>>1]+s[n>>1])/2).toFixed(1)}
+function show(){$('st').innerHTML=[['Events',stats.events],['Chatter',stats.chatter],['Unmatched up',stats.unmatched],['Focus losses',stats.focus],['Median hold ms',med(holds)],['Median drift px',med(drifts)]].map(([k,v])=>`<div><small>${k}</small><b>${v}</b></div>`).join('');$('log').textContent=Object.entries(stats.perInput).map(([k,v])=>k+': '+v).join('\n')+'\n\n'+log.slice(-15).reverse().map(x=>JSON.stringify(x)).join('\n')}
+$('clr').onclick=reset;
+$('exp').onclick=()=>{const b=new Blob([JSON.stringify({version:4,created:new Date().toISOString(),scope:'browser events on this page only; not hardware latency',stats,holdsMs:holds,driftPx:drifts,events:log},null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='input-lab-v3.json';a.click()};
+</script></body></html>
