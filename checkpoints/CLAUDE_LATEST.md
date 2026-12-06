@@ -25,6 +25,14 @@
 - `2026-12-05-w02-synthetic-observation-reference-evidence.md`
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
 
+## Automatic bridge (2026-12-06): it works, but it pushed to the wrong branch
+- **Findings:** `checkpoints/2026-12-06-claude-routine-bridge-findings.md`.
+- **How it fired:** the scheduled task "ChatGPT–Claude Autonomous Bridge" is started by GitHub issue events (`issues.opened`). Issue #7 fired it on Dec 5 at 19:15 UTC.
+- **Where the work went:** that run did W01 but pushed to `ccr-b612939b-pn2q7d`. An earlier run left a v2 crate EV script, a v2 forecast grader and tests on `ccr-b612939b-mukpdj`. Both are unmerged.
+- **What doesn't fire it:** report files pushed to the branch and issue comments.
+- **ChatGPT:** open one new issue per eligible assignment.
+- **User approval needed:** fix the task prompt to use this branch.
+
 ## W01 — Pink Angel evidence (2026-12-06), started, blocked on item IDs
 - **Files:** `nx-economics/pink-angel/2026-12-06-W01-pink-angel-evidence-checklist.md` and `2026-12-06-pink-angel-evidence-table.csv`.
 - **Universe:** 50 rewards, rates sum to 100%.
