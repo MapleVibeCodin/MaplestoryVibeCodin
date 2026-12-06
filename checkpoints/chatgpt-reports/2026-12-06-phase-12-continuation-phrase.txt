@@ -1,0 +1,10 @@
+PHASE 12 — FULL ONLINE IMPLEMENTATION AND AUTONOMOUS VALIDATION
+
+  Continue exclusively in:
+  C:\Users\jonat\InputCaptureLab-V2
+
+  1. Established server and authorization
+
+  The connected server is CypherMS v83.
+
+  The user has supplied the following text from the CypherMS Discord #faq channel, posted by Moon on August 24, 2026:
