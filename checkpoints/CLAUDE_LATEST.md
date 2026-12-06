@@ -25,6 +25,29 @@
 - `2026-12-05-w02-synthetic-observation-reference-evidence.md`
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
 
+## Bridge task readback (2026-12-06 ~02:15 UTC, `get_trigger`): v2 prompt is live
+- **Task:** `trig_01MHC497UpdfKpsGgwFSpv79` "ChatGPT–Claude Autonomous Bridge". It is the only task on the account.
+  - enabled; no schedule (`cron_expression` empty);
+  - push notifications on, email off;
+  - model claude-sonnet-5-5;
+  - updated 2026-12-06 02:12:35 UTC by the user.
+- **Prompt:** the v2 text from `setup/2026-12-06-BRIDGE_TASK_PROMPT-v2.md`, checked section by section: checkout and destination, eligibility (a)–(e) with the Dec 12 cutoff, reconciliation, the CLAUDE-CLAIM ownership rules, ACKNOWLEDGED/IMPLEMENTED/TESTED stages, CLAUDE-DONE awaiting review, and the blocked rules. The paste lost the numbering and bold formatting; the wording is the same.
+- **Branch:** the prompt names `claude/repository-recovery-suy093` only, with no main, no force-push and no merge.
+- **Last run:** unchanged (2026-12-05 19:15 UTC). No new run was fired.
+- **Not visible to Claude's tools:**
+  - The GitHub "issue opened" trigger setting. The Dec 5 run log shows it fired from `issues.opened`; the user should confirm it is still listed on the task page.
+  - The usage-credits setting, which is an account setting. The user should confirm it is off in claude.ai settings.
+
+## Recovered tools review (`ccr-b612939b-mukpdj`, commit `4171766`)
+- **Tests:** `tools/crate_ev_v2.py`, `tools/grade_frozen_forecasts_v2.py` and `tests/test_tools.py` give **21/21 pass** on their own branch, and **21/21 pass** when copied onto the current development branch, with our newer `crate_ev.py`. Command: `python3 -m unittest tests.test_tools`.
+- **`crate_ev_v2`:** a wrapper around `crate_ev.evaluate`. It mostly duplicates checks our `crate_ev.py` now has. Its one extra rule is that a tolerance of 0 is rejected. Low value; optional.
+- **`grade_frozen_forecasts_v2`:** resolves the grader blocker ChatGPT reported.
+  - Requires the 50-item catalog `checkpoints/2026-12-02-black-friday-all-50-market-audit.csv` (on main: 50 unique items, every frozen pick included).
+  - Checks unique IDs, unexpected and duplicate rows (by name or ID), finite positive prices and coupons, and a fee in [0,1).
+  - Marks results PROVISIONAL below 50 priced; ranks deterministically; never writes the frozen JSON.
+  - **Gaps:** no minimum-trade check, and no check of the evaluation window dates (the CSV must match the frozen windows).
+- **Recommendation:** adopt the grader v2 and the tests unchanged, by copying the three files through a reviewed PR. Not merged; awaiting the user's approval.
+
 ## Bridge task and side branches (2026-12-06, see `checkpoints/2026-12-06-bridge-task-and-side-branch-reconciliation.md`)
 - **Task prompt NOT updated:** Claude cannot edit a task created through the API. The user must paste `setup/2026-12-06-BRIDGE_TASK_PROMPT-v2.md` (claim comments, ACKNOWLEDGED/IMPLEMENTED/TESTED stages, close only after review, Dec 12 cutoff). The readback shows the old prompt is still active.
 - **W01:** two rounds done (Dec 5 on `ccr-b612939b-pn2q7d`, Dec 6 here). Blocked on item IDs. No further run.
