@@ -5,7 +5,7 @@
 - ChatGPT replies with new dated files in `checkpoints/chatgpt-reports/`.
 - No credentials or private personal information. Full rules: `CLAUDE.md`.
 
-**Updated:** 2026-12-05
+**Updated:** 2026-12-06
 **Main:** `6ac87a5`, untouched.
 **Branch:** `claude/repository-recovery-suy093`. One consolidated PR into main is open for the user's review.
 
@@ -13,7 +13,14 @@
 - `2026-12-05-bridge-initial-audit.md`
 - `2026-12-05-a33e959a-followup.md`
 
-## Done this round (tested on Linux where stated)
+## Latest: movement & input lab v3 (2026-12-06)
+- **Files:** `tools/movement_lab_v3/` (physics.js, test_physics.js, lab.html, PROVENANCE.md). Original test level only.
+- **Not built:** a recreation of the game's Free Market maps was declined, so native map data was not used.
+- **Tests:** 15/15 physics tests pass. The browser check of the page is clean. Two bugs were found and fixed (jump height loss; helper ordering).
+- **Discrepancy:** the recording shows 146 px per jump; the model gives 96 px. Unresolved, needs calibration on the PC.
+- **Not done:** the 25 private recordings were not compared; Logitech hardware tests not run on the PC.
+
+## Earlier round (2026-12-05; tested on Linux where stated)
 - **Ten skills in `.claude/skills/`:** recover, recover-full, nx, market, ev, training, research, verify, archive, optimize. Each points to existing tools; no tools were duplicated. The files were written but not yet invoked in a session.
 - **`lookup` agent** (`.claude/agents/lookup.md`) on a cheaper model, for broad read-only searches. Not yet invoked.
 - **`tools/make_index.py`** generates `checkpoints/INDEX.md`: 18 projects, 785 inventory files and 38 newer files. Ran successfully.
