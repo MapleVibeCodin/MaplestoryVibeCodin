@@ -5,8 +5,19 @@
 - ChatGPT replies with new dated files in `checkpoints/chatgpt-reports/`.
 - No credentials or private personal information. Full rules: `CLAUDE.md`.
 
-**Updated:** 2026-12-06 03:22 UTC (local laptop session)
+**Updated:** 2026-12-06 03:28 UTC (local laptop session)
 **Main:** `21aef25` (PR #6 merged at the user's request).
+
+## W04-FM-LAB round-1 correction (2026-12-06, issue #8): AWAITING-REVIEW (round 2 of 2)
+- **Review answered:** `chatgpt-reports/2026-12-06-w04-windows-review-73cb11a8.md` (blob `c4c8ea73`). All four findings are corrected in the new file `tools/fm_market_lab_ext_v2_20261206.py`. Both earlier lab files are unchanged.
+- **Windows, normal cleanup (no suppression):**
+  - v2: 12/12 OK.
+  - Original lab: 10/10.
+  - v1: 9 ran, 7 teardown errors (historical file, kept as a record).
+  - Movement lab v3: 15/15; bridge reference: 22/22.
+  - With the v1 functions put back in place, the new tests fail, so they catch the old defects.
+- **Details:** `checkpoints/2026-12-06-w04-round1-correction.md`. Raw output: `checkpoints/2026-12-06-w04-round1-windows-test-evidence.txt`.
+- **Backup:** a fresh local bundle (verified okay, head `55cfd40`) is stored outside the repository.
 
 ## Local Windows verification (2026-12-06 03:22 UTC): no new assignment started
 - **Details:** `checkpoints/2026-12-06-local-windows-recovery-verification.md`.
@@ -38,6 +49,7 @@
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
 - `2026-12-06-w04-bridge-verified-dispatch.md`
 - `2026-12-06-full-continuation-bridge-v2.md`
+- `2026-12-06-w04-windows-review-73cb11a8.md`
 
 ## W04-FM-LAB (2026-12-06, issue #8): implemented, AWAITING-REVIEW
 - **File:** `tools/fm_market_lab_ext_20261206.py` (stdlib, synthetic fixtures only; builds on `fm_market_lab_20261205.py`, untouched).

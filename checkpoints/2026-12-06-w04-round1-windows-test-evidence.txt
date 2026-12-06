@@ -1,0 +1,251 @@
+﻿W04-FM-LAB round-1 Windows test evidence (raw output, normal cleanup, no suppression)
+UTC: 2026-12-06T03:28:23Z  OS: Windows 10.0.26200.0  Python 3.12.10  node v26.13.0
+Commit under test: 55cfd40 + working-tree file tools/fm_market_lab_ext_v2_20261206.py
+User profile paths replaced with %USERPROFILE%.
+
+===== python -m unittest -v tools.fm_market_lab_ext_v2_20261206  (exit 0)
+test_accounting_no_residual (tools.fm_market_lab_ext_v2_20261206.Tests.test_accounting_no_residual) ... ok
+test_accounting_original_case (tools.fm_market_lab_ext_v2_20261206.Tests.test_accounting_original_case) ... ok
+test_accounting_rejects (tools.fm_market_lab_ext_v2_20261206.Tests.test_accounting_rejects) ... ok
+test_classify_price_is_not_identity (tools.fm_market_lab_ext_v2_20261206.Tests.test_classify_price_is_not_identity) ... ok
+test_failed_open_releases_file (tools.fm_market_lab_ext_v2_20261206.Tests.test_failed_open_releases_file) ... ok
+test_failure_rolls_back_all_three_tables (tools.fm_market_lab_ext_v2_20261206.Tests.test_failure_rolls_back_all_three_tables) ... ok
+test_legacy_orphan_repaired_on_exact_replay (tools.fm_market_lab_ext_v2_20261206.Tests.test_legacy_orphan_repaired_on_exact_replay) ... ok
+test_non_synthetic_rejected (tools.fm_market_lab_ext_v2_20261206.Tests.test_non_synthetic_rejected) ... ok
+test_replay_idempotent_and_conflicting_provenance (tools.fm_market_lab_ext_v2_20261206.Tests.test_replay_idempotent_and_conflicting_provenance) ... ok
+test_restart_persistence (tools.fm_market_lab_ext_v2_20261206.Tests.test_restart_persistence) ... ok
+test_stale_partial_coverage (tools.fm_market_lab_ext_v2_20261206.Tests.test_stale_partial_coverage) ... ok
+test_stats_observations_vs_listings (tools.fm_market_lab_ext_v2_20261206.Tests.test_stats_observations_vs_listings) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.246s
+
+OK
+
+===== python tools/fm_market_lab_20261205.py -v  (exit 0)
+test_atomic (__main__.Tests.test_atomic) ... ok
+test_bad_price (__main__.Tests.test_bad_price) ... ok
+test_bad_room (__main__.Tests.test_bad_room) ... ok
+test_bad_status (__main__.Tests.test_bad_status) ... ok
+test_private_identifier (__main__.Tests.test_private_identifier) ... ok
+test_replay (__main__.Tests.test_replay) ... ok
+test_rooms (__main__.Tests.test_rooms) ... ok
+test_sales_and_unknown (__main__.Tests.test_sales_and_unknown) ... ok
+test_variant (__main__.Tests.test_variant) ... ok
+test_wrong_room (__main__.Tests.test_wrong_room) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.009s
+
+OK
+
+===== python -m unittest tools.fm_market_lab_ext_20261206  (exit 1)
+..EEEEEEE
+======================================================================
+ERROR: test_classify_sale_vs_ambiguous (tools.fm_market_lab_ext_20261206.Tests.test_classify_sale_vs_ambiguous)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmpprvvfl8_\\synthetic.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\MapleVibeCodin-Local\tools\fm_market_lab_ext_20261206.py", line 136, in tearDown
+    self.dir.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmpprvvfl8_\\synthetic.db'
+
+======================================================================
+ERROR: test_non_synthetic_rejected (tools.fm_market_lab_ext_20261206.Tests.test_non_synthetic_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmptey1rmxu\\synthetic.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\MapleVibeCodin-Local\tools\fm_market_lab_ext_20261206.py", line 136, in tearDown
+    self.dir.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmptey1rmxu\\synthetic.db'
+
+======================================================================
+ERROR: test_replay_idempotent_provenance (tools.fm_market_lab_ext_20261206.Tests.test_replay_idempotent_provenance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmpbtiawwpy\\synthetic.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\MapleVibeCodin-Local\tools\fm_market_lab_ext_20261206.py", line 136, in tearDown
+    self.dir.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmpbtiawwpy\\synthetic.db'
+
+======================================================================
+ERROR: test_restart_persistence (tools.fm_market_lab_ext_20261206.Tests.test_restart_persistence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmp_siw_fd0\\synthetic.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\MapleVibeCodin-Local\tools\fm_market_lab_ext_20261206.py", line 136, in tearDown
+    self.dir.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmp_siw_fd0\\synthetic.db'
+
+======================================================================
+ERROR: test_schema_version_and_foreign_file (tools.fm_market_lab_ext_20261206.Tests.test_schema_version_and_foreign_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmp7srug5rw\\o.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\MapleVibeCodin-Local\tools\fm_market_lab_ext_20261206.py", line 136, in tearDown
+    self.dir.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmp7srug5rw\\o.db'
+
+======================================================================
+ERROR: test_stale_partial_coverage (tools.fm_market_lab_ext_20261206.Tests.test_stale_partial_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmpcc2ff5ts\\synthetic.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\MapleVibeCodin-Local\tools\fm_market_lab_ext_20261206.py", line 136, in tearDown
+    self.dir.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmpcc2ff5ts\\synthetic.db'
+
+======================================================================
+ERROR: test_stats_exact_variant_and_warning (tools.fm_market_lab_ext_20261206.Tests.test_stats_exact_variant_and_warning)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmptlinhmrj\\synthetic.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\MapleVibeCodin-Local\tools\fm_market_lab_ext_20261206.py", line 136, in tearDown
+    self.dir.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '%USERPROFILE%\\AppData\\Local\\Temp\\tmptlinhmrj\\synthetic.db'
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.224s
+
+FAILED (errors=7)
+
+===== node tools/movement_lab_v3/test_physics.js  (exit 0)
+PASS  walk speed at Speed 100 is 150 px/s (1 s = 60 steps)  (150.000 px)
+PASS  walk speed formula across stats  (100->150, 130->187.5, 140->200)
+PASS  airtime matches configured 0.642 s within one step  (0.6500 s)
+PASS  apex height matches configured value within 1 px  (59.99 px)
+PASS  running jump horizontal distance = walk speed x airtime  (97.50 px)
+PASS  one-way platform: lands from above  (landed at 55)
+PASS  one-way platform: passes through from below  (rose to 80.0 through platform at 55)
+PASS  walking off an edge starts a fall  (fell)
+PASS  rope: climb to top and step off  (reached 110)
+PASS  level bounds clamp position  (x=0)
+PASS  deterministic replay  (identical)
+PASS  input: duplicate down, unmatched up, invalid action rejected  ({"accepted":1,"duplicate":1,"unmatched":1,"invalid":1})
+PASS  input: focus loss releases held keys  (no drift after release)
+PASS  input: two keys for one action release independently  (still moving on second key)
+PASS  jump stat scales launch speed  (120% > 100%)
+15/15 passed
+
+===== node tools/bridge_decision_reference_20261205.js  (exit 0)
+{"total":22,"passed":22,"failed":[]}
+
