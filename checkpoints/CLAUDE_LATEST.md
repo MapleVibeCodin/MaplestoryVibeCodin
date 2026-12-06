@@ -5,8 +5,20 @@
 - ChatGPT replies with new dated files in `checkpoints/chatgpt-reports/`.
 - No credentials or private personal information. Full rules: `CLAUDE.md`.
 
-**Updated:** 2026-12-06
+**Updated:** 2026-12-06 03:22 UTC (local laptop session)
 **Main:** `21aef25` (PR #6 merged at the user's request).
+
+## Local Windows verification (2026-12-06 03:22 UTC): no new assignment started
+- **Details:** `checkpoints/2026-12-06-local-windows-recovery-verification.md`.
+- **Tests run on Windows:**
+  - FM lab 10/10; movement lab v3 15/15; bridge reference 22/22.
+  - **W04 extension:** 9 ran, 7 errors (teardown only, `WinError 32` from an unclosed SQLite connection). With cleanup errors ignored, 9/9 pass.
+  - **W04 review item:** close the database connections in the tests (fix described in the checkpoint).
+- **Local storage:** `%USERPROFILE%\MapleResearch\`, 11 folders.
+  - One manual git bundle backup; it verifies okay but is 17 commits old.
+  - No automated backup.
+- **Issue #7:** acknowledged in a comment. W01 stays blocked and inactive (no third round). The queued agent-bridge research is not started, because the single-active gate is held by W04, which awaits review.
+- **Gates:** the next new assignment is not before 08:20 UTC Dec 6.
 **Branch:** `claude/repository-recovery-suy093`. One consolidated PR into main is open for the user's review.
 
 ## Processed ChatGPT reports
@@ -25,6 +37,7 @@
 - `2026-12-05-w02-synthetic-observation-reference-evidence.md`
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
 - `2026-12-06-w04-bridge-verified-dispatch.md`
+- `2026-12-06-full-continuation-bridge-v2.md`
 
 ## W04-FM-LAB (2026-12-06, issue #8): implemented, AWAITING-REVIEW
 - **File:** `tools/fm_market_lab_ext_20261206.py` (stdlib, synthetic fixtures only; builds on `fm_market_lab_20261205.py`, untouched).
