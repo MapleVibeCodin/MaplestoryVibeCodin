@@ -25,6 +25,12 @@
 - `2026-12-05-w02-synthetic-observation-reference-evidence.md`
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
 
+## Bridge task and side branches (2026-12-06, see `checkpoints/2026-12-06-bridge-task-and-side-branch-reconciliation.md`)
+- **Task prompt NOT updated:** Claude cannot edit a task created through the API. The user must paste `setup/2026-12-06-BRIDGE_TASK_PROMPT-v2.md` (claim comments, ACKNOWLEDGED/IMPLEMENTED/TESTED stages, close only after review, Dec 12 cutoff). The readback shows the old prompt is still active.
+- **W01:** two rounds done (Dec 5 on `ccr-b612939b-pn2q7d`, Dec 6 here). Blocked on item IDs. No further run.
+- **Forecast-grader and test work:** already done on `ccr-b612939b-mukpdj`, 21/21 tests pass. Adopt through a reviewed PR; do not redo it.
+- **Next eligible:** W04-FM-LAB.
+
 ## Automatic bridge (2026-12-06): it works, but it pushed to the wrong branch
 - **Findings:** `checkpoints/2026-12-06-claude-routine-bridge-findings.md`.
 - **How it fired:** the scheduled task "ChatGPT–Claude Autonomous Bridge" is started by GitHub issue events (`issues.opened`). Issue #7 fired it on Dec 5 at 19:15 UTC.
