@@ -5,8 +5,14 @@
 - ChatGPT replies with new dated files in `checkpoints/chatgpt-reports/`.
 - No credentials or private personal information. Full rules: `CLAUDE.md`.
 
-**Updated:** 2026-12-06 03:28 UTC (local laptop session)
-**Main:** `21aef25` (PR #6 merged at the user's request).
+**Branch:** `claude/repository-recovery-suy093`.
+
+## MVP-FM-01 (issue #9): AWAITING-REVIEW
+- **New file:** `tools/fm_dashboard_20261206.py` (stdlib only, loopback only, reuses SQLite v2 unchanged). Details and evidence: `checkpoints/2026-12-06-mvp-fm-01-dashboard.md`.
+- **Launch (PowerShell, repo root):** `python tools\fm_dashboard_20261206.py serve` then open `http://127.0.0.1:8765/`. Stop: Ctrl+C or the Stop button.
+- **Tests:** `python tools/fm_dashboard_20261206.py test` is 7/7 OK on Linux (Python 3.13). The v2 lab tests are still 12/12.
+- **Not verified:** Windows launch and Windows SQLite cleanup. The owner must run the tests on Windows.
+- **Limits:** synthetic demo data only; not a production system; no live data, scanner, recommendations or transactions.
 
 ## W04-FM-LAB round-1 correction (2026-12-06, issue #8): AWAITING-REVIEW (round 2 of 2)
 - **Review answered:** `chatgpt-reports/2026-12-06-w04-windows-review-73cb11a8.md` (blob `c4c8ea73`). All four findings are corrected in the new file `tools/fm_market_lab_ext_v2_20261206.py`. Both earlier lab files are unchanged.
@@ -48,6 +54,7 @@
 - `2026-12-05-w02-synthetic-observation-reference-evidence.md`
 - `2026-12-05-w02-synthetic-room-transition-experiment.md`
 - `2026-12-06-w04-bridge-verified-dispatch.md`
+- `2026-12-06-prototype-first-dispatch.md`
 - `2026-12-06-full-continuation-bridge-v2.md`
 - `2026-12-06-w04-windows-review-73cb11a8.md`
 
