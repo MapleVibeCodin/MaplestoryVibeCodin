@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NX room scanner — offline mock</title>
+<style>
+*{box-sizing:border-box}body{font:16px system-ui,sans-serif;margin:0;background:#f5f6f8;color:#18212c}main{max-width:900px;margin:32px auto;padding:0 18px}h1{font-size:26px;margin:0 0 8px}.note{background:#fff3d4;padding:12px;border-radius:8px}.panel{background:white;border:1px solid #ddd;border-radius:12px;padding:20px;margin:16px 0}.controls{display:flex;flex-wrap:wrap;gap:8px}button{font:inherit;padding:9px 13px;border:1px solid #aeb6c0;border-radius:7px;background:white;cursor:pointer}button.primary{background:#174e80;color:white;border-color:#174e80}button:disabled{opacity:.5;cursor:default}#rooms{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0}.room{padding:12px 6px;border:1px solid #d4d9df;border-radius:8px;text-align:center;background:#f5f6f8}.visited{background:#e2f1e6;border-color:#76a989}.active{outline:3px solid #2768a2}table{border-collapse:collapse;width:100%}th,td{padding:8px;text-align:left;border-bottom:1px solid #eee}td:nth-child(2),th:nth-child(2){text-align:right}.muted{color:#586577;font-size:14px}progress{width:100%;height:18px}#status{font-weight:600}
+</style><main><h1>NX room scanner · offline mock</h1><p class="note">Invented rooms and records only. No game connection, screen capture, OCR, keyboard/mouse control, market feed or real prices.</p>
+<section class="panel"><div class="controls"><button id="run" class="primary">Run 20-room demo</button><button id="step">Step</button><button id="pause">Pause</button><button id="reset">Reset demo</button><button id="export">Export CSV</button></div><p><label><input type="checkbox" id="fault"> Simulate one observation failure in fictional room 7</label></p><p id="status"></p><progress id="progress" value="0" max="20"></progress><div id="rooms"></div><p id="storage" class="muted"></p></section>
+<section class="panel"><h2>Recognized mock observations</h2><p class="muted">Predefined fixture records, not OCR results. All prices are fictional. Repeated names represent separate room observations.</p><table><thead><tr><th>NX cosmetic name</th><th>Price (mesos)</th></tr></thead><tbody id="rows"></tbody></table></section></main>
+<script>
+"use strict";
+function initial(){return {room:0,phase:"lobby",seen:[],rows:[],errors:[],done:false};}
+function tick(s,failRoom=0){
+  if(s.done)return s;
+  const n={...s,seen:[...s.seen],rows:[...s.rows],errors:[...s.errors]};
+  if(n.phase==="lobby"){n.room++;n.phase="inside";return n;}
+  if(n.phase==="inside"){
+    if(n.room===failRoom&&!n.errors.includes(n.room)){n.errors.push(n.room);return n;}
+    const samples=[{name:"Fictional Ribbon "+(1+(n.room%4)),price:10000+n.room*1000},{name:"Fictional Cape "+(1+(n.room%3)),price:20000+n.room*500}];
+    if(!n.seen.includes(n.room)){n.seen.push(n.room);n.rows.push(...samples.map(v=>({...v,room:n.room})));}n.phase="exit";return n;
+  }
+  if(n.phase==="exit"){n.phase="lobby";if(n.room===20)n.done=true;return n;}
+  throw Error("Invalid mock state");
+}
+const key="nx-fictional-room-demo-20261206-v1";
+let state=initial(),timer=null,storageMessage="Local browser persistence unavailable; export CSV to retain records.";
+const el=id=>document.getElementById(id);
+try{const saved=localStorage.getItem(key);if(saved){const x=JSON.parse(saved);if(Number.isInteger(x.room)&&x.room>=0&&x.room<=20&&["lobby","inside","exit"].includes(x.phase)&&Array.isArray(x.seen)&&Array.isArray(x.rows)&&Array.isArray(x.errors)&&typeof x.done==="boolean")state=x;}storageMessage="Mock progress saved locally in this browser when supported.";}catch(e){}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){storageMessage="Local persistence unavailable; export CSV to retain records.";}}
+function render(){
+ el("status").textContent=state.done?"Finished: 20/20 fictional rooms, back in lobby.":(state.phase==="lobby"?"Lobby":(state.phase==="inside"?"In fictional room ":"Exiting fictional room ")+state.room)+" | "+state.seen.length+"/20 observed";
+ if(state.errors.length)el("status").textContent+=" | simulated retry: room "+state.errors.join(", ");
+ el("progress").value=state.seen.length;el("rooms").replaceChildren();
+ for(let i=1;i<=20;i++){const d=document.createElement("div");d.className="room"+(state.seen.includes(i)?" visited":"")+(state.room===i&&state.phase!=="lobby"?" active":"");d.textContent=(state.room===i&&state.phase!=="lobby"?"● ":"")+"Room "+i;el("rooms").append(d);}
+ el("rows").replaceChildren();for(const rec of state.rows){const tr=document.createElement("tr");for(const value of [rec.name,Number(rec.price).toLocaleString("en-US")]){const td=document.createElement("td");td.textContent=value;tr.append(td);}el("rows").append(tr);}
+ el("storage").textContent=storageMessage;el("run").disabled=!!timer||state.done;el("step").disabled=!!timer||state.done;el("pause").disabled=!timer;el("export").disabled=!state.rows.length;
+}
+function pause(){if(timer){clearInterval(timer);timer=null;}render();}
+function advance(){state=tick(state,el("fault").checked?7:0);save();if(state.done)pause();else render();}
+el("run").onclick=()=>{if(!timer&&!state.done){timer=setInterval(advance,150);render();}};
+el("step").onclick=advance;el("pause").onclick=pause;
+el("reset").onclick=()=>{pause();state=initial();save();render();};
+el("export").onclick=()=>{const csv=["name,price_meso,fictional_room,source",...state.rows.map(r=>[r.name,r.price,r.room,"synthetic_fixture"].join(","))].join("\n");const u=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));const a=document.createElement("a");a.href=u;a.download="nx_mock_observations.csv";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+render();
+</script></html>
